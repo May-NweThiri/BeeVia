@@ -1,0 +1,120 @@
+{
+  "region": "IL",
+  "name": "Israel",
+  "years": {
+    "2026": [
+      {
+        "date": "2026-04-02",
+        "name": "Pesach"
+      },
+      {
+        "date": "2026-04-08",
+        "name": "Seventh day of Pesach"
+      },
+      {
+        "date": "2026-04-22",
+        "name": "Independence Day"
+      },
+      {
+        "date": "2026-05-22",
+        "name": "Shavuot"
+      },
+      {
+        "date": "2026-09-12",
+        "name": "Rosh Hashanah"
+      },
+      {
+        "date": "2026-09-13",
+        "name": "Rosh Hashanah"
+      },
+      {
+        "date": "2026-09-21",
+        "name": "Yom Kippur"
+      },
+      {
+        "date": "2026-09-26",
+        "name": "Sukkot"
+      },
+      {
+        "date": "2026-10-03",
+        "name": "Simchat Torah / Shemini Atzeret"
+      }
+    ],
+    "2027": [
+      {
+        "date": "2027-04-22",
+        "name": "Pesach"
+      },
+      {
+        "date": "2027-04-28",
+        "name": "Seventh day of Pesach"
+      },
+      {
+        "date": "2027-05-12",
+        "name": "Independence Day"
+      },
+      {
+        "date": "2027-06-11",
+        "name": "Shavuot"
+      },
+      {
+        "date": "2027-10-02",
+        "name": "Rosh Hashanah"
+      },
+      {
+        "date": "2027-10-03",
+        "name": "Rosh Hashanah"
+      },
+      {
+        "date": "2027-10-11",
+        "name": "Yom Kippur"
+      },
+      {
+        "date": "2027-10-16",
+        "name": "Sukkot"
+      },
+      {
+        "date": "2027-10-23",
+        "name": "Simchat Torah / Shemini Atzeret"
+      }
+    ],
+    "2028": [
+      {
+        "date": "2028-04-11",
+        "name": "Pesach"
+      },
+      {
+        "date": "2028-04-17",
+        "name": "Seventh day of Pesach"
+      },
+      {
+        "date": "2028-05-02",
+        "name": "Independence Day (observed)"
+      },
+      {
+        "date": "2028-05-31",
+        "name": "Shavuot"
+      },
+      {
+        "date": "2028-09-21",
+        "name": "Rosh Hashanah"
+      },
+      {
+        "date": "2028-09-22",
+        "name": "Rosh Hashanah"
+      },
+      {
+        "date": "2028-09-30",
+        "name": "Yom Kippur"
+      },
+      {
+        "date": "2028-10-05",
+        "name": "Sukkot"
+      },
+      {
+        "date": "2028-10-12",
+        "name": "Simchat Torah / Shemini Atzeret"
+      }
+    ]
+  }
+}

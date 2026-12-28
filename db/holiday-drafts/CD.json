@@ -1,0 +1,168 @@
+{
+  "region": "CD",
+  "name": "D R Congo",
+  "years": {
+    "2026": [
+      {
+        "date": "2026-01-01",
+        "name": "New Year's Day"
+      },
+      {
+        "date": "2026-01-03",
+        "name": "Martyrs' Day (observed)"
+      },
+      {
+        "date": "2026-01-04",
+        "name": "Martyrs' Day"
+      },
+      {
+        "date": "2026-01-16",
+        "name": "National Hero Laurent Désiré Kabila Day"
+      },
+      {
+        "date": "2026-01-17",
+        "name": "National Hero Patrice Emery Lumumba Day"
+      },
+      {
+        "date": "2026-04-06",
+        "name": "Day of the Struggle of Simon Kimbangu and African Consciousness"
+      },
+      {
+        "date": "2026-05-01",
+        "name": "Labor Day"
+      },
+      {
+        "date": "2026-05-16",
+        "name": "Revolution and Armed Forces Day (observed)"
+      },
+      {
+        "date": "2026-05-17",
+        "name": "Revolution and Armed Forces Day"
+      },
+      {
+        "date": "2026-06-30",
+        "name": "Independence Day"
+      },
+      {
+        "date": "2026-08-01",
+        "name": "Congolese Genocide Memorial Day (observed)"
+      },
+      {
+        "date": "2026-08-01",
+        "name": "Parents' Day"
+      },
+      {
+        "date": "2026-08-02",
+        "name": "Congolese Genocide Memorial Day"
+      },
+      {
+        "date": "2026-12-25",
+        "name": "Christmas Day"
+      }
+    ],
+    "2027": [
+      {
+        "date": "2027-01-01",
+        "name": "New Year's Day"
+      },
+      {
+        "date": "2027-01-04",
+        "name": "Martyrs' Day"
+      },
+      {
+        "date": "2027-01-16",
+        "name": "National Hero Laurent Désiré Kabila Day"
+      },
+      {
+        "date": "2027-01-16",
+        "name": "National Hero Patrice Emery Lumumba Day (observed)"
+      },
+      {
+        "date": "2027-01-17",
+        "name": "National Hero Patrice Emery Lumumba Day"
+      },
+      {
+        "date": "2027-04-06",
+        "name": "Day of the Struggle of Simon Kimbangu and African Consciousness"
+      },
+      {
+        "date": "2027-05-01",
+        "name": "Labor Day"
+      },
+      {
+        "date": "2027-05-17",
+        "name": "Revolution and Armed Forces Day"
+      },
+      {
+        "date": "2027-06-30",
+        "name": "Independence Day"
+      },
+      {
+        "date": "2027-07-31",
+        "name": "Parents' Day (observed)"
+      },
+      {
+        "date": "2027-08-01",
+        "name": "Parents' Day"
+      },
+      {
+        "date": "2027-08-02",
+        "name": "Congolese Genocide Memorial Day"
+      },
+      {
+        "date": "2027-12-25",
+        "name": "Christmas Day"
+      }
+    ],
+    "2028": [
+      {
+        "date": "2028-01-01",
+        "name": "New Year's Day"
+      },
+      {
+        "date": "2028-01-04",
+        "name": "Martyrs' Day"
+      },
+      {
+        "date": "2028-01-15",
+        "name": "National Hero Laurent Désiré Kabila Day (observed)"
+      },
+      {
+        "date": "2028-01-16",
+        "name": "National Hero Laurent Désiré Kabila Day"
+      },
+      {
+        "date": "2028-01-17",
+        "name": "National Hero Patrice Emery Lumumba Day"
+      },
+      {
+        "date": "2028-04-06",
+        "name": "Day of the Struggle of Simon Kimbangu and African Consciousness"
+      },
+      {
+        "date": "2028-05-01",
+        "name": "Labor Day"
+      },
+      {
+        "date": "2028-05-17",
+        "name": "Revolution and Armed Forces Day"
+      },
+      {
+        "date": "2028-06-30",
+        "name": "Independence Day"
+      },
+      {
+        "date": "2028-08-01",
+        "name": "Parents' Day"
+      },
+      {
+        "date": "2028-08-02",
+        "name": "Congolese Genocide Memorial Day"
+      },
+      {
+        "date": "2028-12-25",
+        "name": "Christmas Day"
+      }
+    ]
+  }
+}

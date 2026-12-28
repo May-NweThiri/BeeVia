@@ -1,0 +1,176 @@
+{
+  "region": "BO-L",
+  "name": "Bolivia, L",
+  "years": {
+    "2026": [
+      {
+        "date": "2026-01-01",
+        "name": "New Year's Day"
+      },
+      {
+        "date": "2026-01-22",
+        "name": "Plurinational State Foundation Day"
+      },
+      {
+        "date": "2026-02-16",
+        "name": "Carnival"
+      },
+      {
+        "date": "2026-02-17",
+        "name": "Carnival"
+      },
+      {
+        "date": "2026-04-03",
+        "name": "Good Friday"
+      },
+      {
+        "date": "2026-05-01",
+        "name": "Labor Day"
+      },
+      {
+        "date": "2026-06-04",
+        "name": "Corpus Christi"
+      },
+      {
+        "date": "2026-06-21",
+        "name": "Aymara New Year"
+      },
+      {
+        "date": "2026-06-22",
+        "name": "Aymara New Year (observed)"
+      },
+      {
+        "date": "2026-07-16",
+        "name": "La Paz Day"
+      },
+      {
+        "date": "2026-08-06",
+        "name": "Independence Day"
+      },
+      {
+        "date": "2026-10-17",
+        "name": "National Dignity Day"
+      },
+      {
+        "date": "2026-11-02",
+        "name": "All Souls' Day"
+      },
+      {
+        "date": "2026-12-25",
+        "name": "Christmas Day"
+      }
+    ],
+    "2027": [
+      {
+        "date": "2027-01-01",
+        "name": "New Year's Day"
+      },
+      {
+        "date": "2027-01-22",
+        "name": "Plurinational State Foundation Day"
+      },
+      {
+        "date": "2027-02-08",
+        "name": "Carnival"
+      },
+      {
+        "date": "2027-02-09",
+        "name": "Carnival"
+      },
+      {
+        "date": "2027-03-26",
+        "name": "Good Friday"
+      },
+      {
+        "date": "2027-05-01",
+        "name": "Labor Day"
+      },
+      {
+        "date": "2027-05-27",
+        "name": "Corpus Christi"
+      },
+      {
+        "date": "2027-06-21",
+        "name": "Aymara New Year"
+      },
+      {
+        "date": "2027-07-16",
+        "name": "La Paz Day"
+      },
+      {
+        "date": "2027-08-06",
+        "name": "Independence Day"
+      },
+      {
+        "date": "2027-10-17",
+        "name": "National Dignity Day"
+      },
+      {
+        "date": "2027-11-02",
+        "name": "All Souls' Day"
+      },
+      {
+        "date": "2027-12-25",
+        "name": "Christmas Day"
+      }
+    ],
+    "2028": [
+      {
+        "date": "2028-01-01",
+        "name": "New Year's Day"
+      },
+      {
+        "date": "2028-01-22",
+        "name": "Plurinational State Foundation Day"
+      },
+      {
+        "date": "2028-02-28",
+        "name": "Carnival"
+      },
+      {
+        "date": "2028-02-29",
+        "name": "Carnival"
+      },
+      {
+        "date": "2028-04-14",
+        "name": "Good Friday"
+      },
+      {
+        "date": "2028-05-01",
+        "name": "Labor Day"
+      },
+      {
+        "date": "2028-06-15",
+        "name": "Corpus Christi"
+      },
+      {
+        "date": "2028-06-21",
+        "name": "Aymara New Year"
+      },
+      {
+        "date": "2028-07-16",
+        "name": "La Paz Day"
+      },
+      {
+        "date": "2028-08-06",
+        "name": "Independence Day"
+      },
+      {
+        "date": "2028-08-07",
+        "name": "Independence Day (observed)"
+      },
+      {
+        "date": "2028-10-17",
+        "name": "National Dignity Day"
+      },
+      {
+        "date": "2028-11-02",
+        "name": "All Souls' Day"
+      },
+      {
+        "date": "2028-12-25",
+        "name": "Christmas Day"
+      }
+    ]
+  }
+}

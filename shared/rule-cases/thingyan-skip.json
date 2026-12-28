@@ -1,0 +1,61 @@
+{
+  "id": "thingyan-skip",
+  "school": { "closedWeekdays": [3], "maxTeachingDaysPerWeek": 4 },
+  "holidays": [
+    { "date": "2027-04-10", "name": "Thingyan" },
+    { "date": "2027-04-11", "name": "Thingyan" },
+    { "date": "2027-04-12", "name": "Thingyan" },
+    { "date": "2027-04-13", "name": "Thingyan" },
+    { "date": "2027-04-14", "name": "Thingyan" },
+    { "date": "2027-04-15", "name": "Thingyan" },
+    { "date": "2027-04-16", "name": "Thingyan" },
+    { "date": "2027-04-17", "name": "Thingyan" },
+    { "date": "2027-04-18", "name": "Thingyan" }
+  ],
+  "slots": [{ "id": "s1", "startTime": "09:00", "endTime": "10:30", "isEvening": false }],
+  "rooms": [{ "id": "r1", "name": "Room 1", "seats": 12 }],
+  "teachers": [
+    {
+      "id": "t1",
+      "name": "Daw Hnin",
+      "weeklyHourLimit": 25,
+      "canTeachEvenings": true,
+      "availableWeekdays": [1, 2, 4, 5],
+      "courseIds": ["c1"]
+    }
+  ],
+  "courses": [
+    {
+      "id": "c1",
+      "name": "Architecture Drawing",
+      "sessionsPerWeek": 2,
+      "allowedWeekdays": [],
+      "allowedSlotIds": [],
+      "timeOptionsPerMonth": 2,
+      "preferredTeacherIds": [],
+      "exceptions": []
+    }
+  ],
+  "batches": [
+    {
+      "id": "b1",
+      "code": "AD-T",
+      "courseId": "c1",
+      "startDate": "2027-04-05",
+      "totalSessions": 4,
+      "expectedStudents": 8
+    }
+  ],
+  "placements": [
+    {
+      "batchId": "b1",
+      "teacherId": "t1",
+      "roomId": "r1",
+      "slotId": "s1",
+      "weekdays": [1, 4],
+      "locked": false
+    }
+  ],
+  "expectOk": true,
+  "expectDates": ["2027-04-05", "2027-04-08", "2027-04-19", "2027-04-22"]
+}

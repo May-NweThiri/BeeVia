@@ -1,0 +1,108 @@
+{
+  "region": "QA",
+  "name": "Qatar",
+  "years": {
+    "2026": [
+      {
+        "date": "2026-02-10",
+        "name": "National Sports Day"
+      },
+      {
+        "date": "2026-03-20",
+        "name": "Eid al-Fitr"
+      },
+      {
+        "date": "2026-03-21",
+        "name": "Eid al-Fitr"
+      },
+      {
+        "date": "2026-03-22",
+        "name": "Eid al-Fitr"
+      },
+      {
+        "date": "2026-05-27",
+        "name": "Eid al-Adha"
+      },
+      {
+        "date": "2026-05-28",
+        "name": "Eid al-Adha"
+      },
+      {
+        "date": "2026-05-29",
+        "name": "Eid al-Adha"
+      },
+      {
+        "date": "2026-12-18",
+        "name": "Qatar National Day"
+      }
+    ],
+    "2027": [
+      {
+        "date": "2027-02-09",
+        "name": "National Sports Day"
+      },
+      {
+        "date": "2027-03-09",
+        "name": "Eid al-Fitr (estimated)"
+      },
+      {
+        "date": "2027-03-10",
+        "name": "Eid al-Fitr (estimated)"
+      },
+      {
+        "date": "2027-03-11",
+        "name": "Eid al-Fitr (estimated)"
+      },
+      {
+        "date": "2027-05-16",
+        "name": "Eid al-Adha (estimated)"
+      },
+      {
+        "date": "2027-05-17",
+        "name": "Eid al-Adha (estimated)"
+      },
+      {
+        "date": "2027-05-18",
+        "name": "Eid al-Adha (estimated)"
+      },
+      {
+        "date": "2027-12-18",
+        "name": "Qatar National Day"
+      }
+    ],
+    "2028": [
+      {
+        "date": "2028-02-08",
+        "name": "National Sports Day"
+      },
+      {
+        "date": "2028-02-26",
+        "name": "Eid al-Fitr (estimated)"
+      },
+      {
+        "date": "2028-02-27",
+        "name": "Eid al-Fitr (estimated)"
+      },
+      {
+        "date": "2028-02-28",
+        "name": "Eid al-Fitr (estimated)"
+      },
+      {
+        "date": "2028-05-05",
+        "name": "Eid al-Adha (estimated)"
+      },
+      {
+        "date": "2028-05-06",
+        "name": "Eid al-Adha (estimated)"
+      },
+      {
+        "date": "2028-05-07",
+        "name": "Eid al-Adha (estimated)"
+      },
+      {
+        "date": "2028-12-18",
+        "name": "Qatar National Day"
+      }
+    ]
+  }
+}

@@ -1,0 +1,216 @@
+{
+  "region": "RO",
+  "name": "Romania",
+  "years": {
+    "2026": [
+      {
+        "date": "2026-01-01",
+        "name": "New Year's Day"
+      },
+      {
+        "date": "2026-01-02",
+        "name": "New Year's Day"
+      },
+      {
+        "date": "2026-01-06",
+        "name": "Epiphany"
+      },
+      {
+        "date": "2026-01-07",
+        "name": "Saint John the Baptist"
+      },
+      {
+        "date": "2026-01-24",
+        "name": "Unification of the Romanian Principalities Day"
+      },
+      {
+        "date": "2026-04-10",
+        "name": "Good Friday"
+      },
+      {
+        "date": "2026-04-12",
+        "name": "Easter"
+      },
+      {
+        "date": "2026-04-13",
+        "name": "Easter"
+      },
+      {
+        "date": "2026-05-01",
+        "name": "Labor Day"
+      },
+      {
+        "date": "2026-05-31",
+        "name": "Pentecost"
+      },
+      {
+        "date": "2026-06-01",
+        "name": "Children's Day"
+      },
+      {
+        "date": "2026-06-01",
+        "name": "Pentecost"
+      },
+      {
+        "date": "2026-08-15",
+        "name": "Dormition of the Mother of God"
+      },
+      {
+        "date": "2026-11-30",
+        "name": "Saint Andrew's Day"
+      },
+      {
+        "date": "2026-12-01",
+        "name": "National Day"
+      },
+      {
+        "date": "2026-12-25",
+        "name": "Christmas Day"
+      },
+      {
+        "date": "2026-12-26",
+        "name": "Christmas Day"
+      }
+    ],
+    "2027": [
+      {
+        "date": "2027-01-01",
+        "name": "New Year's Day"
+      },
+      {
+        "date": "2027-01-02",
+        "name": "New Year's Day"
+      },
+      {
+        "date": "2027-01-06",
+        "name": "Epiphany"
+      },
+      {
+        "date": "2027-01-07",
+        "name": "Saint John the Baptist"
+      },
+      {
+        "date": "2027-01-24",
+        "name": "Unification of the Romanian Principalities Day"
+      },
+      {
+        "date": "2027-04-30",
+        "name": "Good Friday"
+      },
+      {
+        "date": "2027-05-01",
+        "name": "Labor Day"
+      },
+      {
+        "date": "2027-05-02",
+        "name": "Easter"
+      },
+      {
+        "date": "2027-05-03",
+        "name": "Easter"
+      },
+      {
+        "date": "2027-06-01",
+        "name": "Children's Day"
+      },
+      {
+        "date": "2027-06-20",
+        "name": "Pentecost"
+      },
+      {
+        "date": "2027-06-21",
+        "name": "Pentecost"
+      },
+      {
+        "date": "2027-08-15",
+        "name": "Dormition of the Mother of God"
+      },
+      {
+        "date": "2027-11-30",
+        "name": "Saint Andrew's Day"
+      },
+      {
+        "date": "2027-12-01",
+        "name": "National Day"
+      },
+      {
+        "date": "2027-12-25",
+        "name": "Christmas Day"
+      },
+      {
+        "date": "2027-12-26",
+        "name": "Christmas Day"
+      }
+    ],
+    "2028": [
+      {
+        "date": "2028-01-01",
+        "name": "New Year's Day"
+      },
+      {
+        "date": "2028-01-02",
+        "name": "New Year's Day"
+      },
+      {
+        "date": "2028-01-06",
+        "name": "Epiphany"
+      },
+      {
+        "date": "2028-01-07",
+        "name": "Saint John the Baptist"
+      },
+      {
+        "date": "2028-01-24",
+        "name": "Unification of the Romanian Principalities Day"
+      },
+      {
+        "date": "2028-04-14",
+        "name": "Good Friday"
+      },
+      {
+        "date": "2028-04-16",
+        "name": "Easter"
+      },
+      {
+        "date": "2028-04-17",
+        "name": "Easter"
+      },
+      {
+        "date": "2028-05-01",
+        "name": "Labor Day"
+      },
+      {
+        "date": "2028-06-01",
+        "name": "Children's Day"
+      },
+      {
+        "date": "2028-06-04",
+        "name": "Pentecost"
+      },
+      {
+        "date": "2028-06-05",
+        "name": "Pentecost"
+      },
+      {
+        "date": "2028-08-15",
+        "name": "Dormition of the Mother of God"
+      },
+      {
+        "date": "2028-11-30",
+        "name": "Saint Andrew's Day"
+      },
+      {
+        "date": "2028-12-01",
+        "name": "National Day"
+      },
+      {
+        "date": "2028-12-25",
+        "name": "Christmas Day"
+      },
+      {
+        "date": "2028-12-26",
+        "name": "Christmas Day"
+      }
+    ]
+  }
+}

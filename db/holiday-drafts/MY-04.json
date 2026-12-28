@@ -1,0 +1,260 @@
+{
+  "region": "MY-04",
+  "name": "Malaysia, 04",
+  "years": {
+    "2026": [
+      {
+        "date": "2026-01-01",
+        "name": "New Year's Day"
+      },
+      {
+        "date": "2026-02-17",
+        "name": "Chinese New Year"
+      },
+      {
+        "date": "2026-02-18",
+        "name": "Chinese New Year (Second Day)"
+      },
+      {
+        "date": "2026-02-20",
+        "name": "Declaration of Independence Day"
+      },
+      {
+        "date": "2026-03-20",
+        "name": "Eid al-Fitr (additional holiday)"
+      },
+      {
+        "date": "2026-03-21",
+        "name": "Eid al-Fitr"
+      },
+      {
+        "date": "2026-03-22",
+        "name": "Eid al-Fitr (Second Day)"
+      },
+      {
+        "date": "2026-03-23",
+        "name": "Eid al-Fitr (Third Day)"
+      },
+      {
+        "date": "2026-03-24",
+        "name": "Eid al-Fitr (Second Day) (observed)"
+      },
+      {
+        "date": "2026-05-01",
+        "name": "Labor Day"
+      },
+      {
+        "date": "2026-05-27",
+        "name": "Eid al-Adha"
+      },
+      {
+        "date": "2026-05-31",
+        "name": "Vesak Day"
+      },
+      {
+        "date": "2026-06-01",
+        "name": "Birthday of HM Yang di-Pertuan Agong"
+      },
+      {
+        "date": "2026-06-02",
+        "name": "Vesak Day (observed)"
+      },
+      {
+        "date": "2026-06-17",
+        "name": "Islamic New Year"
+      },
+      {
+        "date": "2026-08-24",
+        "name": "Birthday of the Governor of Malacca"
+      },
+      {
+        "date": "2026-08-25",
+        "name": "Prophet Muhammad's Birthday"
+      },
+      {
+        "date": "2026-08-31",
+        "name": "National Day"
+      },
+      {
+        "date": "2026-09-16",
+        "name": "Malaysia Day"
+      },
+      {
+        "date": "2026-11-08",
+        "name": "Diwali"
+      },
+      {
+        "date": "2026-11-09",
+        "name": "Diwali (observed)"
+      },
+      {
+        "date": "2026-12-25",
+        "name": "Christmas Day"
+      }
+    ],
+    "2027": [
+      {
+        "date": "2027-01-01",
+        "name": "New Year's Day"
+      },
+      {
+        "date": "2027-02-06",
+        "name": "Chinese New Year"
+      },
+      {
+        "date": "2027-02-07",
+        "name": "Chinese New Year (Second Day)"
+      },
+      {
+        "date": "2027-02-08",
+        "name": "Chinese New Year (Second Day) (observed)"
+      },
+      {
+        "date": "2027-02-20",
+        "name": "Declaration of Independence Day"
+      },
+      {
+        "date": "2027-03-10",
+        "name": "Eid al-Fitr"
+      },
+      {
+        "date": "2027-03-11",
+        "name": "Eid al-Fitr (Second Day)"
+      },
+      {
+        "date": "2027-03-12",
+        "name": "Eid al-Fitr (Third Day)"
+      },
+      {
+        "date": "2027-05-01",
+        "name": "Labor Day"
+      },
+      {
+        "date": "2027-05-17",
+        "name": "Eid al-Adha"
+      },
+      {
+        "date": "2027-05-20",
+        "name": "Vesak Day"
+      },
+      {
+        "date": "2027-06-06",
+        "name": "Islamic New Year"
+      },
+      {
+        "date": "2027-06-07",
+        "name": "Birthday of HM Yang di-Pertuan Agong"
+      },
+      {
+        "date": "2027-08-15",
+        "name": "Prophet Muhammad's Birthday"
+      },
+      {
+        "date": "2027-08-16",
+        "name": "Prophet Muhammad's Birthday (observed)"
+      },
+      {
+        "date": "2027-08-24",
+        "name": "Birthday of the Governor of Malacca"
+      },
+      {
+        "date": "2027-08-31",
+        "name": "National Day"
+      },
+      {
+        "date": "2027-09-16",
+        "name": "Malaysia Day"
+      },
+      {
+        "date": "2027-10-28",
+        "name": "Diwali"
+      },
+      {
+        "date": "2027-12-25",
+        "name": "Christmas Day"
+      }
+    ],
+    "2028": [
+      {
+        "date": "2028-01-01",
+        "name": "New Year's Day"
+      },
+      {
+        "date": "2028-01-26",
+        "name": "Chinese New Year (estimated)"
+      },
+      {
+        "date": "2028-01-27",
+        "name": "Chinese New Year (Second Day) (estimated)"
+      },
+      {
+        "date": "2028-02-20",
+        "name": "Declaration of Independence Day"
+      },
+      {
+        "date": "2028-02-21",
+        "name": "Declaration of Independence Day (observed)"
+      },
+      {
+        "date": "2028-02-27",
+        "name": "Eid al-Fitr (estimated)"
+      },
+      {
+        "date": "2028-02-28",
+        "name": "Eid al-Fitr (Second Day) (estimated)"
+      },
+      {
+        "date": "2028-02-29",
+        "name": "Eid al-Fitr (Third Day) (estimated)"
+      },
+      {
+        "date": "2028-03-01",
+        "name": "Eid al-Fitr (observed, estimated)"
+      },
+      {
+        "date": "2028-05-01",
+        "name": "Labor Day"
+      },
+      {
+        "date": "2028-05-05",
+        "name": "Eid al-Adha (estimated)"
+      },
+      {
+        "date": "2028-05-09",
+        "name": "Vesak Day (estimated)"
+      },
+      {
+        "date": "2028-05-26",
+        "name": "Islamic New Year (estimated)"
+      },
+      {
+        "date": "2028-06-05",
+        "name": "Birthday of HM Yang di-Pertuan Agong"
+      },
+      {
+        "date": "2028-08-04",
+        "name": "Prophet Muhammad's Birthday (estimated)"
+      },
+      {
+        "date": "2028-08-24",
+        "name": "Birthday of the Governor of Malacca"
+      },
+      {
+        "date": "2028-08-31",
+        "name": "National Day"
+      },
+      {
+        "date": "2028-09-16",
+        "name": "Malaysia Day"
+      },
+      {
+        "date": "2028-11-15",
+        "name": "Diwali"
+      },
+      {
+        "date": "2028-12-25",
+        "name": "Christmas Day"
+      }
+    ]
+  }
+}

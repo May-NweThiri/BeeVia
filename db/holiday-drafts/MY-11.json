@@ -1,0 +1,296 @@
+{
+  "region": "MY-11",
+  "name": "Malaysia, 11",
+  "years": {
+    "2026": [
+      {
+        "date": "2026-01-17",
+        "name": "Isra' and Mi'raj"
+      },
+      {
+        "date": "2026-01-18",
+        "name": "Isra' and Mi'raj (observed)"
+      },
+      {
+        "date": "2026-02-17",
+        "name": "Chinese New Year"
+      },
+      {
+        "date": "2026-02-18",
+        "name": "Chinese New Year (Second Day)"
+      },
+      {
+        "date": "2026-03-04",
+        "name": "Anniversary of the Installation of the Sultan of Terengganu"
+      },
+      {
+        "date": "2026-03-07",
+        "name": "Nuzul Al-Quran Day"
+      },
+      {
+        "date": "2026-03-08",
+        "name": "Nuzul Al-Quran Day (observed)"
+      },
+      {
+        "date": "2026-03-20",
+        "name": "Eid al-Fitr (additional holiday)"
+      },
+      {
+        "date": "2026-03-21",
+        "name": "Eid al-Fitr"
+      },
+      {
+        "date": "2026-03-22",
+        "name": "Eid al-Fitr (Second Day)"
+      },
+      {
+        "date": "2026-03-23",
+        "name": "Eid al-Fitr (observed)"
+      },
+      {
+        "date": "2026-04-26",
+        "name": "Birthday of the Sultan of Terengganu"
+      },
+      {
+        "date": "2026-05-01",
+        "name": "Labor Day"
+      },
+      {
+        "date": "2026-05-26",
+        "name": "Day of Arafah"
+      },
+      {
+        "date": "2026-05-27",
+        "name": "Eid al-Adha"
+      },
+      {
+        "date": "2026-05-28",
+        "name": "Eid al-Adha (Second Day)"
+      },
+      {
+        "date": "2026-05-31",
+        "name": "Vesak Day"
+      },
+      {
+        "date": "2026-06-01",
+        "name": "Birthday of HM Yang di-Pertuan Agong"
+      },
+      {
+        "date": "2026-06-17",
+        "name": "Islamic New Year"
+      },
+      {
+        "date": "2026-08-25",
+        "name": "Prophet Muhammad's Birthday"
+      },
+      {
+        "date": "2026-08-31",
+        "name": "National Day"
+      },
+      {
+        "date": "2026-09-16",
+        "name": "Malaysia Day"
+      },
+      {
+        "date": "2026-11-08",
+        "name": "Diwali"
+      },
+      {
+        "date": "2026-12-25",
+        "name": "Christmas Day"
+      }
+    ],
+    "2027": [
+      {
+        "date": "2027-01-06",
+        "name": "Isra' and Mi'raj"
+      },
+      {
+        "date": "2027-02-06",
+        "name": "Chinese New Year"
+      },
+      {
+        "date": "2027-02-07",
+        "name": "Chinese New Year (Second Day)"
+      },
+      {
+        "date": "2027-02-08",
+        "name": "Chinese New Year (observed)"
+      },
+      {
+        "date": "2027-02-24",
+        "name": "Nuzul Al-Quran Day"
+      },
+      {
+        "date": "2027-03-04",
+        "name": "Anniversary of the Installation of the Sultan of Terengganu"
+      },
+      {
+        "date": "2027-03-10",
+        "name": "Eid al-Fitr"
+      },
+      {
+        "date": "2027-03-11",
+        "name": "Eid al-Fitr (Second Day)"
+      },
+      {
+        "date": "2027-04-26",
+        "name": "Birthday of the Sultan of Terengganu"
+      },
+      {
+        "date": "2027-05-01",
+        "name": "Labor Day"
+      },
+      {
+        "date": "2027-05-02",
+        "name": "Labor Day (observed)"
+      },
+      {
+        "date": "2027-05-16",
+        "name": "Day of Arafah"
+      },
+      {
+        "date": "2027-05-17",
+        "name": "Eid al-Adha"
+      },
+      {
+        "date": "2027-05-18",
+        "name": "Eid al-Adha (Second Day)"
+      },
+      {
+        "date": "2027-05-20",
+        "name": "Vesak Day"
+      },
+      {
+        "date": "2027-06-06",
+        "name": "Islamic New Year"
+      },
+      {
+        "date": "2027-06-07",
+        "name": "Birthday of HM Yang di-Pertuan Agong"
+      },
+      {
+        "date": "2027-08-15",
+        "name": "Prophet Muhammad's Birthday"
+      },
+      {
+        "date": "2027-08-31",
+        "name": "National Day"
+      },
+      {
+        "date": "2027-09-16",
+        "name": "Malaysia Day"
+      },
+      {
+        "date": "2027-10-28",
+        "name": "Diwali"
+      },
+      {
+        "date": "2027-12-25",
+        "name": "Christmas Day"
+      },
+      {
+        "date": "2027-12-26",
+        "name": "Isra' and Mi'raj"
+      },
+      {
+        "date": "2027-12-27",
+        "name": "Christmas Day (observed)"
+      }
+    ],
+    "2028": [
+      {
+        "date": "2028-01-26",
+        "name": "Chinese New Year (estimated)"
+      },
+      {
+        "date": "2028-01-27",
+        "name": "Chinese New Year (Second Day) (estimated)"
+      },
+      {
+        "date": "2028-02-13",
+        "name": "Nuzul Al-Quran Day (estimated)"
+      },
+      {
+        "date": "2028-02-27",
+        "name": "Eid al-Fitr (estimated)"
+      },
+      {
+        "date": "2028-02-28",
+        "name": "Eid al-Fitr (Second Day) (estimated)"
+      },
+      {
+        "date": "2028-03-04",
+        "name": "Anniversary of the Installation of the Sultan of Terengganu"
+      },
+      {
+        "date": "2028-03-05",
+        "name": "Anniversary of the Installation of the Sultan of Terengganu (observed)"
+      },
+      {
+        "date": "2028-04-26",
+        "name": "Birthday of the Sultan of Terengganu"
+      },
+      {
+        "date": "2028-05-01",
+        "name": "Labor Day"
+      },
+      {
+        "date": "2028-05-04",
+        "name": "Day of Arafah (estimated)"
+      },
+      {
+        "date": "2028-05-05",
+        "name": "Eid al-Adha (estimated)"
+      },
+      {
+        "date": "2028-05-06",
+        "name": "Eid al-Adha (Second Day) (estimated)"
+      },
+      {
+        "date": "2028-05-07",
+        "name": "Eid al-Adha (Second Day) (observed, estimated)"
+      },
+      {
+        "date": "2028-05-09",
+        "name": "Vesak Day (estimated)"
+      },
+      {
+        "date": "2028-05-26",
+        "name": "Islamic New Year (estimated)"
+      },
+      {
+        "date": "2028-06-05",
+        "name": "Birthday of HM Yang di-Pertuan Agong"
+      },
+      {
+        "date": "2028-08-04",
+        "name": "Prophet Muhammad's Birthday (estimated)"
+      },
+      {
+        "date": "2028-08-31",
+        "name": "National Day"
+      },
+      {
+        "date": "2028-09-16",
+        "name": "Malaysia Day"
+      },
+      {
+        "date": "2028-09-17",
+        "name": "Malaysia Day (observed)"
+      },
+      {
+        "date": "2028-11-15",
+        "name": "Diwali"
+      },
+      {
+        "date": "2028-12-14",
+        "name": "Isra' and Mi'raj (estimated)"
+      },
+      {
+        "date": "2028-12-25",
+        "name": "Christmas Day"
+      }
+    ]
+  }
+}

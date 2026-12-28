@@ -1,0 +1,132 @@
+{
+  "region": "MO-I",
+  "name": "Macau, I",
+  "years": {
+    "2026": [
+      {
+        "date": "2026-01-01",
+        "name": "New Year's Day"
+      },
+      {
+        "date": "2026-02-17",
+        "name": "Chinese New Year's Day"
+      },
+      {
+        "date": "2026-02-18",
+        "name": "The second day of Chinese New Year"
+      },
+      {
+        "date": "2026-02-19",
+        "name": "The third day of Chinese New Year"
+      },
+      {
+        "date": "2026-04-05",
+        "name": "Tomb-Sweeping Day"
+      },
+      {
+        "date": "2026-05-01",
+        "name": "Labor Day"
+      },
+      {
+        "date": "2026-09-26",
+        "name": "The Day following Mid-Autumn Festival"
+      },
+      {
+        "date": "2026-10-01",
+        "name": "National Day of the People's Republic of China"
+      },
+      {
+        "date": "2026-10-18",
+        "name": "Double Ninth Festival"
+      },
+      {
+        "date": "2026-12-20",
+        "name": "Macao S.A.R. Establishment Day"
+      }
+    ],
+    "2027": [
+      {
+        "date": "2027-01-01",
+        "name": "New Year's Day"
+      },
+      {
+        "date": "2027-02-06",
+        "name": "Chinese New Year's Day"
+      },
+      {
+        "date": "2027-02-07",
+        "name": "The second day of Chinese New Year"
+      },
+      {
+        "date": "2027-02-08",
+        "name": "The third day of Chinese New Year"
+      },
+      {
+        "date": "2027-04-05",
+        "name": "Tomb-Sweeping Day"
+      },
+      {
+        "date": "2027-05-01",
+        "name": "Labor Day"
+      },
+      {
+        "date": "2027-09-16",
+        "name": "The Day following Mid-Autumn Festival"
+      },
+      {
+        "date": "2027-10-01",
+        "name": "National Day of the People's Republic of China"
+      },
+      {
+        "date": "2027-10-08",
+        "name": "Double Ninth Festival"
+      },
+      {
+        "date": "2027-12-20",
+        "name": "Macao S.A.R. Establishment Day"
+      }
+    ],
+    "2028": [
+      {
+        "date": "2028-01-01",
+        "name": "New Year's Day"
+      },
+      {
+        "date": "2028-01-26",
+        "name": "Chinese New Year's Day"
+      },
+      {
+        "date": "2028-01-27",
+        "name": "The second day of Chinese New Year"
+      },
+      {
+        "date": "2028-01-28",
+        "name": "The third day of Chinese New Year"
+      },
+      {
+        "date": "2028-04-04",
+        "name": "Tomb-Sweeping Day"
+      },
+      {
+        "date": "2028-05-01",
+        "name": "Labor Day"
+      },
+      {
+        "date": "2028-10-01",
+        "name": "National Day of the People's Republic of China"
+      },
+      {
+        "date": "2028-10-04",
+        "name": "The Day following Mid-Autumn Festival"
+      },
+      {
+        "date": "2028-10-26",
+        "name": "Double Ninth Festival"
+      },
+      {
+        "date": "2028-12-20",
+        "name": "Macao S.A.R. Establishment Day"
+      }
+    ]
+  }
+}

@@ -1,0 +1,220 @@
+{
+  "region": "ID",
+  "name": "Indonesia",
+  "years": {
+    "2026": [
+      {
+        "date": "2026-01-01",
+        "name": "New Year's Day"
+      },
+      {
+        "date": "2026-01-16",
+        "name": "Isra' and Mi'raj"
+      },
+      {
+        "date": "2026-02-17",
+        "name": "Lunar New Year"
+      },
+      {
+        "date": "2026-03-19",
+        "name": "Day of Silence"
+      },
+      {
+        "date": "2026-03-21",
+        "name": "Eid al-Fitr"
+      },
+      {
+        "date": "2026-03-22",
+        "name": "Eid al-Fitr Second Day"
+      },
+      {
+        "date": "2026-04-03",
+        "name": "Good Friday"
+      },
+      {
+        "date": "2026-04-05",
+        "name": "Easter Sunday"
+      },
+      {
+        "date": "2026-05-01",
+        "name": "International Labor Day"
+      },
+      {
+        "date": "2026-05-14",
+        "name": "Ascension Day"
+      },
+      {
+        "date": "2026-05-27",
+        "name": "Eid al-Adha"
+      },
+      {
+        "date": "2026-05-31",
+        "name": "Vesak Day"
+      },
+      {
+        "date": "2026-06-01",
+        "name": "Pancasila Day"
+      },
+      {
+        "date": "2026-06-16",
+        "name": "Islamic New Year"
+      },
+      {
+        "date": "2026-08-17",
+        "name": "Independence Day"
+      },
+      {
+        "date": "2026-08-25",
+        "name": "Prophet's Birthday"
+      },
+      {
+        "date": "2026-12-25",
+        "name": "Christmas Day"
+      }
+    ],
+    "2027": [
+      {
+        "date": "2027-01-01",
+        "name": "New Year's Day"
+      },
+      {
+        "date": "2027-01-05",
+        "name": "Isra' and Mi'raj"
+      },
+      {
+        "date": "2027-02-06",
+        "name": "Lunar New Year"
+      },
+      {
+        "date": "2027-03-08",
+        "name": "Day of Silence"
+      },
+      {
+        "date": "2027-03-10",
+        "name": "Eid al-Fitr"
+      },
+      {
+        "date": "2027-03-11",
+        "name": "Eid al-Fitr Second Day"
+      },
+      {
+        "date": "2027-03-26",
+        "name": "Good Friday"
+      },
+      {
+        "date": "2027-03-28",
+        "name": "Easter Sunday"
+      },
+      {
+        "date": "2027-05-01",
+        "name": "International Labor Day"
+      },
+      {
+        "date": "2027-05-06",
+        "name": "Ascension Day"
+      },
+      {
+        "date": "2027-05-17",
+        "name": "Eid al-Adha"
+      },
+      {
+        "date": "2027-05-20",
+        "name": "Vesak Day"
+      },
+      {
+        "date": "2027-06-01",
+        "name": "Pancasila Day"
+      },
+      {
+        "date": "2027-06-06",
+        "name": "Islamic New Year"
+      },
+      {
+        "date": "2027-08-15",
+        "name": "Prophet's Birthday"
+      },
+      {
+        "date": "2027-08-17",
+        "name": "Independence Day"
+      },
+      {
+        "date": "2027-12-25",
+        "name": "Christmas Day"
+      },
+      {
+        "date": "2027-12-26",
+        "name": "Isra' and Mi'raj"
+      }
+    ],
+    "2028": [
+      {
+        "date": "2028-01-01",
+        "name": "New Year's Day"
+      },
+      {
+        "date": "2028-01-26",
+        "name": "Lunar New Year (estimated)"
+      },
+      {
+        "date": "2028-02-27",
+        "name": "Eid al-Fitr (estimated)"
+      },
+      {
+        "date": "2028-02-28",
+        "name": "Eid al-Fitr Second Day (estimated)"
+      },
+      {
+        "date": "2028-03-26",
+        "name": "Day of Silence"
+      },
+      {
+        "date": "2028-04-14",
+        "name": "Good Friday"
+      },
+      {
+        "date": "2028-04-16",
+        "name": "Easter Sunday"
+      },
+      {
+        "date": "2028-05-01",
+        "name": "International Labor Day"
+      },
+      {
+        "date": "2028-05-05",
+        "name": "Eid al-Adha (estimated)"
+      },
+      {
+        "date": "2028-05-09",
+        "name": "Vesak Day (estimated)"
+      },
+      {
+        "date": "2028-05-25",
+        "name": "Ascension Day"
+      },
+      {
+        "date": "2028-05-26",
+        "name": "Islamic New Year (estimated)"
+      },
+      {
+        "date": "2028-06-01",
+        "name": "Pancasila Day"
+      },
+      {
+        "date": "2028-08-04",
+        "name": "Prophet's Birthday (estimated)"
+      },
+      {
+        "date": "2028-08-17",
+        "name": "Independence Day"
+      },
+      {
+        "date": "2028-12-14",
+        "name": "Isra' and Mi'raj (estimated)"
+      },
+      {
+        "date": "2028-12-25",
+        "name": "Christmas Day"
+      }
+    ]
+  }
+}

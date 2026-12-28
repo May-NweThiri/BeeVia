@@ -1,0 +1,152 @@
+{
+  "region": "CM",
+  "name": "Cameroon",
+  "years": {
+    "2026": [
+      {
+        "date": "2026-01-01",
+        "name": "New Year's Day"
+      },
+      {
+        "date": "2026-02-11",
+        "name": "Youth Day"
+      },
+      {
+        "date": "2026-03-20",
+        "name": "Eid al-Fitr"
+      },
+      {
+        "date": "2026-04-03",
+        "name": "Good Friday"
+      },
+      {
+        "date": "2026-05-01",
+        "name": "Labor Day"
+      },
+      {
+        "date": "2026-05-14",
+        "name": "Ascension Day"
+      },
+      {
+        "date": "2026-05-20",
+        "name": "National Day"
+      },
+      {
+        "date": "2026-05-27",
+        "name": "Eid al-Adha"
+      },
+      {
+        "date": "2026-08-15",
+        "name": "Assumption Day"
+      },
+      {
+        "date": "2026-08-25",
+        "name": "Prophet's Birthday (estimated)"
+      },
+      {
+        "date": "2026-12-25",
+        "name": "Christmas Day"
+      }
+    ],
+    "2027": [
+      {
+        "date": "2027-01-01",
+        "name": "New Year's Day"
+      },
+      {
+        "date": "2027-02-11",
+        "name": "Youth Day"
+      },
+      {
+        "date": "2027-03-09",
+        "name": "Eid al-Fitr (estimated)"
+      },
+      {
+        "date": "2027-03-26",
+        "name": "Good Friday"
+      },
+      {
+        "date": "2027-05-01",
+        "name": "Labor Day"
+      },
+      {
+        "date": "2027-05-06",
+        "name": "Ascension Day"
+      },
+      {
+        "date": "2027-05-16",
+        "name": "Eid al-Adha (estimated)"
+      },
+      {
+        "date": "2027-05-17",
+        "name": "Eid al-Adha (observed, estimated)"
+      },
+      {
+        "date": "2027-05-20",
+        "name": "National Day"
+      },
+      {
+        "date": "2027-08-14",
+        "name": "Prophet's Birthday (estimated)"
+      },
+      {
+        "date": "2027-08-15",
+        "name": "Assumption Day"
+      },
+      {
+        "date": "2027-08-16",
+        "name": "Assumption Day (observed)"
+      },
+      {
+        "date": "2027-12-25",
+        "name": "Christmas Day"
+      }
+    ],
+    "2028": [
+      {
+        "date": "2028-01-01",
+        "name": "New Year's Day"
+      },
+      {
+        "date": "2028-02-11",
+        "name": "Youth Day"
+      },
+      {
+        "date": "2028-02-26",
+        "name": "Eid al-Fitr (estimated)"
+      },
+      {
+        "date": "2028-04-14",
+        "name": "Good Friday"
+      },
+      {
+        "date": "2028-05-01",
+        "name": "Labor Day"
+      },
+      {
+        "date": "2028-05-05",
+        "name": "Eid al-Adha (estimated)"
+      },
+      {
+        "date": "2028-05-20",
+        "name": "National Day"
+      },
+      {
+        "date": "2028-05-25",
+        "name": "Ascension Day"
+      },
+      {
+        "date": "2028-08-03",
+        "name": "Prophet's Birthday (estimated)"
+      },
+      {
+        "date": "2028-08-15",
+        "name": "Assumption Day"
+      },
+      {
+        "date": "2028-12-25",
+        "name": "Christmas Day"
+      }
+    ]
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "region": "MZ",
+  "name": "Mozambique",
+  "years": {
+    "2026": [
+      {
+        "date": "2026-01-01",
+        "name": "International Fraternalism Day"
+      },
+      {
+        "date": "2026-02-03",
+        "name": "Heroes' Day"
+      },
+      {
+        "date": "2026-04-07",
+        "name": "Women's Day"
+      },
+      {
+        "date": "2026-05-01",
+        "name": "International Workers' Day"
+      },
+      {
+        "date": "2026-06-25",
+        "name": "National Independence Day"
+      },
+      {
+        "date": "2026-09-07",
+        "name": "Victory Day"
+      },
+      {
+        "date": "2026-09-25",
+        "name": "Armed Forces Day"
+      },
+      {
+        "date": "2026-10-04",
+        "name": "Peace and Reconciliation Day"
+      },
+      {
+        "date": "2026-10-05",
+        "name": "Peace and Reconciliation Day (observed)"
+      },
+      {
+        "date": "2026-12-25",
+        "name": "Family Day"
+      }
+    ],
+    "2027": [
+      {
+        "date": "2027-01-01",
+        "name": "International Fraternalism Day"
+      },
+      {
+        "date": "2027-02-03",
+        "name": "Heroes' Day"
+      },
+      {
+        "date": "2027-04-07",
+        "name": "Women's Day"
+      },
+      {
+        "date": "2027-05-01",
+        "name": "International Workers' Day"
+      },
+      {
+        "date": "2027-06-25",
+        "name": "National Independence Day"
+      },
+      {
+        "date": "2027-09-07",
+        "name": "Victory Day"
+      },
+      {
+        "date": "2027-09-25",
+        "name": "Armed Forces Day"
+      },
+      {
+        "date": "2027-10-04",
+        "name": "Peace and Reconciliation Day"
+      },
+      {
+        "date": "2027-12-25",
+        "name": "Family Day"
+      }
+    ],
+    "2028": [
+      {
+        "date": "2028-01-01",
+        "name": "International Fraternalism Day"
+      },
+      {
+        "date": "2028-02-03",
+        "name": "Heroes' Day"
+      },
+      {
+        "date": "2028-04-07",
+        "name": "Women's Day"
+      },
+      {
+        "date": "2028-05-01",
+        "name": "International Workers' Day"
+      },
+      {
+        "date": "2028-06-25",
+        "name": "National Independence Day"
+      },
+      {
+        "date": "2028-06-26",
+        "name": "National Independence Day (observed)"
+      },
+      {
+        "date": "2028-09-07",
+        "name": "Victory Day"
+      },
+      {
+        "date": "2028-09-25",
+        "name": "Armed Forces Day"
+      },
+      {
+        "date": "2028-10-04",
+        "name": "Peace and Reconciliation Day"
+      },
+      {
+        "date": "2028-12-25",
+        "name": "Family Day"
+      }
+    ]
+  }
+}

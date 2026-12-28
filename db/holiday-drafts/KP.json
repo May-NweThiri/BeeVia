@@ -1,0 +1,276 @@
+{
+  "region": "KP",
+  "name": "North Korea",
+  "years": {
+    "2026": [
+      {
+        "date": "2026-01-01",
+        "name": "New Year's Day"
+      },
+      {
+        "date": "2026-02-08",
+        "name": "Founding Day of the Korean People's Army"
+      },
+      {
+        "date": "2026-02-16",
+        "name": "Day of the Shining Star"
+      },
+      {
+        "date": "2026-02-17",
+        "name": "Day of the Shining Star"
+      },
+      {
+        "date": "2026-02-17",
+        "name": "Korean New Year"
+      },
+      {
+        "date": "2026-03-03",
+        "name": "Daeboreum"
+      },
+      {
+        "date": "2026-03-08",
+        "name": "International Women's Day"
+      },
+      {
+        "date": "2026-04-05",
+        "name": "Cheongmyeong Festival"
+      },
+      {
+        "date": "2026-04-15",
+        "name": "Day of the Sun"
+      },
+      {
+        "date": "2026-04-16",
+        "name": "Day of the Sun"
+      },
+      {
+        "date": "2026-04-25",
+        "name": "Founding Day of the Korean People's Revolutionary Army"
+      },
+      {
+        "date": "2026-05-01",
+        "name": "International Workers' Day"
+      },
+      {
+        "date": "2026-06-06",
+        "name": "Foundation Day of the Korean Children's Union"
+      },
+      {
+        "date": "2026-07-27",
+        "name": "Day of Victory in the Great Fatherland Liberation War"
+      },
+      {
+        "date": "2026-08-15",
+        "name": "Liberation Day"
+      },
+      {
+        "date": "2026-08-25",
+        "name": "Day of Songun"
+      },
+      {
+        "date": "2026-08-28",
+        "name": "Youth Day"
+      },
+      {
+        "date": "2026-09-09",
+        "name": "Founding Day of the DPRK"
+      },
+      {
+        "date": "2026-09-25",
+        "name": "Chuseok"
+      },
+      {
+        "date": "2026-10-10",
+        "name": "Foundation Day of the Workers' Party of Korea"
+      },
+      {
+        "date": "2026-11-16",
+        "name": "Mother's Day"
+      },
+      {
+        "date": "2026-12-27",
+        "name": "Socialist Constitution Day"
+      }
+    ],
+    "2027": [
+      {
+        "date": "2027-01-01",
+        "name": "New Year's Day"
+      },
+      {
+        "date": "2027-02-07",
+        "name": "Korean New Year"
+      },
+      {
+        "date": "2027-02-08",
+        "name": "Founding Day of the Korean People's Army"
+      },
+      {
+        "date": "2027-02-16",
+        "name": "Day of the Shining Star"
+      },
+      {
+        "date": "2027-02-17",
+        "name": "Day of the Shining Star"
+      },
+      {
+        "date": "2027-02-21",
+        "name": "Daeboreum"
+      },
+      {
+        "date": "2027-03-08",
+        "name": "International Women's Day"
+      },
+      {
+        "date": "2027-04-05",
+        "name": "Cheongmyeong Festival"
+      },
+      {
+        "date": "2027-04-15",
+        "name": "Day of the Sun"
+      },
+      {
+        "date": "2027-04-16",
+        "name": "Day of the Sun"
+      },
+      {
+        "date": "2027-04-25",
+        "name": "Founding Day of the Korean People's Revolutionary Army"
+      },
+      {
+        "date": "2027-05-01",
+        "name": "International Workers' Day"
+      },
+      {
+        "date": "2027-06-06",
+        "name": "Foundation Day of the Korean Children's Union"
+      },
+      {
+        "date": "2027-07-27",
+        "name": "Day of Victory in the Great Fatherland Liberation War"
+      },
+      {
+        "date": "2027-08-15",
+        "name": "Liberation Day"
+      },
+      {
+        "date": "2027-08-25",
+        "name": "Day of Songun"
+      },
+      {
+        "date": "2027-08-28",
+        "name": "Youth Day"
+      },
+      {
+        "date": "2027-09-09",
+        "name": "Founding Day of the DPRK"
+      },
+      {
+        "date": "2027-09-15",
+        "name": "Chuseok"
+      },
+      {
+        "date": "2027-10-10",
+        "name": "Foundation Day of the Workers' Party of Korea"
+      },
+      {
+        "date": "2027-11-16",
+        "name": "Mother's Day"
+      },
+      {
+        "date": "2027-12-27",
+        "name": "Socialist Constitution Day"
+      }
+    ],
+    "2028": [
+      {
+        "date": "2028-01-01",
+        "name": "New Year's Day"
+      },
+      {
+        "date": "2028-01-27",
+        "name": "Korean New Year"
+      },
+      {
+        "date": "2028-02-08",
+        "name": "Founding Day of the Korean People's Army"
+      },
+      {
+        "date": "2028-02-10",
+        "name": "Daeboreum"
+      },
+      {
+        "date": "2028-02-16",
+        "name": "Day of the Shining Star"
+      },
+      {
+        "date": "2028-02-17",
+        "name": "Day of the Shining Star"
+      },
+      {
+        "date": "2028-03-08",
+        "name": "International Women's Day"
+      },
+      {
+        "date": "2028-04-04",
+        "name": "Cheongmyeong Festival"
+      },
+      {
+        "date": "2028-04-15",
+        "name": "Day of the Sun"
+      },
+      {
+        "date": "2028-04-16",
+        "name": "Day of the Sun"
+      },
+      {
+        "date": "2028-04-25",
+        "name": "Founding Day of the Korean People's Revolutionary Army"
+      },
+      {
+        "date": "2028-05-01",
+        "name": "International Workers' Day"
+      },
+      {
+        "date": "2028-06-06",
+        "name": "Foundation Day of the Korean Children's Union"
+      },
+      {
+        "date": "2028-07-27",
+        "name": "Day of Victory in the Great Fatherland Liberation War"
+      },
+      {
+        "date": "2028-08-15",
+        "name": "Liberation Day"
+      },
+      {
+        "date": "2028-08-25",
+        "name": "Day of Songun"
+      },
+      {
+        "date": "2028-08-28",
+        "name": "Youth Day"
+      },
+      {
+        "date": "2028-09-09",
+        "name": "Founding Day of the DPRK"
+      },
+      {
+        "date": "2028-10-03",
+        "name": "Chuseok"
+      },
+      {
+        "date": "2028-10-10",
+        "name": "Foundation Day of the Workers' Party of Korea"
+      },
+      {
+        "date": "2028-11-16",
+        "name": "Mother's Day"
+      },
+      {
+        "date": "2028-12-27",
+        "name": "Socialist Constitution Day"
+      }
+    ]
+  }
+}

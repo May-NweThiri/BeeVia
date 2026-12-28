@@ -1,0 +1,156 @@
+{
+  "region": "DO",
+  "name": "Dominican Republic",
+  "years": {
+    "2026": [
+      {
+        "date": "2026-01-01",
+        "name": "New Year's Day"
+      },
+      {
+        "date": "2026-01-05",
+        "name": "Epiphany"
+      },
+      {
+        "date": "2026-01-21",
+        "name": "Lady of Altagracia"
+      },
+      {
+        "date": "2026-01-26",
+        "name": "Juan Pablo Duarte Day"
+      },
+      {
+        "date": "2026-02-27",
+        "name": "National Independence Day"
+      },
+      {
+        "date": "2026-04-03",
+        "name": "Good Friday"
+      },
+      {
+        "date": "2026-05-04",
+        "name": "Labor Day"
+      },
+      {
+        "date": "2026-06-04",
+        "name": "Corpus Christi"
+      },
+      {
+        "date": "2026-08-16",
+        "name": "Restoration Day"
+      },
+      {
+        "date": "2026-09-24",
+        "name": "Our Lady of Mercedes Day"
+      },
+      {
+        "date": "2026-11-09",
+        "name": "Constitution Day"
+      },
+      {
+        "date": "2026-12-25",
+        "name": "Christmas Day"
+      }
+    ],
+    "2027": [
+      {
+        "date": "2027-01-01",
+        "name": "New Year's Day"
+      },
+      {
+        "date": "2027-01-04",
+        "name": "Epiphany"
+      },
+      {
+        "date": "2027-01-21",
+        "name": "Lady of Altagracia"
+      },
+      {
+        "date": "2027-01-25",
+        "name": "Juan Pablo Duarte Day"
+      },
+      {
+        "date": "2027-02-27",
+        "name": "National Independence Day"
+      },
+      {
+        "date": "2027-03-26",
+        "name": "Good Friday"
+      },
+      {
+        "date": "2027-05-01",
+        "name": "Labor Day"
+      },
+      {
+        "date": "2027-05-27",
+        "name": "Corpus Christi"
+      },
+      {
+        "date": "2027-08-16",
+        "name": "Restoration Day"
+      },
+      {
+        "date": "2027-09-24",
+        "name": "Our Lady of Mercedes Day"
+      },
+      {
+        "date": "2027-11-06",
+        "name": "Constitution Day"
+      },
+      {
+        "date": "2027-12-25",
+        "name": "Christmas Day"
+      }
+    ],
+    "2028": [
+      {
+        "date": "2028-01-01",
+        "name": "New Year's Day"
+      },
+      {
+        "date": "2028-01-10",
+        "name": "Epiphany"
+      },
+      {
+        "date": "2028-01-21",
+        "name": "Lady of Altagracia"
+      },
+      {
+        "date": "2028-01-24",
+        "name": "Juan Pablo Duarte Day"
+      },
+      {
+        "date": "2028-02-27",
+        "name": "National Independence Day"
+      },
+      {
+        "date": "2028-04-14",
+        "name": "Good Friday"
+      },
+      {
+        "date": "2028-05-01",
+        "name": "Labor Day"
+      },
+      {
+        "date": "2028-06-15",
+        "name": "Corpus Christi"
+      },
+      {
+        "date": "2028-08-16",
+        "name": "Restoration Day"
+      },
+      {
+        "date": "2028-09-24",
+        "name": "Our Lady of Mercedes Day"
+      },
+      {
+        "date": "2028-11-06",
+        "name": "Constitution Day"
+      },
+      {
+        "date": "2028-12-25",
+        "name": "Christmas Day"
+      }
+    ]
+  }
+}

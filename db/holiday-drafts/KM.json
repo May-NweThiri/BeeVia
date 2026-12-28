@@ -1,0 +1,168 @@
+{
+  "region": "KM",
+  "name": "Comoros",
+  "years": {
+    "2026": [
+      {
+        "date": "2026-01-01",
+        "name": "New Year's Day"
+      },
+      {
+        "date": "2026-02-17",
+        "name": "National Reconciliation Day"
+      },
+      {
+        "date": "2026-03-19",
+        "name": "Eid al-Fitr (estimated)"
+      },
+      {
+        "date": "2026-03-20",
+        "name": "Eid al-Fitr (estimated)"
+      },
+      {
+        "date": "2026-03-21",
+        "name": "Eid al-Fitr (estimated)"
+      },
+      {
+        "date": "2026-05-01",
+        "name": "International Labor Day"
+      },
+      {
+        "date": "2026-05-27",
+        "name": "Eid al-Adha (estimated)"
+      },
+      {
+        "date": "2026-05-28",
+        "name": "Eid al-Adha (estimated)"
+      },
+      {
+        "date": "2026-06-16",
+        "name": "Islamic New Year (estimated)"
+      },
+      {
+        "date": "2026-07-06",
+        "name": "Independence Day"
+      },
+      {
+        "date": "2026-07-07",
+        "name": "Day after Independence Day"
+      },
+      {
+        "date": "2026-08-25",
+        "name": "Prophet's Birthday (estimated)"
+      },
+      {
+        "date": "2026-11-12",
+        "name": "Day of the Admission of the Comoros to the United Nations"
+      }
+    ],
+    "2027": [
+      {
+        "date": "2027-01-01",
+        "name": "New Year's Day"
+      },
+      {
+        "date": "2027-02-17",
+        "name": "National Reconciliation Day"
+      },
+      {
+        "date": "2027-03-09",
+        "name": "Eid al-Fitr (estimated)"
+      },
+      {
+        "date": "2027-03-10",
+        "name": "Eid al-Fitr (estimated)"
+      },
+      {
+        "date": "2027-03-11",
+        "name": "Eid al-Fitr (estimated)"
+      },
+      {
+        "date": "2027-05-01",
+        "name": "International Labor Day"
+      },
+      {
+        "date": "2027-05-16",
+        "name": "Eid al-Adha (estimated)"
+      },
+      {
+        "date": "2027-05-17",
+        "name": "Eid al-Adha (estimated)"
+      },
+      {
+        "date": "2027-06-06",
+        "name": "Islamic New Year (estimated)"
+      },
+      {
+        "date": "2027-07-06",
+        "name": "Independence Day"
+      },
+      {
+        "date": "2027-07-07",
+        "name": "Day after Independence Day"
+      },
+      {
+        "date": "2027-08-14",
+        "name": "Prophet's Birthday (estimated)"
+      },
+      {
+        "date": "2027-11-12",
+        "name": "Day of the Admission of the Comoros to the United Nations"
+      }
+    ],
+    "2028": [
+      {
+        "date": "2028-01-01",
+        "name": "New Year's Day"
+      },
+      {
+        "date": "2028-02-17",
+        "name": "National Reconciliation Day"
+      },
+      {
+        "date": "2028-02-26",
+        "name": "Eid al-Fitr (estimated)"
+      },
+      {
+        "date": "2028-02-27",
+        "name": "Eid al-Fitr (estimated)"
+      },
+      {
+        "date": "2028-02-28",
+        "name": "Eid al-Fitr (estimated)"
+      },
+      {
+        "date": "2028-05-01",
+        "name": "International Labor Day"
+      },
+      {
+        "date": "2028-05-05",
+        "name": "Eid al-Adha (estimated)"
+      },
+      {
+        "date": "2028-05-06",
+        "name": "Eid al-Adha (estimated)"
+      },
+      {
+        "date": "2028-05-25",
+        "name": "Islamic New Year (estimated)"
+      },
+      {
+        "date": "2028-07-06",
+        "name": "Independence Day"
+      },
+      {
+        "date": "2028-07-07",
+        "name": "Day after Independence Day"
+      },
+      {
+        "date": "2028-08-03",
+        "name": "Prophet's Birthday (estimated)"
+      },
+      {
+        "date": "2028-11-12",
+        "name": "Day of the Admission of the Comoros to the United Nations"
+      }
+    ]
+  }
+}

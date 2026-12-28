@@ -1,0 +1,144 @@
+{
+  "region": "EH",
+  "name": "Western Sahara",
+  "years": {
+    "2026": [
+      {
+        "date": "2026-02-27",
+        "name": "Proclamation of the SADR"
+      },
+      {
+        "date": "2026-03-08",
+        "name": "First Martyr"
+      },
+      {
+        "date": "2026-03-20",
+        "name": "Eid al-Fitr (estimated)"
+      },
+      {
+        "date": "2026-05-10",
+        "name": "Creation of the Polisario Front"
+      },
+      {
+        "date": "2026-05-20",
+        "name": "Commencement of the Armed Struggle"
+      },
+      {
+        "date": "2026-05-27",
+        "name": "Eid al-Adha (estimated)"
+      },
+      {
+        "date": "2026-06-09",
+        "name": "Martyrs' Day"
+      },
+      {
+        "date": "2026-06-16",
+        "name": "Islamic New Year (estimated)"
+      },
+      {
+        "date": "2026-06-17",
+        "name": "Uprising Day"
+      },
+      {
+        "date": "2026-08-25",
+        "name": "Prophet's Birthday (estimated)"
+      },
+      {
+        "date": "2026-10-12",
+        "name": "National Unity Day"
+      }
+    ],
+    "2027": [
+      {
+        "date": "2027-02-27",
+        "name": "Proclamation of the SADR"
+      },
+      {
+        "date": "2027-03-08",
+        "name": "First Martyr"
+      },
+      {
+        "date": "2027-03-09",
+        "name": "Eid al-Fitr (estimated)"
+      },
+      {
+        "date": "2027-05-10",
+        "name": "Creation of the Polisario Front"
+      },
+      {
+        "date": "2027-05-16",
+        "name": "Eid al-Adha (estimated)"
+      },
+      {
+        "date": "2027-05-20",
+        "name": "Commencement of the Armed Struggle"
+      },
+      {
+        "date": "2027-06-06",
+        "name": "Islamic New Year (estimated)"
+      },
+      {
+        "date": "2027-06-09",
+        "name": "Martyrs' Day"
+      },
+      {
+        "date": "2027-06-17",
+        "name": "Uprising Day"
+      },
+      {
+        "date": "2027-08-14",
+        "name": "Prophet's Birthday (estimated)"
+      },
+      {
+        "date": "2027-10-12",
+        "name": "National Unity Day"
+      }
+    ],
+    "2028": [
+      {
+        "date": "2028-02-26",
+        "name": "Eid al-Fitr (estimated)"
+      },
+      {
+        "date": "2028-02-27",
+        "name": "Proclamation of the SADR"
+      },
+      {
+        "date": "2028-03-08",
+        "name": "First Martyr"
+      },
+      {
+        "date": "2028-05-05",
+        "name": "Eid al-Adha (estimated)"
+      },
+      {
+        "date": "2028-05-10",
+        "name": "Creation of the Polisario Front"
+      },
+      {
+        "date": "2028-05-20",
+        "name": "Commencement of the Armed Struggle"
+      },
+      {
+        "date": "2028-05-25",
+        "name": "Islamic New Year (estimated)"
+      },
+      {
+        "date": "2028-06-09",
+        "name": "Martyrs' Day"
+      },
+      {
+        "date": "2028-06-17",
+        "name": "Uprising Day"
+      },
+      {
+        "date": "2028-08-03",
+        "name": "Prophet's Birthday (estimated)"
+      },
+      {
+        "date": "2028-10-12",
+        "name": "National Unity Day"
+      }
+    ]
+  }
+}

@@ -1,36 +1,76 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# AcadeHive
 
-## Getting Started
+One Hive. Connected Education.
 
-First, run the development server:
+This repository has three folders:
+
+- `web` — the Next.js app
+- `db` — PostgreSQL schema and Drizzle migrations
+- `engine` — the timetable engine, built last
+
+## Start on a new computer
+
+You need Node.js 22, npm, and Docker.
+
+1. Clone this repository and open the folder.
+
+2. Copy the example environment file:
+
+```bash
+cp .env.example .env
+```
+
+3. Start PostgreSQL:
+
+```bash
+docker compose up -d
+```
+
+4. Install packages:
+
+```bash
+npm install
+```
+
+5. Create the tables and local sample data:
+
+```bash
+npm run db:migrate
+npm run db:seed
+```
+
+Local sample accounts use the password `Hive-local-2027`:
+
+- `nilar@example.test` — New Vision admin
+- `hnin@example.test` — New Vision teacher
+- `mya@example.test` — New Vision student
+- `owner@example.test` — platform owner
+
+To create a platform owner on a new database:
+
+```bash
+npm run create-owner
+```
+
+6. Start the app:
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+7. Open [http://localhost:3000](http://localhost:3000). You should see the AcadeHive front page. Sign in to open your own area.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+The shared look is on [http://localhost:3000/style](http://localhost:3000/style).
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Checks
 
-## Learn More
+```bash
+npm run typecheck
+npm run lint
+npm test
+npm run test:db
+npx playwright install chromium
+npm run test:e2e
+```
 
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Playwright starts the app if it is not already running.

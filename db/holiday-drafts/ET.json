@@ -1,0 +1,156 @@
+{
+  "region": "ET",
+  "name": "Ethiopia",
+  "years": {
+    "2026": [
+      {
+        "date": "2026-01-07",
+        "name": "Christmas Day"
+      },
+      {
+        "date": "2026-01-19",
+        "name": "Epiphany"
+      },
+      {
+        "date": "2026-03-02",
+        "name": "Adwa Victory Day"
+      },
+      {
+        "date": "2026-03-20",
+        "name": "Eid al-Fitr (estimated)"
+      },
+      {
+        "date": "2026-04-10",
+        "name": "Good Friday"
+      },
+      {
+        "date": "2026-04-12",
+        "name": "Easter Sunday"
+      },
+      {
+        "date": "2026-05-01",
+        "name": "International Workers' Day"
+      },
+      {
+        "date": "2026-05-05",
+        "name": "Ethiopian Patriots' Victory Day"
+      },
+      {
+        "date": "2026-05-27",
+        "name": "Eid al-Adha (estimated)"
+      },
+      {
+        "date": "2026-08-25",
+        "name": "Prophet's Birthday (estimated)"
+      },
+      {
+        "date": "2026-09-11",
+        "name": "Ethiopian New Year"
+      },
+      {
+        "date": "2026-09-27",
+        "name": "Finding of True Cross"
+      }
+    ],
+    "2027": [
+      {
+        "date": "2027-01-07",
+        "name": "Christmas Day"
+      },
+      {
+        "date": "2027-01-19",
+        "name": "Epiphany"
+      },
+      {
+        "date": "2027-03-02",
+        "name": "Adwa Victory Day"
+      },
+      {
+        "date": "2027-03-09",
+        "name": "Eid al-Fitr (estimated)"
+      },
+      {
+        "date": "2027-04-30",
+        "name": "Good Friday"
+      },
+      {
+        "date": "2027-05-01",
+        "name": "International Workers' Day"
+      },
+      {
+        "date": "2027-05-02",
+        "name": "Easter Sunday"
+      },
+      {
+        "date": "2027-05-05",
+        "name": "Ethiopian Patriots' Victory Day"
+      },
+      {
+        "date": "2027-05-16",
+        "name": "Eid al-Adha (estimated)"
+      },
+      {
+        "date": "2027-08-14",
+        "name": "Prophet's Birthday (estimated)"
+      },
+      {
+        "date": "2027-09-12",
+        "name": "Ethiopian New Year"
+      },
+      {
+        "date": "2027-09-28",
+        "name": "Finding of True Cross"
+      }
+    ],
+    "2028": [
+      {
+        "date": "2028-01-07",
+        "name": "Christmas Day"
+      },
+      {
+        "date": "2028-01-20",
+        "name": "Epiphany"
+      },
+      {
+        "date": "2028-02-26",
+        "name": "Eid al-Fitr (estimated)"
+      },
+      {
+        "date": "2028-03-02",
+        "name": "Adwa Victory Day"
+      },
+      {
+        "date": "2028-04-14",
+        "name": "Good Friday"
+      },
+      {
+        "date": "2028-04-16",
+        "name": "Easter Sunday"
+      },
+      {
+        "date": "2028-05-01",
+        "name": "International Workers' Day"
+      },
+      {
+        "date": "2028-05-05",
+        "name": "Eid al-Adha (estimated)"
+      },
+      {
+        "date": "2028-05-05",
+        "name": "Ethiopian Patriots' Victory Day"
+      },
+      {
+        "date": "2028-08-03",
+        "name": "Prophet's Birthday (estimated)"
+      },
+      {
+        "date": "2028-09-11",
+        "name": "Ethiopian New Year"
+      },
+      {
+        "date": "2028-09-27",
+        "name": "Finding of True Cross"
+      }
+    ]
+  }
+}

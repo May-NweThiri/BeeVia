@@ -1,0 +1,168 @@
+{
+  "region": "AM-SU",
+  "name": "Armenia, SU",
+  "years": {
+    "2026": [
+      {
+        "date": "2026-01-01",
+        "name": "New Year's Day"
+      },
+      {
+        "date": "2026-01-02",
+        "name": "New Year's Day"
+      },
+      {
+        "date": "2026-01-06",
+        "name": "Christmas and Epiphany"
+      },
+      {
+        "date": "2026-01-27",
+        "name": "Day of Remembrance for the Fallen Defenders of the Fatherland"
+      },
+      {
+        "date": "2026-01-28",
+        "name": "Army Day"
+      },
+      {
+        "date": "2026-03-08",
+        "name": "Women's Day"
+      },
+      {
+        "date": "2026-04-24",
+        "name": "Day of Remembrance of the Victims of Armenian Genocide"
+      },
+      {
+        "date": "2026-05-01",
+        "name": "Labor Day"
+      },
+      {
+        "date": "2026-05-09",
+        "name": "Victory and Peace Day"
+      },
+      {
+        "date": "2026-05-28",
+        "name": "Republic Day"
+      },
+      {
+        "date": "2026-07-05",
+        "name": "Constitution Day"
+      },
+      {
+        "date": "2026-09-21",
+        "name": "Independence Day"
+      },
+      {
+        "date": "2026-12-31",
+        "name": "New Year's Eve"
+      }
+    ],
+    "2027": [
+      {
+        "date": "2027-01-01",
+        "name": "New Year's Day"
+      },
+      {
+        "date": "2027-01-02",
+        "name": "New Year's Day"
+      },
+      {
+        "date": "2027-01-06",
+        "name": "Christmas and Epiphany"
+      },
+      {
+        "date": "2027-01-27",
+        "name": "Day of Remembrance for the Fallen Defenders of the Fatherland"
+      },
+      {
+        "date": "2027-01-28",
+        "name": "Army Day"
+      },
+      {
+        "date": "2027-03-08",
+        "name": "Women's Day"
+      },
+      {
+        "date": "2027-04-24",
+        "name": "Day of Remembrance of the Victims of Armenian Genocide"
+      },
+      {
+        "date": "2027-05-01",
+        "name": "Labor Day"
+      },
+      {
+        "date": "2027-05-09",
+        "name": "Victory and Peace Day"
+      },
+      {
+        "date": "2027-05-28",
+        "name": "Republic Day"
+      },
+      {
+        "date": "2027-07-05",
+        "name": "Constitution Day"
+      },
+      {
+        "date": "2027-09-21",
+        "name": "Independence Day"
+      },
+      {
+        "date": "2027-12-31",
+        "name": "New Year's Eve"
+      }
+    ],
+    "2028": [
+      {
+        "date": "2028-01-01",
+        "name": "New Year's Day"
+      },
+      {
+        "date": "2028-01-02",
+        "name": "New Year's Day"
+      },
+      {
+        "date": "2028-01-06",
+        "name": "Christmas and Epiphany"
+      },
+      {
+        "date": "2028-01-27",
+        "name": "Day of Remembrance for the Fallen Defenders of the Fatherland"
+      },
+      {
+        "date": "2028-01-28",
+        "name": "Army Day"
+      },
+      {
+        "date": "2028-03-08",
+        "name": "Women's Day"
+      },
+      {
+        "date": "2028-04-24",
+        "name": "Day of Remembrance of the Victims of Armenian Genocide"
+      },
+      {
+        "date": "2028-05-01",
+        "name": "Labor Day"
+      },
+      {
+        "date": "2028-05-09",
+        "name": "Victory and Peace Day"
+      },
+      {
+        "date": "2028-05-28",
+        "name": "Republic Day"
+      },
+      {
+        "date": "2028-07-05",
+        "name": "Constitution Day"
+      },
+      {
+        "date": "2028-09-21",
+        "name": "Independence Day"
+      },
+      {
+        "date": "2028-12-31",
+        "name": "New Year's Eve"
+      }
+    ]
+  }
+}

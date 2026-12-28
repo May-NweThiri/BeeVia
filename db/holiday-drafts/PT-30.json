@@ -1,0 +1,192 @@
+{
+  "region": "PT-30",
+  "name": "Portugal, 30",
+  "years": {
+    "2026": [
+      {
+        "date": "2026-01-01",
+        "name": "New Year's Day"
+      },
+      {
+        "date": "2026-04-03",
+        "name": "Good Friday"
+      },
+      {
+        "date": "2026-04-05",
+        "name": "Easter Sunday"
+      },
+      {
+        "date": "2026-04-25",
+        "name": "Freedom Day"
+      },
+      {
+        "date": "2026-05-01",
+        "name": "Labor Day"
+      },
+      {
+        "date": "2026-06-04",
+        "name": "Corpus Christi"
+      },
+      {
+        "date": "2026-06-10",
+        "name": "Day of Portugal, Camões, and the Portuguese Communities"
+      },
+      {
+        "date": "2026-07-01",
+        "name": "Day of the Autonomous Region of Madeira and the Madeiran Communities"
+      },
+      {
+        "date": "2026-08-15",
+        "name": "Assumption Day"
+      },
+      {
+        "date": "2026-10-05",
+        "name": "Republic Day"
+      },
+      {
+        "date": "2026-11-01",
+        "name": "All Saints' Day"
+      },
+      {
+        "date": "2026-12-01",
+        "name": "Restoration of Independence Day"
+      },
+      {
+        "date": "2026-12-08",
+        "name": "Immaculate Conception"
+      },
+      {
+        "date": "2026-12-25",
+        "name": "Christmas Day"
+      },
+      {
+        "date": "2026-12-26",
+        "name": "1st Octave"
+      }
+    ],
+    "2027": [
+      {
+        "date": "2027-01-01",
+        "name": "New Year's Day"
+      },
+      {
+        "date": "2027-03-26",
+        "name": "Good Friday"
+      },
+      {
+        "date": "2027-03-28",
+        "name": "Easter Sunday"
+      },
+      {
+        "date": "2027-04-25",
+        "name": "Freedom Day"
+      },
+      {
+        "date": "2027-05-01",
+        "name": "Labor Day"
+      },
+      {
+        "date": "2027-05-27",
+        "name": "Corpus Christi"
+      },
+      {
+        "date": "2027-06-10",
+        "name": "Day of Portugal, Camões, and the Portuguese Communities"
+      },
+      {
+        "date": "2027-07-01",
+        "name": "Day of the Autonomous Region of Madeira and the Madeiran Communities"
+      },
+      {
+        "date": "2027-08-15",
+        "name": "Assumption Day"
+      },
+      {
+        "date": "2027-10-05",
+        "name": "Republic Day"
+      },
+      {
+        "date": "2027-11-01",
+        "name": "All Saints' Day"
+      },
+      {
+        "date": "2027-12-01",
+        "name": "Restoration of Independence Day"
+      },
+      {
+        "date": "2027-12-08",
+        "name": "Immaculate Conception"
+      },
+      {
+        "date": "2027-12-25",
+        "name": "Christmas Day"
+      },
+      {
+        "date": "2027-12-26",
+        "name": "1st Octave"
+      }
+    ],
+    "2028": [
+      {
+        "date": "2028-01-01",
+        "name": "New Year's Day"
+      },
+      {
+        "date": "2028-04-14",
+        "name": "Good Friday"
+      },
+      {
+        "date": "2028-04-16",
+        "name": "Easter Sunday"
+      },
+      {
+        "date": "2028-04-25",
+        "name": "Freedom Day"
+      },
+      {
+        "date": "2028-05-01",
+        "name": "Labor Day"
+      },
+      {
+        "date": "2028-06-10",
+        "name": "Day of Portugal, Camões, and the Portuguese Communities"
+      },
+      {
+        "date": "2028-06-15",
+        "name": "Corpus Christi"
+      },
+      {
+        "date": "2028-07-01",
+        "name": "Day of the Autonomous Region of Madeira and the Madeiran Communities"
+      },
+      {
+        "date": "2028-08-15",
+        "name": "Assumption Day"
+      },
+      {
+        "date": "2028-10-05",
+        "name": "Republic Day"
+      },
+      {
+        "date": "2028-11-01",
+        "name": "All Saints' Day"
+      },
+      {
+        "date": "2028-12-01",
+        "name": "Restoration of Independence Day"
+      },
+      {
+        "date": "2028-12-08",
+        "name": "Immaculate Conception"
+      },
+      {
+        "date": "2028-12-25",
+        "name": "Christmas Day"
+      },
+      {
+        "date": "2028-12-26",
+        "name": "1st Octave"
+      }
+    ]
+  }
+}

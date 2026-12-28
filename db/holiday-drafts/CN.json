@@ -1,0 +1,260 @@
+{
+  "region": "CN",
+  "name": "China",
+  "years": {
+    "2026": [
+      {
+        "date": "2026-01-01",
+        "name": "New Year's Day"
+      },
+      {
+        "date": "2026-01-02",
+        "name": "Day off (substituted from 01/04/2026)"
+      },
+      {
+        "date": "2026-02-16",
+        "name": "Chinese New Year's Eve"
+      },
+      {
+        "date": "2026-02-17",
+        "name": "Chinese New Year (Spring Festival)"
+      },
+      {
+        "date": "2026-02-18",
+        "name": "Chinese New Year (Spring Festival)"
+      },
+      {
+        "date": "2026-02-19",
+        "name": "Chinese New Year (Spring Festival)"
+      },
+      {
+        "date": "2026-02-20",
+        "name": "Day off (substituted from 02/14/2026)"
+      },
+      {
+        "date": "2026-02-23",
+        "name": "Day off (substituted from 02/28/2026)"
+      },
+      {
+        "date": "2026-04-05",
+        "name": "Tomb-Sweeping Day"
+      },
+      {
+        "date": "2026-04-06",
+        "name": "Tomb-Sweeping Day (observed)"
+      },
+      {
+        "date": "2026-05-01",
+        "name": "Labor Day"
+      },
+      {
+        "date": "2026-05-02",
+        "name": "Labor Day"
+      },
+      {
+        "date": "2026-05-04",
+        "name": "Labor Day (observed)"
+      },
+      {
+        "date": "2026-05-05",
+        "name": "Day off (substituted from 05/09/2026)"
+      },
+      {
+        "date": "2026-06-19",
+        "name": "Dragon Boat Festival"
+      },
+      {
+        "date": "2026-09-25",
+        "name": "Mid-Autumn Festival"
+      },
+      {
+        "date": "2026-10-01",
+        "name": "National Day"
+      },
+      {
+        "date": "2026-10-02",
+        "name": "National Day"
+      },
+      {
+        "date": "2026-10-03",
+        "name": "National Day"
+      },
+      {
+        "date": "2026-10-05",
+        "name": "National Day (observed)"
+      },
+      {
+        "date": "2026-10-06",
+        "name": "Day off (substituted from 09/20/2026)"
+      },
+      {
+        "date": "2026-10-07",
+        "name": "Day off (substituted from 10/10/2026)"
+      }
+    ],
+    "2027": [
+      {
+        "date": "2027-01-01",
+        "name": "New Year's Day"
+      },
+      {
+        "date": "2027-02-05",
+        "name": "Chinese New Year's Eve"
+      },
+      {
+        "date": "2027-02-06",
+        "name": "Chinese New Year (Spring Festival)"
+      },
+      {
+        "date": "2027-02-07",
+        "name": "Chinese New Year (Spring Festival)"
+      },
+      {
+        "date": "2027-02-08",
+        "name": "Chinese New Year (Spring Festival)"
+      },
+      {
+        "date": "2027-02-09",
+        "name": "Chinese New Year (Spring Festival) (observed)"
+      },
+      {
+        "date": "2027-02-10",
+        "name": "Chinese New Year (Spring Festival) (observed)"
+      },
+      {
+        "date": "2027-02-11",
+        "name": "Day off (substituted from 01/31/2027)"
+      },
+      {
+        "date": "2027-02-12",
+        "name": "Day off (substituted from 02/14/2027)"
+      },
+      {
+        "date": "2027-04-05",
+        "name": "Tomb-Sweeping Day"
+      },
+      {
+        "date": "2027-05-01",
+        "name": "Labor Day"
+      },
+      {
+        "date": "2027-05-02",
+        "name": "Labor Day"
+      },
+      {
+        "date": "2027-05-03",
+        "name": "Labor Day (observed)"
+      },
+      {
+        "date": "2027-05-04",
+        "name": "Labor Day (observed)"
+      },
+      {
+        "date": "2027-05-05",
+        "name": "Day off (substituted from 05/08/2027)"
+      },
+      {
+        "date": "2027-06-09",
+        "name": "Dragon Boat Festival"
+      },
+      {
+        "date": "2027-09-15",
+        "name": "Mid-Autumn Festival"
+      },
+      {
+        "date": "2027-10-01",
+        "name": "National Day"
+      },
+      {
+        "date": "2027-10-02",
+        "name": "National Day"
+      },
+      {
+        "date": "2027-10-03",
+        "name": "National Day"
+      },
+      {
+        "date": "2027-10-04",
+        "name": "National Day (observed)"
+      },
+      {
+        "date": "2027-10-05",
+        "name": "National Day (observed)"
+      },
+      {
+        "date": "2027-10-06",
+        "name": "Day off (substituted from 09/26/2027)"
+      },
+      {
+        "date": "2027-10-07",
+        "name": "Day off (substituted from 10/09/2027)"
+      }
+    ],
+    "2028": [
+      {
+        "date": "2028-01-01",
+        "name": "New Year's Day"
+      },
+      {
+        "date": "2028-01-03",
+        "name": "New Year's Day (observed)"
+      },
+      {
+        "date": "2028-01-25",
+        "name": "Chinese New Year's Eve"
+      },
+      {
+        "date": "2028-01-26",
+        "name": "Chinese New Year (Spring Festival)"
+      },
+      {
+        "date": "2028-01-27",
+        "name": "Chinese New Year (Spring Festival)"
+      },
+      {
+        "date": "2028-01-28",
+        "name": "Chinese New Year (Spring Festival)"
+      },
+      {
+        "date": "2028-04-04",
+        "name": "Tomb-Sweeping Day"
+      },
+      {
+        "date": "2028-05-01",
+        "name": "Labor Day"
+      },
+      {
+        "date": "2028-05-02",
+        "name": "Labor Day"
+      },
+      {
+        "date": "2028-05-28",
+        "name": "Dragon Boat Festival"
+      },
+      {
+        "date": "2028-05-29",
+        "name": "Dragon Boat Festival (observed)"
+      },
+      {
+        "date": "2028-10-01",
+        "name": "National Day"
+      },
+      {
+        "date": "2028-10-02",
+        "name": "National Day"
+      },
+      {
+        "date": "2028-10-03",
+        "name": "Mid-Autumn Festival"
+      },
+      {
+        "date": "2028-10-03",
+        "name": "National Day"
+      },
+      {
+        "date": "2028-10-04",
+        "name": "National Day (observed)"
+      }
+    ]
+  }
+}

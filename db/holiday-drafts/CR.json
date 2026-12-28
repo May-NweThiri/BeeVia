@@ -1,0 +1,120 @@
+{
+  "region": "CR",
+  "name": "Costa Rica",
+  "years": {
+    "2026": [
+      {
+        "date": "2026-01-01",
+        "name": "New Year's Day"
+      },
+      {
+        "date": "2026-04-02",
+        "name": "Maundy Thursday"
+      },
+      {
+        "date": "2026-04-03",
+        "name": "Good Friday"
+      },
+      {
+        "date": "2026-04-11",
+        "name": "Juan Santamaría Day"
+      },
+      {
+        "date": "2026-05-01",
+        "name": "International Labor Day"
+      },
+      {
+        "date": "2026-07-25",
+        "name": "Annexation of the Party of Nicoya to Costa Rica"
+      },
+      {
+        "date": "2026-08-15",
+        "name": "Mother's Day"
+      },
+      {
+        "date": "2026-09-15",
+        "name": "Independence Day"
+      },
+      {
+        "date": "2026-12-25",
+        "name": "Christmas Day"
+      }
+    ],
+    "2027": [
+      {
+        "date": "2027-01-01",
+        "name": "New Year's Day"
+      },
+      {
+        "date": "2027-03-25",
+        "name": "Maundy Thursday"
+      },
+      {
+        "date": "2027-03-26",
+        "name": "Good Friday"
+      },
+      {
+        "date": "2027-04-11",
+        "name": "Juan Santamaría Day"
+      },
+      {
+        "date": "2027-05-01",
+        "name": "International Labor Day"
+      },
+      {
+        "date": "2027-07-25",
+        "name": "Annexation of the Party of Nicoya to Costa Rica"
+      },
+      {
+        "date": "2027-08-15",
+        "name": "Mother's Day"
+      },
+      {
+        "date": "2027-09-15",
+        "name": "Independence Day"
+      },
+      {
+        "date": "2027-12-25",
+        "name": "Christmas Day"
+      }
+    ],
+    "2028": [
+      {
+        "date": "2028-01-01",
+        "name": "New Year's Day"
+      },
+      {
+        "date": "2028-04-11",
+        "name": "Juan Santamaría Day"
+      },
+      {
+        "date": "2028-04-13",
+        "name": "Maundy Thursday"
+      },
+      {
+        "date": "2028-04-14",
+        "name": "Good Friday"
+      },
+      {
+        "date": "2028-05-01",
+        "name": "International Labor Day"
+      },
+      {
+        "date": "2028-07-25",
+        "name": "Annexation of the Party of Nicoya to Costa Rica"
+      },
+      {
+        "date": "2028-08-15",
+        "name": "Mother's Day"
+      },
+      {
+        "date": "2028-09-15",
+        "name": "Independence Day"
+      },
+      {
+        "date": "2028-12-25",
+        "name": "Christmas Day"
+      }
+    ]
+  }
+}

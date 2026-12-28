@@ -1,0 +1,216 @@
+{
+  "region": "PE",
+  "name": "Peru",
+  "years": {
+    "2026": [
+      {
+        "date": "2026-01-01",
+        "name": "New Year's Day"
+      },
+      {
+        "date": "2026-04-02",
+        "name": "Maundy Thursday"
+      },
+      {
+        "date": "2026-04-03",
+        "name": "Good Friday"
+      },
+      {
+        "date": "2026-04-05",
+        "name": "Easter Sunday"
+      },
+      {
+        "date": "2026-05-01",
+        "name": "Labor Day"
+      },
+      {
+        "date": "2026-06-07",
+        "name": "Battle of Arica and Flag Day"
+      },
+      {
+        "date": "2026-06-29",
+        "name": "Saint Peter and Saint Paul's Day"
+      },
+      {
+        "date": "2026-07-23",
+        "name": "Peruvian Air Force Day"
+      },
+      {
+        "date": "2026-07-28",
+        "name": "Independence Day"
+      },
+      {
+        "date": "2026-07-29",
+        "name": "Great Military Parade Day"
+      },
+      {
+        "date": "2026-08-06",
+        "name": "Battle of Junín Day"
+      },
+      {
+        "date": "2026-08-30",
+        "name": "Rose of Lima Day"
+      },
+      {
+        "date": "2026-10-08",
+        "name": "Battle of Angamos Day"
+      },
+      {
+        "date": "2026-11-01",
+        "name": "All Saints' Day"
+      },
+      {
+        "date": "2026-12-08",
+        "name": "Immaculate Conception"
+      },
+      {
+        "date": "2026-12-09",
+        "name": "Battle of Ayacucho Day"
+      },
+      {
+        "date": "2026-12-25",
+        "name": "Christmas Day"
+      }
+    ],
+    "2027": [
+      {
+        "date": "2027-01-01",
+        "name": "New Year's Day"
+      },
+      {
+        "date": "2027-03-25",
+        "name": "Maundy Thursday"
+      },
+      {
+        "date": "2027-03-26",
+        "name": "Good Friday"
+      },
+      {
+        "date": "2027-03-28",
+        "name": "Easter Sunday"
+      },
+      {
+        "date": "2027-05-01",
+        "name": "Labor Day"
+      },
+      {
+        "date": "2027-06-07",
+        "name": "Battle of Arica and Flag Day"
+      },
+      {
+        "date": "2027-06-29",
+        "name": "Saint Peter and Saint Paul's Day"
+      },
+      {
+        "date": "2027-07-23",
+        "name": "Peruvian Air Force Day"
+      },
+      {
+        "date": "2027-07-28",
+        "name": "Independence Day"
+      },
+      {
+        "date": "2027-07-29",
+        "name": "Great Military Parade Day"
+      },
+      {
+        "date": "2027-08-06",
+        "name": "Battle of Junín Day"
+      },
+      {
+        "date": "2027-08-30",
+        "name": "Rose of Lima Day"
+      },
+      {
+        "date": "2027-10-08",
+        "name": "Battle of Angamos Day"
+      },
+      {
+        "date": "2027-11-01",
+        "name": "All Saints' Day"
+      },
+      {
+        "date": "2027-12-08",
+        "name": "Immaculate Conception"
+      },
+      {
+        "date": "2027-12-09",
+        "name": "Battle of Ayacucho Day"
+      },
+      {
+        "date": "2027-12-25",
+        "name": "Christmas Day"
+      }
+    ],
+    "2028": [
+      {
+        "date": "2028-01-01",
+        "name": "New Year's Day"
+      },
+      {
+        "date": "2028-04-13",
+        "name": "Maundy Thursday"
+      },
+      {
+        "date": "2028-04-14",
+        "name": "Good Friday"
+      },
+      {
+        "date": "2028-04-16",
+        "name": "Easter Sunday"
+      },
+      {
+        "date": "2028-05-01",
+        "name": "Labor Day"
+      },
+      {
+        "date": "2028-06-07",
+        "name": "Battle of Arica and Flag Day"
+      },
+      {
+        "date": "2028-06-29",
+        "name": "Saint Peter and Saint Paul's Day"
+      },
+      {
+        "date": "2028-07-23",
+        "name": "Peruvian Air Force Day"
+      },
+      {
+        "date": "2028-07-28",
+        "name": "Independence Day"
+      },
+      {
+        "date": "2028-07-29",
+        "name": "Great Military Parade Day"
+      },
+      {
+        "date": "2028-08-06",
+        "name": "Battle of Junín Day"
+      },
+      {
+        "date": "2028-08-30",
+        "name": "Rose of Lima Day"
+      },
+      {
+        "date": "2028-10-08",
+        "name": "Battle of Angamos Day"
+      },
+      {
+        "date": "2028-11-01",
+        "name": "All Saints' Day"
+      },
+      {
+        "date": "2028-12-08",
+        "name": "Immaculate Conception"
+      },
+      {
+        "date": "2028-12-09",
+        "name": "Battle of Ayacucho Day"
+      },
+      {
+        "date": "2028-12-25",
+        "name": "Christmas Day"
+      }
+    ]
+  }
+}

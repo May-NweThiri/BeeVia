@@ -1,0 +1,74 @@
+{
+  "id": "clash-same-slot",
+  "school": { "closedWeekdays": [3], "maxTeachingDaysPerWeek": 4 },
+  "holidays": [],
+  "slots": [{ "id": "s1", "startTime": "09:00", "endTime": "10:30", "isEvening": false }],
+  "rooms": [{ "id": "r1", "name": "Room 1", "seats": 12 }],
+  "teachers": [
+    {
+      "id": "t1",
+      "name": "Daw Hnin",
+      "weeklyHourLimit": 25,
+      "canTeachEvenings": true,
+      "availableWeekdays": [1, 2, 4, 5],
+      "courseIds": ["c1"]
+    },
+    {
+      "id": "t2",
+      "name": "Ko Thet",
+      "weeklyHourLimit": 25,
+      "canTeachEvenings": true,
+      "availableWeekdays": [1, 2, 4, 5],
+      "courseIds": ["c1"]
+    }
+  ],
+  "courses": [
+    {
+      "id": "c1",
+      "name": "Architecture Drawing",
+      "sessionsPerWeek": 2,
+      "allowedWeekdays": [],
+      "allowedSlotIds": [],
+      "timeOptionsPerMonth": 2,
+      "preferredTeacherIds": [],
+      "exceptions": []
+    }
+  ],
+  "batches": [
+    {
+      "id": "b1",
+      "code": "AD-A",
+      "courseId": "c1",
+      "startDate": "2027-01-04",
+      "totalSessions": 2,
+      "expectedStudents": 8
+    },
+    {
+      "id": "b2",
+      "code": "AD-B",
+      "courseId": "c1",
+      "startDate": "2027-01-04",
+      "totalSessions": 2,
+      "expectedStudents": 8
+    }
+  ],
+  "placements": [
+    {
+      "batchId": "b1",
+      "teacherId": "t1",
+      "roomId": "r1",
+      "slotId": "s1",
+      "weekdays": [1, 4],
+      "locked": false
+    },
+    {
+      "batchId": "b2",
+      "teacherId": "t2",
+      "roomId": "r1",
+      "slotId": "s1",
+      "weekdays": [1, 4],
+      "locked": false
+    }
+  ],
+  "expectOk": false
+}

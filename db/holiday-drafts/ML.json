@@ -1,0 +1,156 @@
+{
+  "region": "ML",
+  "name": "Mali",
+  "years": {
+    "2026": [
+      {
+        "date": "2026-01-01",
+        "name": "New Year's Day"
+      },
+      {
+        "date": "2026-01-20",
+        "name": "Armed Forces Day"
+      },
+      {
+        "date": "2026-03-20",
+        "name": "Eid al-Fitr (estimated)"
+      },
+      {
+        "date": "2026-03-26",
+        "name": "Martyrs' Day"
+      },
+      {
+        "date": "2026-04-06",
+        "name": "Easter Monday"
+      },
+      {
+        "date": "2026-05-01",
+        "name": "Labor Day"
+      },
+      {
+        "date": "2026-05-25",
+        "name": "Africa Day"
+      },
+      {
+        "date": "2026-05-27",
+        "name": "Eid al-Adha (estimated)"
+      },
+      {
+        "date": "2026-08-25",
+        "name": "Prophet's Birthday (estimated)"
+      },
+      {
+        "date": "2026-09-01",
+        "name": "Prophet's Baptism (estimated)"
+      },
+      {
+        "date": "2026-09-22",
+        "name": "National Day of the Republic of Mali"
+      },
+      {
+        "date": "2026-12-25",
+        "name": "Christmas Day"
+      }
+    ],
+    "2027": [
+      {
+        "date": "2027-01-01",
+        "name": "New Year's Day"
+      },
+      {
+        "date": "2027-01-20",
+        "name": "Armed Forces Day"
+      },
+      {
+        "date": "2027-03-09",
+        "name": "Eid al-Fitr (estimated)"
+      },
+      {
+        "date": "2027-03-26",
+        "name": "Martyrs' Day"
+      },
+      {
+        "date": "2027-03-29",
+        "name": "Easter Monday"
+      },
+      {
+        "date": "2027-05-01",
+        "name": "Labor Day"
+      },
+      {
+        "date": "2027-05-16",
+        "name": "Eid al-Adha (estimated)"
+      },
+      {
+        "date": "2027-05-25",
+        "name": "Africa Day"
+      },
+      {
+        "date": "2027-08-14",
+        "name": "Prophet's Birthday (estimated)"
+      },
+      {
+        "date": "2027-08-21",
+        "name": "Prophet's Baptism (estimated)"
+      },
+      {
+        "date": "2027-09-22",
+        "name": "National Day of the Republic of Mali"
+      },
+      {
+        "date": "2027-12-25",
+        "name": "Christmas Day"
+      }
+    ],
+    "2028": [
+      {
+        "date": "2028-01-01",
+        "name": "New Year's Day"
+      },
+      {
+        "date": "2028-01-20",
+        "name": "Armed Forces Day"
+      },
+      {
+        "date": "2028-02-26",
+        "name": "Eid al-Fitr (estimated)"
+      },
+      {
+        "date": "2028-03-26",
+        "name": "Martyrs' Day"
+      },
+      {
+        "date": "2028-04-17",
+        "name": "Easter Monday"
+      },
+      {
+        "date": "2028-05-01",
+        "name": "Labor Day"
+      },
+      {
+        "date": "2028-05-05",
+        "name": "Eid al-Adha (estimated)"
+      },
+      {
+        "date": "2028-05-25",
+        "name": "Africa Day"
+      },
+      {
+        "date": "2028-08-03",
+        "name": "Prophet's Birthday (estimated)"
+      },
+      {
+        "date": "2028-08-10",
+        "name": "Prophet's Baptism (estimated)"
+      },
+      {
+        "date": "2028-09-22",
+        "name": "National Day of the Republic of Mali"
+      },
+      {
+        "date": "2028-12-25",
+        "name": "Christmas Day"
+      }
+    ]
+  }
+}

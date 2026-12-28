@@ -1,0 +1,168 @@
+{
+  "region": "RS",
+  "name": "Serbia",
+  "years": {
+    "2026": [
+      {
+        "date": "2026-01-01",
+        "name": "New Year's Day"
+      },
+      {
+        "date": "2026-01-02",
+        "name": "New Year's Day"
+      },
+      {
+        "date": "2026-01-07",
+        "name": "Orthodox Christmas Day"
+      },
+      {
+        "date": "2026-02-15",
+        "name": "Statehood Day"
+      },
+      {
+        "date": "2026-02-16",
+        "name": "Statehood Day"
+      },
+      {
+        "date": "2026-02-17",
+        "name": "Statehood Day (observed)"
+      },
+      {
+        "date": "2026-04-10",
+        "name": "Good Friday"
+      },
+      {
+        "date": "2026-04-11",
+        "name": "Holy Saturday"
+      },
+      {
+        "date": "2026-04-12",
+        "name": "Easter Sunday"
+      },
+      {
+        "date": "2026-04-13",
+        "name": "Easter Monday"
+      },
+      {
+        "date": "2026-05-01",
+        "name": "Labor Day"
+      },
+      {
+        "date": "2026-05-02",
+        "name": "Labor Day"
+      },
+      {
+        "date": "2026-11-11",
+        "name": "Armistice Day"
+      }
+    ],
+    "2027": [
+      {
+        "date": "2027-01-01",
+        "name": "New Year's Day"
+      },
+      {
+        "date": "2027-01-02",
+        "name": "New Year's Day"
+      },
+      {
+        "date": "2027-01-07",
+        "name": "Orthodox Christmas Day"
+      },
+      {
+        "date": "2027-02-15",
+        "name": "Statehood Day"
+      },
+      {
+        "date": "2027-02-16",
+        "name": "Statehood Day"
+      },
+      {
+        "date": "2027-04-30",
+        "name": "Good Friday"
+      },
+      {
+        "date": "2027-05-01",
+        "name": "Holy Saturday"
+      },
+      {
+        "date": "2027-05-01",
+        "name": "Labor Day"
+      },
+      {
+        "date": "2027-05-02",
+        "name": "Easter Sunday"
+      },
+      {
+        "date": "2027-05-02",
+        "name": "Labor Day"
+      },
+      {
+        "date": "2027-05-03",
+        "name": "Easter Monday"
+      },
+      {
+        "date": "2027-05-04",
+        "name": "Labor Day (observed)"
+      },
+      {
+        "date": "2027-11-11",
+        "name": "Armistice Day"
+      }
+    ],
+    "2028": [
+      {
+        "date": "2028-01-01",
+        "name": "New Year's Day"
+      },
+      {
+        "date": "2028-01-02",
+        "name": "New Year's Day"
+      },
+      {
+        "date": "2028-01-03",
+        "name": "New Year's Day (observed)"
+      },
+      {
+        "date": "2028-01-07",
+        "name": "Orthodox Christmas Day"
+      },
+      {
+        "date": "2028-02-15",
+        "name": "Statehood Day"
+      },
+      {
+        "date": "2028-02-16",
+        "name": "Statehood Day"
+      },
+      {
+        "date": "2028-04-14",
+        "name": "Good Friday"
+      },
+      {
+        "date": "2028-04-15",
+        "name": "Holy Saturday"
+      },
+      {
+        "date": "2028-04-16",
+        "name": "Easter Sunday"
+      },
+      {
+        "date": "2028-04-17",
+        "name": "Easter Monday"
+      },
+      {
+        "date": "2028-05-01",
+        "name": "Labor Day"
+      },
+      {
+        "date": "2028-05-02",
+        "name": "Labor Day"
+      },
+      {
+        "date": "2028-11-11",
+        "name": "Armistice Day"
+      }
+    ]
+  }
+}

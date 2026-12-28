@@ -1,0 +1,432 @@
+{
+  "region": "NP",
+  "name": "Nepal",
+  "years": {
+    "2026": [
+      {
+        "date": "2026-01-11",
+        "name": "Prithvi Jayanti"
+      },
+      {
+        "date": "2026-01-15",
+        "name": "Maghe Sankranti"
+      },
+      {
+        "date": "2026-01-19",
+        "name": "Sonam Lhochhar"
+      },
+      {
+        "date": "2026-01-29",
+        "name": "Martyr's Day"
+      },
+      {
+        "date": "2026-02-15",
+        "name": "Maha Shivaratri"
+      },
+      {
+        "date": "2026-02-18",
+        "name": "Gyalpo Lhosar"
+      },
+      {
+        "date": "2026-02-19",
+        "name": "National Democracy Day"
+      },
+      {
+        "date": "2026-03-02",
+        "name": "Fagu Poornima"
+      },
+      {
+        "date": "2026-03-03",
+        "name": "Fagu Poornima (Terai)"
+      },
+      {
+        "date": "2026-03-08",
+        "name": "International Women's Day"
+      },
+      {
+        "date": "2026-03-21",
+        "name": "Eid al-Fitr"
+      },
+      {
+        "date": "2026-03-27",
+        "name": "Ram Navami"
+      },
+      {
+        "date": "2026-04-14",
+        "name": "Nepali New Year"
+      },
+      {
+        "date": "2026-05-01",
+        "name": "Buddha Jayanti"
+      },
+      {
+        "date": "2026-05-01",
+        "name": "International Labor Day"
+      },
+      {
+        "date": "2026-05-28",
+        "name": "Eid al-Adha"
+      },
+      {
+        "date": "2026-05-29",
+        "name": "Republic Day"
+      },
+      {
+        "date": "2026-08-28",
+        "name": "Janai Poornima"
+      },
+      {
+        "date": "2026-09-04",
+        "name": "Shree Krishna Janmashtami"
+      },
+      {
+        "date": "2026-09-19",
+        "name": "Constitution Day"
+      },
+      {
+        "date": "2026-10-11",
+        "name": "Ghatasthapana"
+      },
+      {
+        "date": "2026-10-18",
+        "name": "Fulpati"
+      },
+      {
+        "date": "2026-10-19",
+        "name": "Maha Ashtami"
+      },
+      {
+        "date": "2026-10-19",
+        "name": "Maha Navami"
+      },
+      {
+        "date": "2026-10-20",
+        "name": "Bijaya Dashami"
+      },
+      {
+        "date": "2026-10-21",
+        "name": "Ekadashi (Dashain)"
+      },
+      {
+        "date": "2026-10-22",
+        "name": "Duwadashi (Dashain)"
+      },
+      {
+        "date": "2026-11-08",
+        "name": "Laxmi Pooja"
+      },
+      {
+        "date": "2026-11-09",
+        "name": "Gai Tihar"
+      },
+      {
+        "date": "2026-11-10",
+        "name": "Gobardhan Pooja"
+      },
+      {
+        "date": "2026-11-10",
+        "name": "Mha Pooja"
+      },
+      {
+        "date": "2026-11-11",
+        "name": "Bhai Tika"
+      },
+      {
+        "date": "2026-11-15",
+        "name": "Chhath Parva"
+      },
+      {
+        "date": "2026-12-25",
+        "name": "Christmas Day"
+      },
+      {
+        "date": "2026-12-30",
+        "name": "Tamu Lhochhar"
+      }
+    ],
+    "2027": [
+      {
+        "date": "2027-01-11",
+        "name": "Prithvi Jayanti"
+      },
+      {
+        "date": "2027-01-15",
+        "name": "Maghe Sankranti"
+      },
+      {
+        "date": "2027-01-29",
+        "name": "Martyr's Day"
+      },
+      {
+        "date": "2027-02-07",
+        "name": "Gyalpo Lhosar"
+      },
+      {
+        "date": "2027-02-07",
+        "name": "Sonam Lhochhar"
+      },
+      {
+        "date": "2027-02-19",
+        "name": "National Democracy Day"
+      },
+      {
+        "date": "2027-03-06",
+        "name": "Maha Shivaratri"
+      },
+      {
+        "date": "2027-03-08",
+        "name": "International Women's Day"
+      },
+      {
+        "date": "2027-03-10",
+        "name": "Eid al-Fitr (estimated)"
+      },
+      {
+        "date": "2027-03-21",
+        "name": "Fagu Poornima"
+      },
+      {
+        "date": "2027-03-22",
+        "name": "Fagu Poornima (Terai)"
+      },
+      {
+        "date": "2027-04-14",
+        "name": "Nepali New Year"
+      },
+      {
+        "date": "2027-04-15",
+        "name": "Ram Navami"
+      },
+      {
+        "date": "2027-05-01",
+        "name": "International Labor Day"
+      },
+      {
+        "date": "2027-05-17",
+        "name": "Eid al-Adha (estimated)"
+      },
+      {
+        "date": "2027-05-20",
+        "name": "Buddha Jayanti"
+      },
+      {
+        "date": "2027-05-29",
+        "name": "Republic Day"
+      },
+      {
+        "date": "2027-08-17",
+        "name": "Janai Poornima"
+      },
+      {
+        "date": "2027-08-25",
+        "name": "Shree Krishna Janmashtami"
+      },
+      {
+        "date": "2027-09-19",
+        "name": "Constitution Day"
+      },
+      {
+        "date": "2027-09-30",
+        "name": "Ghatasthapana"
+      },
+      {
+        "date": "2027-10-06",
+        "name": "Fulpati"
+      },
+      {
+        "date": "2027-10-07",
+        "name": "Maha Ashtami"
+      },
+      {
+        "date": "2027-10-08",
+        "name": "Maha Navami"
+      },
+      {
+        "date": "2027-10-09",
+        "name": "Bijaya Dashami"
+      },
+      {
+        "date": "2027-10-10",
+        "name": "Ekadashi (Dashain)"
+      },
+      {
+        "date": "2027-10-11",
+        "name": "Duwadashi (Dashain)"
+      },
+      {
+        "date": "2027-10-29",
+        "name": "Gai Tihar"
+      },
+      {
+        "date": "2027-10-29",
+        "name": "Laxmi Pooja"
+      },
+      {
+        "date": "2027-10-30",
+        "name": "Gobardhan Pooja"
+      },
+      {
+        "date": "2027-10-30",
+        "name": "Mha Pooja"
+      },
+      {
+        "date": "2027-10-31",
+        "name": "Bhai Tika"
+      },
+      {
+        "date": "2027-11-04",
+        "name": "Chhath Parva"
+      },
+      {
+        "date": "2027-12-25",
+        "name": "Christmas Day"
+      },
+      {
+        "date": "2027-12-30",
+        "name": "Tamu Lhochhar"
+      }
+    ],
+    "2028": [
+      {
+        "date": "2028-01-11",
+        "name": "Prithvi Jayanti"
+      },
+      {
+        "date": "2028-01-15",
+        "name": "Maghe Sankranti"
+      },
+      {
+        "date": "2028-01-29",
+        "name": "Martyr's Day"
+      },
+      {
+        "date": "2028-02-19",
+        "name": "National Democracy Day"
+      },
+      {
+        "date": "2028-02-23",
+        "name": "Maha Shivaratri"
+      },
+      {
+        "date": "2028-02-26",
+        "name": "Gyalpo Lhosar"
+      },
+      {
+        "date": "2028-02-26",
+        "name": "Sonam Lhochhar"
+      },
+      {
+        "date": "2028-02-27",
+        "name": "Eid al-Fitr (estimated)"
+      },
+      {
+        "date": "2028-03-08",
+        "name": "International Women's Day"
+      },
+      {
+        "date": "2028-03-10",
+        "name": "Fagu Poornima"
+      },
+      {
+        "date": "2028-03-11",
+        "name": "Fagu Poornima (Terai)"
+      },
+      {
+        "date": "2028-04-03",
+        "name": "Ram Navami"
+      },
+      {
+        "date": "2028-04-13",
+        "name": "Nepali New Year"
+      },
+      {
+        "date": "2028-05-01",
+        "name": "International Labor Day"
+      },
+      {
+        "date": "2028-05-06",
+        "name": "Eid al-Adha (estimated)"
+      },
+      {
+        "date": "2028-05-08",
+        "name": "Buddha Jayanti"
+      },
+      {
+        "date": "2028-05-28",
+        "name": "Republic Day"
+      },
+      {
+        "date": "2028-08-05",
+        "name": "Janai Poornima"
+      },
+      {
+        "date": "2028-08-13",
+        "name": "Shree Krishna Janmashtami"
+      },
+      {
+        "date": "2028-09-18",
+        "name": "Constitution Day"
+      },
+      {
+        "date": "2028-09-19",
+        "name": "Ghatasthapana"
+      },
+      {
+        "date": "2028-09-25",
+        "name": "Fulpati"
+      },
+      {
+        "date": "2028-09-26",
+        "name": "Maha Ashtami"
+      },
+      {
+        "date": "2028-09-26",
+        "name": "Maha Navami"
+      },
+      {
+        "date": "2028-09-27",
+        "name": "Bijaya Dashami"
+      },
+      {
+        "date": "2028-09-28",
+        "name": "Ekadashi (Dashain)"
+      },
+      {
+        "date": "2028-09-29",
+        "name": "Duwadashi (Dashain)"
+      },
+      {
+        "date": "2028-10-17",
+        "name": "Gai Tihar"
+      },
+      {
+        "date": "2028-10-17",
+        "name": "Laxmi Pooja"
+      },
+      {
+        "date": "2028-10-18",
+        "name": "Gobardhan Pooja"
+      },
+      {
+        "date": "2028-10-18",
+        "name": "Mha Pooja"
+      },
+      {
+        "date": "2028-10-19",
+        "name": "Bhai Tika"
+      },
+      {
+        "date": "2028-10-23",
+        "name": "Chhath Parva"
+      },
+      {
+        "date": "2028-12-25",
+        "name": "Christmas Day"
+      },
+      {
+        "date": "2028-12-30",
+        "name": "Tamu Lhochhar"
+      }
+    ]
+  }
+}

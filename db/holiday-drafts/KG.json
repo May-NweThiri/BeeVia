@@ -1,0 +1,264 @@
+{
+  "region": "KG",
+  "name": "Kyrgyzstan",
+  "years": {
+    "2026": [
+      {
+        "date": "2026-01-01",
+        "name": "New Year's Day"
+      },
+      {
+        "date": "2026-01-02",
+        "name": "New Year Holidays"
+      },
+      {
+        "date": "2026-01-03",
+        "name": "New Year Holidays"
+      },
+      {
+        "date": "2026-01-04",
+        "name": "New Year Holidays"
+      },
+      {
+        "date": "2026-01-05",
+        "name": "New Year Holidays"
+      },
+      {
+        "date": "2026-01-06",
+        "name": "New Year Holidays"
+      },
+      {
+        "date": "2026-01-07",
+        "name": "Christmas Day"
+      },
+      {
+        "date": "2026-03-08",
+        "name": "International Women's Day"
+      },
+      {
+        "date": "2026-03-20",
+        "name": "Eid al-Fitr"
+      },
+      {
+        "date": "2026-03-21",
+        "name": "Nooruz Holiday"
+      },
+      {
+        "date": "2026-05-01",
+        "name": "Labor Day"
+      },
+      {
+        "date": "2026-05-02",
+        "name": "May Holidays"
+      },
+      {
+        "date": "2026-05-03",
+        "name": "May Holidays"
+      },
+      {
+        "date": "2026-05-04",
+        "name": "May Holidays"
+      },
+      {
+        "date": "2026-05-05",
+        "name": "Constitution Day"
+      },
+      {
+        "date": "2026-05-06",
+        "name": "May Holidays"
+      },
+      {
+        "date": "2026-05-07",
+        "name": "May Holidays"
+      },
+      {
+        "date": "2026-05-08",
+        "name": "May Holidays"
+      },
+      {
+        "date": "2026-05-09",
+        "name": "Victory Day"
+      },
+      {
+        "date": "2026-05-27",
+        "name": "Eid al-Adha"
+      },
+      {
+        "date": "2026-08-31",
+        "name": "Independence Day"
+      }
+    ],
+    "2027": [
+      {
+        "date": "2027-01-01",
+        "name": "New Year's Day"
+      },
+      {
+        "date": "2027-01-02",
+        "name": "New Year Holidays"
+      },
+      {
+        "date": "2027-01-03",
+        "name": "New Year Holidays"
+      },
+      {
+        "date": "2027-01-04",
+        "name": "New Year Holidays"
+      },
+      {
+        "date": "2027-01-05",
+        "name": "New Year Holidays"
+      },
+      {
+        "date": "2027-01-06",
+        "name": "New Year Holidays"
+      },
+      {
+        "date": "2027-01-07",
+        "name": "Christmas Day"
+      },
+      {
+        "date": "2027-03-08",
+        "name": "International Women's Day"
+      },
+      {
+        "date": "2027-03-09",
+        "name": "Eid al-Fitr (estimated)"
+      },
+      {
+        "date": "2027-03-21",
+        "name": "Nooruz Holiday"
+      },
+      {
+        "date": "2027-05-01",
+        "name": "Labor Day"
+      },
+      {
+        "date": "2027-05-02",
+        "name": "May Holidays"
+      },
+      {
+        "date": "2027-05-03",
+        "name": "May Holidays"
+      },
+      {
+        "date": "2027-05-04",
+        "name": "May Holidays"
+      },
+      {
+        "date": "2027-05-05",
+        "name": "Constitution Day"
+      },
+      {
+        "date": "2027-05-06",
+        "name": "May Holidays"
+      },
+      {
+        "date": "2027-05-07",
+        "name": "May Holidays"
+      },
+      {
+        "date": "2027-05-08",
+        "name": "May Holidays"
+      },
+      {
+        "date": "2027-05-09",
+        "name": "Victory Day"
+      },
+      {
+        "date": "2027-05-16",
+        "name": "Eid al-Adha (estimated)"
+      },
+      {
+        "date": "2027-08-31",
+        "name": "Independence Day"
+      }
+    ],
+    "2028": [
+      {
+        "date": "2028-01-01",
+        "name": "New Year's Day"
+      },
+      {
+        "date": "2028-01-02",
+        "name": "New Year Holidays"
+      },
+      {
+        "date": "2028-01-03",
+        "name": "New Year Holidays"
+      },
+      {
+        "date": "2028-01-04",
+        "name": "New Year Holidays"
+      },
+      {
+        "date": "2028-01-05",
+        "name": "New Year Holidays"
+      },
+      {
+        "date": "2028-01-06",
+        "name": "New Year Holidays"
+      },
+      {
+        "date": "2028-01-07",
+        "name": "Christmas Day"
+      },
+      {
+        "date": "2028-02-26",
+        "name": "Eid al-Fitr (estimated)"
+      },
+      {
+        "date": "2028-03-08",
+        "name": "International Women's Day"
+      },
+      {
+        "date": "2028-03-21",
+        "name": "Nooruz Holiday"
+      },
+      {
+        "date": "2028-05-01",
+        "name": "Labor Day"
+      },
+      {
+        "date": "2028-05-02",
+        "name": "May Holidays"
+      },
+      {
+        "date": "2028-05-03",
+        "name": "May Holidays"
+      },
+      {
+        "date": "2028-05-04",
+        "name": "May Holidays"
+      },
+      {
+        "date": "2028-05-05",
+        "name": "Constitution Day"
+      },
+      {
+        "date": "2028-05-05",
+        "name": "Eid al-Adha (estimated)"
+      },
+      {
+        "date": "2028-05-06",
+        "name": "May Holidays"
+      },
+      {
+        "date": "2028-05-07",
+        "name": "May Holidays"
+      },
+      {
+        "date": "2028-05-08",
+        "name": "May Holidays"
+      },
+      {
+        "date": "2028-05-09",
+        "name": "Victory Day"
+      },
+      {
+        "date": "2028-08-31",
+        "name": "Independence Day"
+      }
+    ]
+  }
+}

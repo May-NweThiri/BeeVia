@@ -1,26 +1,22 @@
 {
-  "name": "school-mgmt",
+  "name": "acadehive",
   "version": "0.1.0",
   "private": true,
+  "workspaces": [
+    "web",
+    "db"
+  ],
   "scripts": {
-    "dev": "next dev",
-    "build": "next build",
-    "start": "next start",
-    "lint": "eslint"
-  },
-  "dependencies": {
-    "next": "16.5.3",
-    "react": "19.3.1",
-    "react-dom": "19.3.1"
-  },
-  "devDependencies": {
-    "@tailwindcss/turbopack": "4.3.3",
-    "@types/node": "^20",
-    "@types/react": "^19",
-    "@types/react-dom": "^19",
-    "eslint": "^10",
-    "eslint-config-next": "16.5.3",
-    "tailwindcss": "4.3.3",
-    "typescript": "^5"
+    "dev": "npm run dev -w web",
+    "build": "npm run build -w web",
+    "lint": "npm run lint -w web",
+    "typecheck": "npm run typecheck -w web && npm run typecheck -w db",
+    "test": "npm run test -w web && npm run test -w db",
+    "test:e2e": "npm run test:e2e -w web",
+    "test:db": "npm run test -w db",
+    "db:generate": "npm run generate -w db",
+    "db:migrate": "npm run migrate -w db",
+    "db:seed": "npm run seed -w db",
+    "create-owner": "npm run create-owner -w web"
   }
 }

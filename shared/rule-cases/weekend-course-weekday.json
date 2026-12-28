@@ -1,0 +1,56 @@
+{
+  "id": "weekend-course-weekday",
+  "school": { "closedWeekdays": [3], "maxTeachingDaysPerWeek": 4 },
+  "holidays": [],
+  "slots": [{ "id": "s-afternoon", "startTime": "15:00", "endTime": "16:30", "isEvening": false }],
+  "rooms": [{ "id": "r1", "name": "Room 1", "seats": 12 }],
+  "teachers": [
+    {
+      "id": "t1",
+      "name": "Ma Ei",
+      "weeklyHourLimit": 25,
+      "canTeachEvenings": false,
+      "availableWeekdays": [1, 5, 6, 7],
+      "courseIds": ["c-art"]
+    }
+  ],
+  "courses": [
+    {
+      "id": "c-art",
+      "name": "Children's Art",
+      "sessionsPerWeek": 2,
+      "allowedWeekdays": [6, 7],
+      "allowedSlotIds": [],
+      "timeOptionsPerMonth": 2,
+      "preferredTeacherIds": [],
+      "exceptions": [
+        {
+          "endDate": "2027-05-31",
+          "weekdays": [1, 2, 4, 5],
+          "slotIds": ["s-morning"]
+        }
+      ]
+    }
+  ],
+  "batches": [
+    {
+      "id": "b1",
+      "code": "CA-A",
+      "courseId": "c-art",
+      "startDate": "2027-01-04",
+      "totalSessions": 2,
+      "expectedStudents": 6
+    }
+  ],
+  "placements": [
+    {
+      "batchId": "b1",
+      "teacherId": "t1",
+      "roomId": "r1",
+      "slotId": "s-afternoon",
+      "weekdays": [1, 5],
+      "locked": false
+    }
+  ],
+  "expectOk": false
+}

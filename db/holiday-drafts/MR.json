@@ -1,0 +1,132 @@
+{
+  "region": "MR",
+  "name": "Mauritania",
+  "years": {
+    "2026": [
+      {
+        "date": "2026-01-01",
+        "name": "New Year's Day"
+      },
+      {
+        "date": "2026-03-20",
+        "name": "Eid al-Fitr (estimated)"
+      },
+      {
+        "date": "2026-03-21",
+        "name": "Eid al-Fitr (estimated)"
+      },
+      {
+        "date": "2026-05-01",
+        "name": "Labor Day"
+      },
+      {
+        "date": "2026-05-25",
+        "name": "Africa Day"
+      },
+      {
+        "date": "2026-05-27",
+        "name": "Eid al-Adha (estimated)"
+      },
+      {
+        "date": "2026-05-28",
+        "name": "Eid al-Adha (estimated)"
+      },
+      {
+        "date": "2026-06-16",
+        "name": "Islamic New Year (estimated)"
+      },
+      {
+        "date": "2026-08-25",
+        "name": "Prophet's Birthday (estimated)"
+      },
+      {
+        "date": "2026-11-28",
+        "name": "Independence Day"
+      }
+    ],
+    "2027": [
+      {
+        "date": "2027-01-01",
+        "name": "New Year's Day"
+      },
+      {
+        "date": "2027-03-09",
+        "name": "Eid al-Fitr (estimated)"
+      },
+      {
+        "date": "2027-03-10",
+        "name": "Eid al-Fitr (estimated)"
+      },
+      {
+        "date": "2027-05-01",
+        "name": "Labor Day"
+      },
+      {
+        "date": "2027-05-16",
+        "name": "Eid al-Adha (estimated)"
+      },
+      {
+        "date": "2027-05-17",
+        "name": "Eid al-Adha (estimated)"
+      },
+      {
+        "date": "2027-05-25",
+        "name": "Africa Day"
+      },
+      {
+        "date": "2027-06-06",
+        "name": "Islamic New Year (estimated)"
+      },
+      {
+        "date": "2027-08-14",
+        "name": "Prophet's Birthday (estimated)"
+      },
+      {
+        "date": "2027-11-28",
+        "name": "Independence Day"
+      }
+    ],
+    "2028": [
+      {
+        "date": "2028-01-01",
+        "name": "New Year's Day"
+      },
+      {
+        "date": "2028-02-26",
+        "name": "Eid al-Fitr (estimated)"
+      },
+      {
+        "date": "2028-02-27",
+        "name": "Eid al-Fitr (estimated)"
+      },
+      {
+        "date": "2028-05-01",
+        "name": "Labor Day"
+      },
+      {
+        "date": "2028-05-05",
+        "name": "Eid al-Adha (estimated)"
+      },
+      {
+        "date": "2028-05-06",
+        "name": "Eid al-Adha (estimated)"
+      },
+      {
+        "date": "2028-05-25",
+        "name": "Africa Day"
+      },
+      {
+        "date": "2028-05-25",
+        "name": "Islamic New Year (estimated)"
+      },
+      {
+        "date": "2028-08-03",
+        "name": "Prophet's Birthday (estimated)"
+      },
+      {
+        "date": "2028-11-28",
+        "name": "Independence Day"
+      }
+    ]
+  }
+}

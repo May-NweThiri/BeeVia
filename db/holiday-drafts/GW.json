@@ -1,0 +1,144 @@
+{
+  "region": "GW",
+  "name": "Guinea Bissau",
+  "years": {
+    "2026": [
+      {
+        "date": "2026-01-01",
+        "name": "New Year's Day"
+      },
+      {
+        "date": "2026-01-20",
+        "name": "National Heroes' Day"
+      },
+      {
+        "date": "2026-01-23",
+        "name": "Day of the Beginning of the Armed Struggle"
+      },
+      {
+        "date": "2026-03-08",
+        "name": "International Women's Day"
+      },
+      {
+        "date": "2026-03-20",
+        "name": "Eid al-Fitr (estimated)"
+      },
+      {
+        "date": "2026-04-05",
+        "name": "Easter Sunday"
+      },
+      {
+        "date": "2026-05-01",
+        "name": "Worker's Day"
+      },
+      {
+        "date": "2026-05-27",
+        "name": "Eid al-Adha (estimated)"
+      },
+      {
+        "date": "2026-08-03",
+        "name": "Pidjiguiti Day"
+      },
+      {
+        "date": "2026-09-24",
+        "name": "Independence Day"
+      },
+      {
+        "date": "2026-12-25",
+        "name": "Christmas Day"
+      }
+    ],
+    "2027": [
+      {
+        "date": "2027-01-01",
+        "name": "New Year's Day"
+      },
+      {
+        "date": "2027-01-20",
+        "name": "National Heroes' Day"
+      },
+      {
+        "date": "2027-01-23",
+        "name": "Day of the Beginning of the Armed Struggle"
+      },
+      {
+        "date": "2027-03-08",
+        "name": "International Women's Day"
+      },
+      {
+        "date": "2027-03-09",
+        "name": "Eid al-Fitr (estimated)"
+      },
+      {
+        "date": "2027-03-28",
+        "name": "Easter Sunday"
+      },
+      {
+        "date": "2027-05-01",
+        "name": "Worker's Day"
+      },
+      {
+        "date": "2027-05-16",
+        "name": "Eid al-Adha (estimated)"
+      },
+      {
+        "date": "2027-08-03",
+        "name": "Pidjiguiti Day"
+      },
+      {
+        "date": "2027-09-24",
+        "name": "Independence Day"
+      },
+      {
+        "date": "2027-12-25",
+        "name": "Christmas Day"
+      }
+    ],
+    "2028": [
+      {
+        "date": "2028-01-01",
+        "name": "New Year's Day"
+      },
+      {
+        "date": "2028-01-20",
+        "name": "National Heroes' Day"
+      },
+      {
+        "date": "2028-01-23",
+        "name": "Day of the Beginning of the Armed Struggle"
+      },
+      {
+        "date": "2028-02-26",
+        "name": "Eid al-Fitr (estimated)"
+      },
+      {
+        "date": "2028-03-08",
+        "name": "International Women's Day"
+      },
+      {
+        "date": "2028-04-16",
+        "name": "Easter Sunday"
+      },
+      {
+        "date": "2028-05-01",
+        "name": "Worker's Day"
+      },
+      {
+        "date": "2028-05-05",
+        "name": "Eid al-Adha (estimated)"
+      },
+      {
+        "date": "2028-08-03",
+        "name": "Pidjiguiti Day"
+      },
+      {
+        "date": "2028-09-24",
+        "name": "Independence Day"
+      },
+      {
+        "date": "2028-12-25",
+        "name": "Christmas Day"
+      }
+    ]
+  }
+}

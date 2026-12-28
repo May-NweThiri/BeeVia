@@ -1,0 +1,240 @@
+{
+  "region": "CO",
+  "name": "Colombia",
+  "years": {
+    "2026": [
+      {
+        "date": "2026-01-01",
+        "name": "New Year's Day"
+      },
+      {
+        "date": "2026-01-12",
+        "name": "Epiphany (observed)"
+      },
+      {
+        "date": "2026-03-23",
+        "name": "Saint Joseph's Day (observed)"
+      },
+      {
+        "date": "2026-04-02",
+        "name": "Maundy Thursday"
+      },
+      {
+        "date": "2026-04-03",
+        "name": "Good Friday"
+      },
+      {
+        "date": "2026-05-01",
+        "name": "Labor Day"
+      },
+      {
+        "date": "2026-05-18",
+        "name": "Ascension Day (observed)"
+      },
+      {
+        "date": "2026-06-08",
+        "name": "Corpus Christi (observed)"
+      },
+      {
+        "date": "2026-06-15",
+        "name": "Sacred Heart (observed)"
+      },
+      {
+        "date": "2026-06-29",
+        "name": "Saint Peter and Saint Paul's Day"
+      },
+      {
+        "date": "2026-07-13",
+        "name": "Day of Our Lady of the Rosary of Chiquinquirá (observed)"
+      },
+      {
+        "date": "2026-07-20",
+        "name": "Independence Day"
+      },
+      {
+        "date": "2026-08-07",
+        "name": "Battle of Boyacá"
+      },
+      {
+        "date": "2026-08-17",
+        "name": "Assumption Day (observed)"
+      },
+      {
+        "date": "2026-10-12",
+        "name": "Columbus Day"
+      },
+      {
+        "date": "2026-11-02",
+        "name": "All Saints' Day (observed)"
+      },
+      {
+        "date": "2026-11-16",
+        "name": "Independence of Cartagena (observed)"
+      },
+      {
+        "date": "2026-12-08",
+        "name": "Immaculate Conception"
+      },
+      {
+        "date": "2026-12-25",
+        "name": "Christmas Day"
+      }
+    ],
+    "2027": [
+      {
+        "date": "2027-01-01",
+        "name": "New Year's Day"
+      },
+      {
+        "date": "2027-01-11",
+        "name": "Epiphany (observed)"
+      },
+      {
+        "date": "2027-03-22",
+        "name": "Saint Joseph's Day (observed)"
+      },
+      {
+        "date": "2027-03-25",
+        "name": "Maundy Thursday"
+      },
+      {
+        "date": "2027-03-26",
+        "name": "Good Friday"
+      },
+      {
+        "date": "2027-05-01",
+        "name": "Labor Day"
+      },
+      {
+        "date": "2027-05-10",
+        "name": "Ascension Day (observed)"
+      },
+      {
+        "date": "2027-05-31",
+        "name": "Corpus Christi (observed)"
+      },
+      {
+        "date": "2027-06-07",
+        "name": "Sacred Heart (observed)"
+      },
+      {
+        "date": "2027-07-05",
+        "name": "Saint Peter and Saint Paul's Day (observed)"
+      },
+      {
+        "date": "2027-07-12",
+        "name": "Day of Our Lady of the Rosary of Chiquinquirá (observed)"
+      },
+      {
+        "date": "2027-07-20",
+        "name": "Independence Day"
+      },
+      {
+        "date": "2027-08-07",
+        "name": "Battle of Boyacá"
+      },
+      {
+        "date": "2027-08-16",
+        "name": "Assumption Day (observed)"
+      },
+      {
+        "date": "2027-10-18",
+        "name": "Columbus Day (observed)"
+      },
+      {
+        "date": "2027-11-01",
+        "name": "All Saints' Day"
+      },
+      {
+        "date": "2027-11-15",
+        "name": "Independence of Cartagena (observed)"
+      },
+      {
+        "date": "2027-12-08",
+        "name": "Immaculate Conception"
+      },
+      {
+        "date": "2027-12-25",
+        "name": "Christmas Day"
+      }
+    ],
+    "2028": [
+      {
+        "date": "2028-01-01",
+        "name": "New Year's Day"
+      },
+      {
+        "date": "2028-01-10",
+        "name": "Epiphany (observed)"
+      },
+      {
+        "date": "2028-03-20",
+        "name": "Saint Joseph's Day (observed)"
+      },
+      {
+        "date": "2028-04-13",
+        "name": "Maundy Thursday"
+      },
+      {
+        "date": "2028-04-14",
+        "name": "Good Friday"
+      },
+      {
+        "date": "2028-05-01",
+        "name": "Labor Day"
+      },
+      {
+        "date": "2028-05-29",
+        "name": "Ascension Day (observed)"
+      },
+      {
+        "date": "2028-06-19",
+        "name": "Corpus Christi (observed)"
+      },
+      {
+        "date": "2028-06-26",
+        "name": "Sacred Heart (observed)"
+      },
+      {
+        "date": "2028-07-03",
+        "name": "Saint Peter and Saint Paul's Day (observed)"
+      },
+      {
+        "date": "2028-07-10",
+        "name": "Day of Our Lady of the Rosary of Chiquinquirá (observed)"
+      },
+      {
+        "date": "2028-07-20",
+        "name": "Independence Day"
+      },
+      {
+        "date": "2028-08-07",
+        "name": "Battle of Boyacá"
+      },
+      {
+        "date": "2028-08-21",
+        "name": "Assumption Day (observed)"
+      },
+      {
+        "date": "2028-10-16",
+        "name": "Columbus Day (observed)"
+      },
+      {
+        "date": "2028-11-06",
+        "name": "All Saints' Day (observed)"
+      },
+      {
+        "date": "2028-11-13",
+        "name": "Independence of Cartagena (observed)"
+      },
+      {
+        "date": "2028-12-08",
+        "name": "Immaculate Conception"
+      },
+      {
+        "date": "2028-12-25",
+        "name": "Christmas Day"
+      }
+    ]
+  }
+}

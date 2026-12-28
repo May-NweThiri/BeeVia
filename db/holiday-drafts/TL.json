@@ -1,0 +1,228 @@
+{
+  "region": "TL",
+  "name": "Timor Leste",
+  "years": {
+    "2026": [
+      {
+        "date": "2026-01-01",
+        "name": "New Year's Day"
+      },
+      {
+        "date": "2026-03-03",
+        "name": "Veteran's Day"
+      },
+      {
+        "date": "2026-03-20",
+        "name": "Eid al-Fitr (estimated)"
+      },
+      {
+        "date": "2026-04-03",
+        "name": "Good Friday"
+      },
+      {
+        "date": "2026-05-01",
+        "name": "International Worker's Day"
+      },
+      {
+        "date": "2026-05-20",
+        "name": "Restoration of Independence Day"
+      },
+      {
+        "date": "2026-05-27",
+        "name": "Eid al-Adha (estimated)"
+      },
+      {
+        "date": "2026-06-04",
+        "name": "Corpus Christi"
+      },
+      {
+        "date": "2026-08-30",
+        "name": "Popular Consultation Day"
+      },
+      {
+        "date": "2026-11-01",
+        "name": "All Saints' Day"
+      },
+      {
+        "date": "2026-11-02",
+        "name": "All Souls' Day"
+      },
+      {
+        "date": "2026-11-03",
+        "name": "National Women's Day"
+      },
+      {
+        "date": "2026-11-12",
+        "name": "National Youth Day"
+      },
+      {
+        "date": "2026-11-28",
+        "name": "Proclamation of Independence Day"
+      },
+      {
+        "date": "2026-12-07",
+        "name": "Memorial Day"
+      },
+      {
+        "date": "2026-12-08",
+        "name": "Day of Our Lady of Immaculate Conception and Timor-Leste Patroness"
+      },
+      {
+        "date": "2026-12-25",
+        "name": "Christmas Day"
+      },
+      {
+        "date": "2026-12-31",
+        "name": "National Heroes Day"
+      }
+    ],
+    "2027": [
+      {
+        "date": "2027-01-01",
+        "name": "New Year's Day"
+      },
+      {
+        "date": "2027-03-03",
+        "name": "Veteran's Day"
+      },
+      {
+        "date": "2027-03-09",
+        "name": "Eid al-Fitr (estimated)"
+      },
+      {
+        "date": "2027-03-26",
+        "name": "Good Friday"
+      },
+      {
+        "date": "2027-05-01",
+        "name": "International Worker's Day"
+      },
+      {
+        "date": "2027-05-16",
+        "name": "Eid al-Adha (estimated)"
+      },
+      {
+        "date": "2027-05-20",
+        "name": "Restoration of Independence Day"
+      },
+      {
+        "date": "2027-05-27",
+        "name": "Corpus Christi"
+      },
+      {
+        "date": "2027-08-30",
+        "name": "Popular Consultation Day"
+      },
+      {
+        "date": "2027-11-01",
+        "name": "All Saints' Day"
+      },
+      {
+        "date": "2027-11-02",
+        "name": "All Souls' Day"
+      },
+      {
+        "date": "2027-11-03",
+        "name": "National Women's Day"
+      },
+      {
+        "date": "2027-11-12",
+        "name": "National Youth Day"
+      },
+      {
+        "date": "2027-11-28",
+        "name": "Proclamation of Independence Day"
+      },
+      {
+        "date": "2027-12-07",
+        "name": "Memorial Day"
+      },
+      {
+        "date": "2027-12-08",
+        "name": "Day of Our Lady of Immaculate Conception and Timor-Leste Patroness"
+      },
+      {
+        "date": "2027-12-25",
+        "name": "Christmas Day"
+      },
+      {
+        "date": "2027-12-31",
+        "name": "National Heroes Day"
+      }
+    ],
+    "2028": [
+      {
+        "date": "2028-01-01",
+        "name": "New Year's Day"
+      },
+      {
+        "date": "2028-02-26",
+        "name": "Eid al-Fitr (estimated)"
+      },
+      {
+        "date": "2028-03-03",
+        "name": "Veteran's Day"
+      },
+      {
+        "date": "2028-04-14",
+        "name": "Good Friday"
+      },
+      {
+        "date": "2028-05-01",
+        "name": "International Worker's Day"
+      },
+      {
+        "date": "2028-05-05",
+        "name": "Eid al-Adha (estimated)"
+      },
+      {
+        "date": "2028-05-20",
+        "name": "Restoration of Independence Day"
+      },
+      {
+        "date": "2028-06-15",
+        "name": "Corpus Christi"
+      },
+      {
+        "date": "2028-08-30",
+        "name": "Popular Consultation Day"
+      },
+      {
+        "date": "2028-11-01",
+        "name": "All Saints' Day"
+      },
+      {
+        "date": "2028-11-02",
+        "name": "All Souls' Day"
+      },
+      {
+        "date": "2028-11-03",
+        "name": "National Women's Day"
+      },
+      {
+        "date": "2028-11-12",
+        "name": "National Youth Day"
+      },
+      {
+        "date": "2028-11-28",
+        "name": "Proclamation of Independence Day"
+      },
+      {
+        "date": "2028-12-07",
+        "name": "Memorial Day"
+      },
+      {
+        "date": "2028-12-08",
+        "name": "Day of Our Lady of Immaculate Conception and Timor-Leste Patroness"
+      },
+      {
+        "date": "2028-12-25",
+        "name": "Christmas Day"
+      },
+      {
+        "date": "2028-12-31",
+        "name": "National Heroes Day"
+      }
+    ]
+  }
+}

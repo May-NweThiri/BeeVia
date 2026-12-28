@@ -1,3 +1,9 @@
+# Agent instructions
+
+Follow the project rules in [CLAUDE.md](./CLAUDE.md) on every task.
+
+In this repository the Next.js app lives in `web/`. Read Next.js guides from `node_modules/next/dist/docs/` at the repository root.
+
 <!-- BEGIN:nextjs-agent-rules -->
 
 ## This is NOT the Next.js you know

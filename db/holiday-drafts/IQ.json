@@ -1,0 +1,204 @@
+{
+  "region": "IQ",
+  "name": "Iraq",
+  "years": {
+    "2026": [
+      {
+        "date": "2026-01-01",
+        "name": "New Year's Day"
+      },
+      {
+        "date": "2026-01-06",
+        "name": "Army Day"
+      },
+      {
+        "date": "2026-03-16",
+        "name": "Commemoration of the Saddam Baath crimes against the Iraqi people"
+      },
+      {
+        "date": "2026-03-20",
+        "name": "Eid al-Fitr (estimated)"
+      },
+      {
+        "date": "2026-03-21",
+        "name": "Eid al-Fitr (estimated)"
+      },
+      {
+        "date": "2026-03-21",
+        "name": "Nowruz"
+      },
+      {
+        "date": "2026-03-22",
+        "name": "Eid al-Fitr (estimated)"
+      },
+      {
+        "date": "2026-05-01",
+        "name": "Labor Day"
+      },
+      {
+        "date": "2026-05-26",
+        "name": "Day of Arafah (estimated)"
+      },
+      {
+        "date": "2026-05-27",
+        "name": "Eid al-Adha (estimated)"
+      },
+      {
+        "date": "2026-05-28",
+        "name": "Eid al-Adha (estimated)"
+      },
+      {
+        "date": "2026-05-29",
+        "name": "Eid al-Adha (estimated)"
+      },
+      {
+        "date": "2026-06-04",
+        "name": "Eid al-Ghadir (estimated)"
+      },
+      {
+        "date": "2026-06-16",
+        "name": "Islamic New Year (estimated)"
+      },
+      {
+        "date": "2026-06-25",
+        "name": "Ashura (estimated)"
+      },
+      {
+        "date": "2026-08-25",
+        "name": "Prophet's Birthday (estimated)"
+      }
+    ],
+    "2027": [
+      {
+        "date": "2027-01-01",
+        "name": "New Year's Day"
+      },
+      {
+        "date": "2027-01-06",
+        "name": "Army Day"
+      },
+      {
+        "date": "2027-03-09",
+        "name": "Eid al-Fitr (estimated)"
+      },
+      {
+        "date": "2027-03-10",
+        "name": "Eid al-Fitr (estimated)"
+      },
+      {
+        "date": "2027-03-11",
+        "name": "Eid al-Fitr (estimated)"
+      },
+      {
+        "date": "2027-03-16",
+        "name": "Commemoration of the Saddam Baath crimes against the Iraqi people"
+      },
+      {
+        "date": "2027-03-21",
+        "name": "Nowruz"
+      },
+      {
+        "date": "2027-05-01",
+        "name": "Labor Day"
+      },
+      {
+        "date": "2027-05-15",
+        "name": "Day of Arafah (estimated)"
+      },
+      {
+        "date": "2027-05-16",
+        "name": "Eid al-Adha (estimated)"
+      },
+      {
+        "date": "2027-05-17",
+        "name": "Eid al-Adha (estimated)"
+      },
+      {
+        "date": "2027-05-18",
+        "name": "Eid al-Adha (estimated)"
+      },
+      {
+        "date": "2027-05-24",
+        "name": "Eid al-Ghadir (estimated)"
+      },
+      {
+        "date": "2027-06-06",
+        "name": "Islamic New Year (estimated)"
+      },
+      {
+        "date": "2027-06-15",
+        "name": "Ashura (estimated)"
+      },
+      {
+        "date": "2027-08-14",
+        "name": "Prophet's Birthday (estimated)"
+      }
+    ],
+    "2028": [
+      {
+        "date": "2028-01-01",
+        "name": "New Year's Day"
+      },
+      {
+        "date": "2028-01-06",
+        "name": "Army Day"
+      },
+      {
+        "date": "2028-02-26",
+        "name": "Eid al-Fitr (estimated)"
+      },
+      {
+        "date": "2028-02-27",
+        "name": "Eid al-Fitr (estimated)"
+      },
+      {
+        "date": "2028-02-28",
+        "name": "Eid al-Fitr (estimated)"
+      },
+      {
+        "date": "2028-03-16",
+        "name": "Commemoration of the Saddam Baath crimes against the Iraqi people"
+      },
+      {
+        "date": "2028-03-21",
+        "name": "Nowruz"
+      },
+      {
+        "date": "2028-05-01",
+        "name": "Labor Day"
+      },
+      {
+        "date": "2028-05-04",
+        "name": "Day of Arafah (estimated)"
+      },
+      {
+        "date": "2028-05-05",
+        "name": "Eid al-Adha (estimated)"
+      },
+      {
+        "date": "2028-05-06",
+        "name": "Eid al-Adha (estimated)"
+      },
+      {
+        "date": "2028-05-07",
+        "name": "Eid al-Adha (estimated)"
+      },
+      {
+        "date": "2028-05-13",
+        "name": "Eid al-Ghadir (estimated)"
+      },
+      {
+        "date": "2028-05-25",
+        "name": "Islamic New Year (estimated)"
+      },
+      {
+        "date": "2028-06-03",
+        "name": "Ashura (estimated)"
+      },
+      {
+        "date": "2028-08-03",
+        "name": "Prophet's Birthday (estimated)"
+      }
+    ]
+  }
+}

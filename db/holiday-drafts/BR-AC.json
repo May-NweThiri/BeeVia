@@ -1,0 +1,192 @@
+{
+  "region": "BR-AC",
+  "name": "Brazil, AC",
+  "years": {
+    "2026": [
+      {
+        "date": "2026-01-01",
+        "name": "Universal Fraternization Day"
+      },
+      {
+        "date": "2026-01-23",
+        "name": "Evangelical Day"
+      },
+      {
+        "date": "2026-03-08",
+        "name": "International Women's Day"
+      },
+      {
+        "date": "2026-04-03",
+        "name": "Good Friday"
+      },
+      {
+        "date": "2026-04-21",
+        "name": "Tiradentes' Day"
+      },
+      {
+        "date": "2026-05-01",
+        "name": "Worker's Day"
+      },
+      {
+        "date": "2026-06-15",
+        "name": "Founding of Acre"
+      },
+      {
+        "date": "2026-09-05",
+        "name": "Amazonia Day"
+      },
+      {
+        "date": "2026-09-07",
+        "name": "Independence Day"
+      },
+      {
+        "date": "2026-10-12",
+        "name": "Our Lady of Aparecida"
+      },
+      {
+        "date": "2026-11-02",
+        "name": "All Souls' Day"
+      },
+      {
+        "date": "2026-11-15",
+        "name": "Republic Proclamation Day"
+      },
+      {
+        "date": "2026-11-20",
+        "name": "National Day of Zumbi and Black Awareness"
+      },
+      {
+        "date": "2026-11-20",
+        "name": "Signing of the Petropolis Treaty"
+      },
+      {
+        "date": "2026-12-25",
+        "name": "Christmas Day"
+      }
+    ],
+    "2027": [
+      {
+        "date": "2027-01-01",
+        "name": "Universal Fraternization Day"
+      },
+      {
+        "date": "2027-01-23",
+        "name": "Evangelical Day"
+      },
+      {
+        "date": "2027-03-08",
+        "name": "International Women's Day"
+      },
+      {
+        "date": "2027-03-26",
+        "name": "Good Friday"
+      },
+      {
+        "date": "2027-04-21",
+        "name": "Tiradentes' Day"
+      },
+      {
+        "date": "2027-05-01",
+        "name": "Worker's Day"
+      },
+      {
+        "date": "2027-06-15",
+        "name": "Founding of Acre"
+      },
+      {
+        "date": "2027-09-05",
+        "name": "Amazonia Day"
+      },
+      {
+        "date": "2027-09-07",
+        "name": "Independence Day"
+      },
+      {
+        "date": "2027-10-12",
+        "name": "Our Lady of Aparecida"
+      },
+      {
+        "date": "2027-11-02",
+        "name": "All Souls' Day"
+      },
+      {
+        "date": "2027-11-15",
+        "name": "Republic Proclamation Day"
+      },
+      {
+        "date": "2027-11-19",
+        "name": "Signing of the Petropolis Treaty"
+      },
+      {
+        "date": "2027-11-20",
+        "name": "National Day of Zumbi and Black Awareness"
+      },
+      {
+        "date": "2027-12-25",
+        "name": "Christmas Day"
+      }
+    ],
+    "2028": [
+      {
+        "date": "2028-01-01",
+        "name": "Universal Fraternization Day"
+      },
+      {
+        "date": "2028-01-23",
+        "name": "Evangelical Day"
+      },
+      {
+        "date": "2028-03-10",
+        "name": "International Women's Day"
+      },
+      {
+        "date": "2028-04-14",
+        "name": "Good Friday"
+      },
+      {
+        "date": "2028-04-21",
+        "name": "Tiradentes' Day"
+      },
+      {
+        "date": "2028-05-01",
+        "name": "Worker's Day"
+      },
+      {
+        "date": "2028-06-15",
+        "name": "Founding of Acre"
+      },
+      {
+        "date": "2028-09-07",
+        "name": "Independence Day"
+      },
+      {
+        "date": "2028-09-08",
+        "name": "Amazonia Day"
+      },
+      {
+        "date": "2028-10-12",
+        "name": "Our Lady of Aparecida"
+      },
+      {
+        "date": "2028-11-02",
+        "name": "All Souls' Day"
+      },
+      {
+        "date": "2028-11-15",
+        "name": "Republic Proclamation Day"
+      },
+      {
+        "date": "2028-11-17",
+        "name": "Signing of the Petropolis Treaty"
+      },
+      {
+        "date": "2028-11-20",
+        "name": "National Day of Zumbi and Black Awareness"
+      },
+      {
+        "date": "2028-12-25",
+        "name": "Christmas Day"
+      }
+    ]
+  }
+}

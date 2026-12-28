@@ -1,0 +1,176 @@
+{
+  "region": "UZ",
+  "name": "Uzbekistan",
+  "years": {
+    "2026": [
+      {
+        "date": "2026-01-01",
+        "name": "New Year's Day"
+      },
+      {
+        "date": "2026-01-02",
+        "name": "Additional day off by Presidential decree"
+      },
+      {
+        "date": "2026-03-08",
+        "name": "Women's Day"
+      },
+      {
+        "date": "2026-03-09",
+        "name": "Women's Day (observed)"
+      },
+      {
+        "date": "2026-03-20",
+        "name": "Eid al-Fitr"
+      },
+      {
+        "date": "2026-03-21",
+        "name": "Nowruz"
+      },
+      {
+        "date": "2026-03-23",
+        "name": "Nowruz (observed)"
+      },
+      {
+        "date": "2026-05-09",
+        "name": "Day of Memory and Honor"
+      },
+      {
+        "date": "2026-05-11",
+        "name": "Day of Memory and Honor (observed)"
+      },
+      {
+        "date": "2026-05-27",
+        "name": "Eid al-Adha"
+      },
+      {
+        "date": "2026-05-28",
+        "name": "Additional day off by Presidential decree"
+      },
+      {
+        "date": "2026-05-29",
+        "name": "Additional day off by Presidential decree"
+      },
+      {
+        "date": "2026-08-31",
+        "name": "Additional day off by Presidential decree"
+      },
+      {
+        "date": "2026-09-01",
+        "name": "Independence Day"
+      },
+      {
+        "date": "2026-10-01",
+        "name": "Teachers and Instructors Day"
+      },
+      {
+        "date": "2026-12-08",
+        "name": "Constitution Day"
+      },
+      {
+        "date": "2026-12-31",
+        "name": "Day off (substituted from 12/12/2026)"
+      }
+    ],
+    "2027": [
+      {
+        "date": "2027-01-01",
+        "name": "New Year's Day"
+      },
+      {
+        "date": "2027-03-08",
+        "name": "Women's Day"
+      },
+      {
+        "date": "2027-03-09",
+        "name": "Eid al-Fitr (estimated)"
+      },
+      {
+        "date": "2027-03-21",
+        "name": "Nowruz"
+      },
+      {
+        "date": "2027-03-22",
+        "name": "Nowruz (observed)"
+      },
+      {
+        "date": "2027-05-09",
+        "name": "Day of Memory and Honor"
+      },
+      {
+        "date": "2027-05-10",
+        "name": "Day of Memory and Honor (observed)"
+      },
+      {
+        "date": "2027-05-16",
+        "name": "Eid al-Adha (estimated)"
+      },
+      {
+        "date": "2027-05-17",
+        "name": "Eid al-Adha (observed, estimated)"
+      },
+      {
+        "date": "2027-09-01",
+        "name": "Independence Day"
+      },
+      {
+        "date": "2027-10-01",
+        "name": "Teachers and Instructors Day"
+      },
+      {
+        "date": "2027-12-08",
+        "name": "Constitution Day"
+      }
+    ],
+    "2028": [
+      {
+        "date": "2028-01-01",
+        "name": "New Year's Day"
+      },
+      {
+        "date": "2028-01-03",
+        "name": "New Year's Day (observed)"
+      },
+      {
+        "date": "2028-02-26",
+        "name": "Eid al-Fitr (estimated)"
+      },
+      {
+        "date": "2028-02-28",
+        "name": "Eid al-Fitr (observed, estimated)"
+      },
+      {
+        "date": "2028-03-08",
+        "name": "Women's Day"
+      },
+      {
+        "date": "2028-03-21",
+        "name": "Nowruz"
+      },
+      {
+        "date": "2028-05-05",
+        "name": "Eid al-Adha (estimated)"
+      },
+      {
+        "date": "2028-05-09",
+        "name": "Day of Memory and Honor"
+      },
+      {
+        "date": "2028-09-01",
+        "name": "Independence Day"
+      },
+      {
+        "date": "2028-10-01",
+        "name": "Teachers and Instructors Day"
+      },
+      {
+        "date": "2028-10-02",
+        "name": "Teachers and Instructors Day (observed)"
+      },
+      {
+        "date": "2028-12-08",
+        "name": "Constitution Day"
+      }
+    ]
+  }
+}

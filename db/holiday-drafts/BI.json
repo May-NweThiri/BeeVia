@@ -1,0 +1,192 @@
+{
+  "region": "BI",
+  "name": "Burundi",
+  "years": {
+    "2026": [
+      {
+        "date": "2026-01-01",
+        "name": "New Year's Day"
+      },
+      {
+        "date": "2026-02-05",
+        "name": "Unity Day"
+      },
+      {
+        "date": "2026-03-20",
+        "name": "Eid al-Fitr (estimated)"
+      },
+      {
+        "date": "2026-04-06",
+        "name": "Commemoration of the Assassination of President Cyprien Ntaryamira"
+      },
+      {
+        "date": "2026-05-01",
+        "name": "International Labor Day"
+      },
+      {
+        "date": "2026-05-14",
+        "name": "Ascension Day"
+      },
+      {
+        "date": "2026-05-27",
+        "name": "Eid al-Adha (estimated)"
+      },
+      {
+        "date": "2026-06-08",
+        "name": "National Day of Patriotism and Commemoration of the Death of President Pierre Nkurunziza"
+      },
+      {
+        "date": "2026-07-01",
+        "name": "Independence Day"
+      },
+      {
+        "date": "2026-08-15",
+        "name": "Assumption Day"
+      },
+      {
+        "date": "2026-10-13",
+        "name": "Commemoration of the Assassination of National Hero, Prince Louis Rwagasore"
+      },
+      {
+        "date": "2026-10-21",
+        "name": "Commemoration of the Assassination of President Melchior Ndadaye"
+      },
+      {
+        "date": "2026-11-01",
+        "name": "All Saints' Day"
+      },
+      {
+        "date": "2026-11-02",
+        "name": "All Saints' Day (observed)"
+      },
+      {
+        "date": "2026-12-25",
+        "name": "Christmas Day"
+      }
+    ],
+    "2027": [
+      {
+        "date": "2027-01-01",
+        "name": "New Year's Day"
+      },
+      {
+        "date": "2027-02-05",
+        "name": "Unity Day"
+      },
+      {
+        "date": "2027-03-09",
+        "name": "Eid al-Fitr (estimated)"
+      },
+      {
+        "date": "2027-04-06",
+        "name": "Commemoration of the Assassination of President Cyprien Ntaryamira"
+      },
+      {
+        "date": "2027-05-01",
+        "name": "International Labor Day"
+      },
+      {
+        "date": "2027-05-06",
+        "name": "Ascension Day"
+      },
+      {
+        "date": "2027-05-16",
+        "name": "Eid al-Adha (estimated)"
+      },
+      {
+        "date": "2027-05-17",
+        "name": "Eid al-Adha (observed, estimated)"
+      },
+      {
+        "date": "2027-06-08",
+        "name": "National Day of Patriotism and Commemoration of the Death of President Pierre Nkurunziza"
+      },
+      {
+        "date": "2027-07-01",
+        "name": "Independence Day"
+      },
+      {
+        "date": "2027-08-15",
+        "name": "Assumption Day"
+      },
+      {
+        "date": "2027-08-16",
+        "name": "Assumption Day (observed)"
+      },
+      {
+        "date": "2027-10-13",
+        "name": "Commemoration of the Assassination of National Hero, Prince Louis Rwagasore"
+      },
+      {
+        "date": "2027-10-21",
+        "name": "Commemoration of the Assassination of President Melchior Ndadaye"
+      },
+      {
+        "date": "2027-11-01",
+        "name": "All Saints' Day"
+      },
+      {
+        "date": "2027-12-25",
+        "name": "Christmas Day"
+      }
+    ],
+    "2028": [
+      {
+        "date": "2028-01-01",
+        "name": "New Year's Day"
+      },
+      {
+        "date": "2028-02-05",
+        "name": "Unity Day"
+      },
+      {
+        "date": "2028-02-26",
+        "name": "Eid al-Fitr (estimated)"
+      },
+      {
+        "date": "2028-04-06",
+        "name": "Commemoration of the Assassination of President Cyprien Ntaryamira"
+      },
+      {
+        "date": "2028-05-01",
+        "name": "International Labor Day"
+      },
+      {
+        "date": "2028-05-05",
+        "name": "Eid al-Adha (estimated)"
+      },
+      {
+        "date": "2028-05-25",
+        "name": "Ascension Day"
+      },
+      {
+        "date": "2028-06-08",
+        "name": "National Day of Patriotism and Commemoration of the Death of President Pierre Nkurunziza"
+      },
+      {
+        "date": "2028-07-01",
+        "name": "Independence Day"
+      },
+      {
+        "date": "2028-08-15",
+        "name": "Assumption Day"
+      },
+      {
+        "date": "2028-10-13",
+        "name": "Commemoration of the Assassination of National Hero, Prince Louis Rwagasore"
+      },
+      {
+        "date": "2028-10-21",
+        "name": "Commemoration of the Assassination of President Melchior Ndadaye"
+      },
+      {
+        "date": "2028-11-01",
+        "name": "All Saints' Day"
+      },
+      {
+        "date": "2028-12-25",
+        "name": "Christmas Day"
+      }
+    ]
+  }
+}

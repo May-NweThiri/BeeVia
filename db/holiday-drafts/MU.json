@@ -1,0 +1,208 @@
+{
+  "region": "MU",
+  "name": "Mauritius",
+  "years": {
+    "2026": [
+      {
+        "date": "2026-01-01",
+        "name": "New Year's Day"
+      },
+      {
+        "date": "2026-01-02",
+        "name": "Day after New Year's Day"
+      },
+      {
+        "date": "2026-02-01",
+        "name": "Abolition of Slavery"
+      },
+      {
+        "date": "2026-02-02",
+        "name": "Thaipusam"
+      },
+      {
+        "date": "2026-02-15",
+        "name": "Maha Shivaratri"
+      },
+      {
+        "date": "2026-02-17",
+        "name": "Chinese Spring Festival"
+      },
+      {
+        "date": "2026-03-12",
+        "name": "Independence and Republic Day"
+      },
+      {
+        "date": "2026-03-19",
+        "name": "Ugadi"
+      },
+      {
+        "date": "2026-03-21",
+        "name": "Eid al-Fitr (estimated)"
+      },
+      {
+        "date": "2026-05-01",
+        "name": "Labor Day"
+      },
+      {
+        "date": "2026-08-15",
+        "name": "Assumption Day"
+      },
+      {
+        "date": "2026-09-14",
+        "name": "Ganesh Chaturthi"
+      },
+      {
+        "date": "2026-11-02",
+        "name": "Arrival of Indentured Laborers"
+      },
+      {
+        "date": "2026-11-08",
+        "name": "Diwali"
+      },
+      {
+        "date": "2026-11-09",
+        "name": "Diwali (observed)"
+      },
+      {
+        "date": "2026-12-25",
+        "name": "Christmas Day"
+      }
+    ],
+    "2027": [
+      {
+        "date": "2027-01-01",
+        "name": "New Year's Day"
+      },
+      {
+        "date": "2027-01-02",
+        "name": "Day after New Year's Day"
+      },
+      {
+        "date": "2027-01-22",
+        "name": "Thaipusam"
+      },
+      {
+        "date": "2027-02-01",
+        "name": "Abolition of Slavery"
+      },
+      {
+        "date": "2027-02-06",
+        "name": "Chinese Spring Festival"
+      },
+      {
+        "date": "2027-03-06",
+        "name": "Maha Shivaratri"
+      },
+      {
+        "date": "2027-03-10",
+        "name": "Eid al-Fitr (estimated)"
+      },
+      {
+        "date": "2027-03-12",
+        "name": "Independence and Republic Day"
+      },
+      {
+        "date": "2027-04-07",
+        "name": "Ugadi"
+      },
+      {
+        "date": "2027-05-01",
+        "name": "Labor Day"
+      },
+      {
+        "date": "2027-09-04",
+        "name": "Ganesh Chaturthi"
+      },
+      {
+        "date": "2027-10-29",
+        "name": "Diwali"
+      },
+      {
+        "date": "2027-11-01",
+        "name": "All Saints' Day"
+      },
+      {
+        "date": "2027-11-02",
+        "name": "Arrival of Indentured Laborers"
+      },
+      {
+        "date": "2027-12-25",
+        "name": "Christmas Day"
+      }
+    ],
+    "2028": [
+      {
+        "date": "2028-01-01",
+        "name": "New Year's Day"
+      },
+      {
+        "date": "2028-01-02",
+        "name": "Day after New Year's Day"
+      },
+      {
+        "date": "2028-01-03",
+        "name": "Day after New Year's Day (observed)"
+      },
+      {
+        "date": "2028-01-26",
+        "name": "Chinese Spring Festival"
+      },
+      {
+        "date": "2028-02-01",
+        "name": "Abolition of Slavery"
+      },
+      {
+        "date": "2028-02-09",
+        "name": "Thaipusam"
+      },
+      {
+        "date": "2028-02-23",
+        "name": "Maha Shivaratri"
+      },
+      {
+        "date": "2028-02-27",
+        "name": "Eid al-Fitr (estimated)"
+      },
+      {
+        "date": "2028-02-28",
+        "name": "Eid al-Fitr (observed, estimated)"
+      },
+      {
+        "date": "2028-03-12",
+        "name": "Independence and Republic Day"
+      },
+      {
+        "date": "2028-03-13",
+        "name": "Independence and Republic Day (observed)"
+      },
+      {
+        "date": "2028-03-27",
+        "name": "Ugadi"
+      },
+      {
+        "date": "2028-05-01",
+        "name": "Labor Day"
+      },
+      {
+        "date": "2028-08-15",
+        "name": "Assumption Day"
+      },
+      {
+        "date": "2028-08-23",
+        "name": "Ganesh Chaturthi"
+      },
+      {
+        "date": "2028-10-17",
+        "name": "Diwali"
+      },
+      {
+        "date": "2028-11-02",
+        "name": "Arrival of Indentured Laborers"
+      },
+      {
+        "date": "2028-12-25",
+        "name": "Christmas Day"
+      }
+    ]
+  }
+}

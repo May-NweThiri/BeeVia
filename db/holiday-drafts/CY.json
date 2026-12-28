@@ -1,0 +1,192 @@
+{
+  "region": "CY",
+  "name": "Cyprus",
+  "years": {
+    "2026": [
+      {
+        "date": "2026-01-01",
+        "name": "New Year's Day"
+      },
+      {
+        "date": "2026-01-06",
+        "name": "Epiphany"
+      },
+      {
+        "date": "2026-02-23",
+        "name": "Green Monday"
+      },
+      {
+        "date": "2026-03-25",
+        "name": "Greek Independence Day"
+      },
+      {
+        "date": "2026-04-01",
+        "name": "Cyprus National Day"
+      },
+      {
+        "date": "2026-04-10",
+        "name": "Good Friday"
+      },
+      {
+        "date": "2026-04-12",
+        "name": "Easter Sunday"
+      },
+      {
+        "date": "2026-04-13",
+        "name": "Easter Monday"
+      },
+      {
+        "date": "2026-05-01",
+        "name": "Labor Day"
+      },
+      {
+        "date": "2026-06-01",
+        "name": "Pentecost Monday"
+      },
+      {
+        "date": "2026-08-15",
+        "name": "Dormition of the Mother of God"
+      },
+      {
+        "date": "2026-10-01",
+        "name": "Cyprus Independence Day"
+      },
+      {
+        "date": "2026-10-28",
+        "name": "Ohi Day"
+      },
+      {
+        "date": "2026-12-25",
+        "name": "Christmas Day"
+      },
+      {
+        "date": "2026-12-26",
+        "name": "Day After Christmas"
+      }
+    ],
+    "2027": [
+      {
+        "date": "2027-01-01",
+        "name": "New Year's Day"
+      },
+      {
+        "date": "2027-01-06",
+        "name": "Epiphany"
+      },
+      {
+        "date": "2027-03-15",
+        "name": "Green Monday"
+      },
+      {
+        "date": "2027-03-25",
+        "name": "Greek Independence Day"
+      },
+      {
+        "date": "2027-04-01",
+        "name": "Cyprus National Day"
+      },
+      {
+        "date": "2027-04-30",
+        "name": "Good Friday"
+      },
+      {
+        "date": "2027-05-01",
+        "name": "Labor Day"
+      },
+      {
+        "date": "2027-05-02",
+        "name": "Easter Sunday"
+      },
+      {
+        "date": "2027-05-03",
+        "name": "Easter Monday"
+      },
+      {
+        "date": "2027-06-21",
+        "name": "Pentecost Monday"
+      },
+      {
+        "date": "2027-08-15",
+        "name": "Dormition of the Mother of God"
+      },
+      {
+        "date": "2027-10-01",
+        "name": "Cyprus Independence Day"
+      },
+      {
+        "date": "2027-10-28",
+        "name": "Ohi Day"
+      },
+      {
+        "date": "2027-12-25",
+        "name": "Christmas Day"
+      },
+      {
+        "date": "2027-12-26",
+        "name": "Day After Christmas"
+      }
+    ],
+    "2028": [
+      {
+        "date": "2028-01-01",
+        "name": "New Year's Day"
+      },
+      {
+        "date": "2028-01-06",
+        "name": "Epiphany"
+      },
+      {
+        "date": "2028-02-28",
+        "name": "Green Monday"
+      },
+      {
+        "date": "2028-03-25",
+        "name": "Greek Independence Day"
+      },
+      {
+        "date": "2028-04-01",
+        "name": "Cyprus National Day"
+      },
+      {
+        "date": "2028-04-14",
+        "name": "Good Friday"
+      },
+      {
+        "date": "2028-04-16",
+        "name": "Easter Sunday"
+      },
+      {
+        "date": "2028-04-17",
+        "name": "Easter Monday"
+      },
+      {
+        "date": "2028-05-01",
+        "name": "Labor Day"
+      },
+      {
+        "date": "2028-06-05",
+        "name": "Pentecost Monday"
+      },
+      {
+        "date": "2028-08-15",
+        "name": "Dormition of the Mother of God"
+      },
+      {
+        "date": "2028-10-01",
+        "name": "Cyprus Independence Day"
+      },
+      {
+        "date": "2028-10-28",
+        "name": "Ohi Day"
+      },
+      {
+        "date": "2028-12-25",
+        "name": "Christmas Day"
+      },
+      {
+        "date": "2028-12-26",
+        "name": "Day After Christmas"
+      }
+    ]
+  }
+}

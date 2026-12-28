@@ -1,0 +1,172 @@
+{
+  "region": "PA",
+  "name": "Panama",
+  "years": {
+    "2026": [
+      {
+        "date": "2026-01-01",
+        "name": "New Year's Day"
+      },
+      {
+        "date": "2026-01-09",
+        "name": "Martyrs' Day"
+      },
+      {
+        "date": "2026-02-17",
+        "name": "Carnival Tuesday"
+      },
+      {
+        "date": "2026-04-03",
+        "name": "Good Friday"
+      },
+      {
+        "date": "2026-05-01",
+        "name": "Labor Day"
+      },
+      {
+        "date": "2026-11-03",
+        "name": "Separation Day"
+      },
+      {
+        "date": "2026-11-05",
+        "name": "Colon Day"
+      },
+      {
+        "date": "2026-11-10",
+        "name": "Los Santos Uprising Day"
+      },
+      {
+        "date": "2026-11-28",
+        "name": "Independence Day"
+      },
+      {
+        "date": "2026-12-08",
+        "name": "Mother's Day"
+      },
+      {
+        "date": "2026-12-20",
+        "name": "National Mourning Day"
+      },
+      {
+        "date": "2026-12-21",
+        "name": "National Mourning Day (observed)"
+      },
+      {
+        "date": "2026-12-25",
+        "name": "Christmas Day"
+      }
+    ],
+    "2027": [
+      {
+        "date": "2027-01-01",
+        "name": "New Year's Day"
+      },
+      {
+        "date": "2027-01-09",
+        "name": "Martyrs' Day"
+      },
+      {
+        "date": "2027-02-09",
+        "name": "Carnival Tuesday"
+      },
+      {
+        "date": "2027-03-26",
+        "name": "Good Friday"
+      },
+      {
+        "date": "2027-05-01",
+        "name": "Labor Day"
+      },
+      {
+        "date": "2027-11-03",
+        "name": "Separation Day"
+      },
+      {
+        "date": "2027-11-05",
+        "name": "Colon Day"
+      },
+      {
+        "date": "2027-11-10",
+        "name": "Los Santos Uprising Day"
+      },
+      {
+        "date": "2027-11-28",
+        "name": "Independence Day"
+      },
+      {
+        "date": "2027-11-29",
+        "name": "Independence Day (observed)"
+      },
+      {
+        "date": "2027-12-08",
+        "name": "Mother's Day"
+      },
+      {
+        "date": "2027-12-20",
+        "name": "National Mourning Day"
+      },
+      {
+        "date": "2027-12-25",
+        "name": "Christmas Day"
+      }
+    ],
+    "2028": [
+      {
+        "date": "2028-01-01",
+        "name": "New Year's Day"
+      },
+      {
+        "date": "2028-01-09",
+        "name": "Martyrs' Day"
+      },
+      {
+        "date": "2028-01-10",
+        "name": "Martyrs' Day (observed)"
+      },
+      {
+        "date": "2028-02-29",
+        "name": "Carnival Tuesday"
+      },
+      {
+        "date": "2028-04-14",
+        "name": "Good Friday"
+      },
+      {
+        "date": "2028-05-01",
+        "name": "Labor Day"
+      },
+      {
+        "date": "2028-11-03",
+        "name": "Separation Day"
+      },
+      {
+        "date": "2028-11-05",
+        "name": "Colon Day"
+      },
+      {
+        "date": "2028-11-06",
+        "name": "Colon Day (observed)"
+      },
+      {
+        "date": "2028-11-10",
+        "name": "Los Santos Uprising Day"
+      },
+      {
+        "date": "2028-11-28",
+        "name": "Independence Day"
+      },
+      {
+        "date": "2028-12-08",
+        "name": "Mother's Day"
+      },
+      {
+        "date": "2028-12-20",
+        "name": "National Mourning Day"
+      },
+      {
+        "date": "2028-12-25",
+        "name": "Christmas Day"
+      }
+    ]
+  }
+}

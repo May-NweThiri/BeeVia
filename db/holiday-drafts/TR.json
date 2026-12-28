@@ -1,0 +1,180 @@
+{
+  "region": "TR",
+  "name": "Turkey",
+  "years": {
+    "2026": [
+      {
+        "date": "2026-01-01",
+        "name": "New Year's Day"
+      },
+      {
+        "date": "2026-03-20",
+        "name": "Eid al-Fitr"
+      },
+      {
+        "date": "2026-03-21",
+        "name": "Eid al-Fitr"
+      },
+      {
+        "date": "2026-03-22",
+        "name": "Eid al-Fitr"
+      },
+      {
+        "date": "2026-04-23",
+        "name": "National Sovereignty and Children's Day"
+      },
+      {
+        "date": "2026-05-01",
+        "name": "Labor and Solidarity Day"
+      },
+      {
+        "date": "2026-05-19",
+        "name": "Commemoration of Atatürk, Youth and Sports Day"
+      },
+      {
+        "date": "2026-05-27",
+        "name": "Eid al-Adha"
+      },
+      {
+        "date": "2026-05-28",
+        "name": "Eid al-Adha"
+      },
+      {
+        "date": "2026-05-29",
+        "name": "Eid al-Adha"
+      },
+      {
+        "date": "2026-05-30",
+        "name": "Eid al-Adha"
+      },
+      {
+        "date": "2026-07-15",
+        "name": "Democracy and National Unity Day"
+      },
+      {
+        "date": "2026-08-30",
+        "name": "Victory Day"
+      },
+      {
+        "date": "2026-10-29",
+        "name": "Republic Day"
+      }
+    ],
+    "2027": [
+      {
+        "date": "2027-01-01",
+        "name": "New Year's Day"
+      },
+      {
+        "date": "2027-03-09",
+        "name": "Eid al-Fitr"
+      },
+      {
+        "date": "2027-03-10",
+        "name": "Eid al-Fitr"
+      },
+      {
+        "date": "2027-03-11",
+        "name": "Eid al-Fitr"
+      },
+      {
+        "date": "2027-04-23",
+        "name": "National Sovereignty and Children's Day"
+      },
+      {
+        "date": "2027-05-01",
+        "name": "Labor and Solidarity Day"
+      },
+      {
+        "date": "2027-05-16",
+        "name": "Eid al-Adha"
+      },
+      {
+        "date": "2027-05-17",
+        "name": "Eid al-Adha"
+      },
+      {
+        "date": "2027-05-18",
+        "name": "Eid al-Adha"
+      },
+      {
+        "date": "2027-05-19",
+        "name": "Commemoration of Atatürk, Youth and Sports Day"
+      },
+      {
+        "date": "2027-05-19",
+        "name": "Eid al-Adha"
+      },
+      {
+        "date": "2027-07-15",
+        "name": "Democracy and National Unity Day"
+      },
+      {
+        "date": "2027-08-30",
+        "name": "Victory Day"
+      },
+      {
+        "date": "2027-10-29",
+        "name": "Republic Day"
+      }
+    ],
+    "2028": [
+      {
+        "date": "2028-01-01",
+        "name": "New Year's Day"
+      },
+      {
+        "date": "2028-02-26",
+        "name": "Eid al-Fitr"
+      },
+      {
+        "date": "2028-02-27",
+        "name": "Eid al-Fitr"
+      },
+      {
+        "date": "2028-02-28",
+        "name": "Eid al-Fitr"
+      },
+      {
+        "date": "2028-04-23",
+        "name": "National Sovereignty and Children's Day"
+      },
+      {
+        "date": "2028-05-01",
+        "name": "Labor and Solidarity Day"
+      },
+      {
+        "date": "2028-05-05",
+        "name": "Eid al-Adha"
+      },
+      {
+        "date": "2028-05-06",
+        "name": "Eid al-Adha"
+      },
+      {
+        "date": "2028-05-07",
+        "name": "Eid al-Adha"
+      },
+      {
+        "date": "2028-05-08",
+        "name": "Eid al-Adha"
+      },
+      {
+        "date": "2028-05-19",
+        "name": "Commemoration of Atatürk, Youth and Sports Day"
+      },
+      {
+        "date": "2028-07-15",
+        "name": "Democracy and National Unity Day"
+      },
+      {
+        "date": "2028-08-30",
+        "name": "Victory Day"
+      },
+      {
+        "date": "2028-10-29",
+        "name": "Republic Day"
+      }
+    ]
+  }
+}

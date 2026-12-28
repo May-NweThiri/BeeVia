@@ -1,0 +1,192 @@
+{
+  "region": "VE",
+  "name": "Venezuela",
+  "years": {
+    "2026": [
+      {
+        "date": "2026-01-01",
+        "name": "New Year's Day"
+      },
+      {
+        "date": "2026-02-16",
+        "name": "Carnival Monday"
+      },
+      {
+        "date": "2026-02-17",
+        "name": "Carnival Tuesday"
+      },
+      {
+        "date": "2026-04-02",
+        "name": "Maundy Thursday"
+      },
+      {
+        "date": "2026-04-03",
+        "name": "Good Friday"
+      },
+      {
+        "date": "2026-04-19",
+        "name": "Declaration of Independence"
+      },
+      {
+        "date": "2026-05-01",
+        "name": "International Worker's Day"
+      },
+      {
+        "date": "2026-05-15",
+        "name": "Family Day"
+      },
+      {
+        "date": "2026-06-24",
+        "name": "Battle of Carabobo"
+      },
+      {
+        "date": "2026-07-05",
+        "name": "Independence Day"
+      },
+      {
+        "date": "2026-07-24",
+        "name": "Birthday of Simon Bolivar"
+      },
+      {
+        "date": "2026-10-12",
+        "name": "Day of Indigenous Resistance"
+      },
+      {
+        "date": "2026-12-24",
+        "name": "Christmas Eve"
+      },
+      {
+        "date": "2026-12-25",
+        "name": "Christmas Day"
+      },
+      {
+        "date": "2026-12-31",
+        "name": "New Year's Eve"
+      }
+    ],
+    "2027": [
+      {
+        "date": "2027-01-01",
+        "name": "New Year's Day"
+      },
+      {
+        "date": "2027-02-08",
+        "name": "Carnival Monday"
+      },
+      {
+        "date": "2027-02-09",
+        "name": "Carnival Tuesday"
+      },
+      {
+        "date": "2027-03-25",
+        "name": "Maundy Thursday"
+      },
+      {
+        "date": "2027-03-26",
+        "name": "Good Friday"
+      },
+      {
+        "date": "2027-04-19",
+        "name": "Declaration of Independence"
+      },
+      {
+        "date": "2027-05-01",
+        "name": "International Worker's Day"
+      },
+      {
+        "date": "2027-05-15",
+        "name": "Family Day"
+      },
+      {
+        "date": "2027-06-24",
+        "name": "Battle of Carabobo"
+      },
+      {
+        "date": "2027-07-05",
+        "name": "Independence Day"
+      },
+      {
+        "date": "2027-07-24",
+        "name": "Birthday of Simon Bolivar"
+      },
+      {
+        "date": "2027-10-12",
+        "name": "Day of Indigenous Resistance"
+      },
+      {
+        "date": "2027-12-24",
+        "name": "Christmas Eve"
+      },
+      {
+        "date": "2027-12-25",
+        "name": "Christmas Day"
+      },
+      {
+        "date": "2027-12-31",
+        "name": "New Year's Eve"
+      }
+    ],
+    "2028": [
+      {
+        "date": "2028-01-01",
+        "name": "New Year's Day"
+      },
+      {
+        "date": "2028-02-28",
+        "name": "Carnival Monday"
+      },
+      {
+        "date": "2028-02-29",
+        "name": "Carnival Tuesday"
+      },
+      {
+        "date": "2028-04-13",
+        "name": "Maundy Thursday"
+      },
+      {
+        "date": "2028-04-14",
+        "name": "Good Friday"
+      },
+      {
+        "date": "2028-04-19",
+        "name": "Declaration of Independence"
+      },
+      {
+        "date": "2028-05-01",
+        "name": "International Worker's Day"
+      },
+      {
+        "date": "2028-05-15",
+        "name": "Family Day"
+      },
+      {
+        "date": "2028-06-24",
+        "name": "Battle of Carabobo"
+      },
+      {
+        "date": "2028-07-05",
+        "name": "Independence Day"
+      },
+      {
+        "date": "2028-07-24",
+        "name": "Birthday of Simon Bolivar"
+      },
+      {
+        "date": "2028-10-12",
+        "name": "Day of Indigenous Resistance"
+      },
+      {
+        "date": "2028-12-24",
+        "name": "Christmas Eve"
+      },
+      {
+        "date": "2028-12-25",
+        "name": "Christmas Day"
+      },
+      {
+        "date": "2028-12-31",
+        "name": "New Year's Eve"
+      }
+    ]
+  }
+}

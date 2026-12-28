@@ -1,0 +1,216 @@
+{
+  "region": "HK",
+  "name": "Hong Kong",
+  "years": {
+    "2026": [
+      {
+        "date": "2026-01-01",
+        "name": "New Year's Day"
+      },
+      {
+        "date": "2026-02-17",
+        "name": "Chinese New Year"
+      },
+      {
+        "date": "2026-02-18",
+        "name": "The second day of Chinese New Year"
+      },
+      {
+        "date": "2026-02-19",
+        "name": "The third day of Chinese New Year"
+      },
+      {
+        "date": "2026-04-05",
+        "name": "Tomb-Sweeping Day"
+      },
+      {
+        "date": "2026-04-06",
+        "name": "Easter Monday"
+      },
+      {
+        "date": "2026-04-07",
+        "name": "Tomb-Sweeping Day (observed)"
+      },
+      {
+        "date": "2026-05-01",
+        "name": "Labor Day"
+      },
+      {
+        "date": "2026-05-24",
+        "name": "The Buddha's Birthday"
+      },
+      {
+        "date": "2026-05-25",
+        "name": "The Buddha's Birthday (observed)"
+      },
+      {
+        "date": "2026-06-19",
+        "name": "Dragon Boat Festival"
+      },
+      {
+        "date": "2026-07-01",
+        "name": "Hong Kong S.A.R. Establishment Day"
+      },
+      {
+        "date": "2026-09-26",
+        "name": "The Day following Mid-Autumn Festival"
+      },
+      {
+        "date": "2026-10-01",
+        "name": "National Day"
+      },
+      {
+        "date": "2026-10-18",
+        "name": "Double Ninth Festival"
+      },
+      {
+        "date": "2026-10-19",
+        "name": "Double Ninth Festival (observed)"
+      },
+      {
+        "date": "2026-12-25",
+        "name": "Christmas Day"
+      },
+      {
+        "date": "2026-12-26",
+        "name": "The first weekday after Christmas Day"
+      }
+    ],
+    "2027": [
+      {
+        "date": "2027-01-01",
+        "name": "New Year's Day"
+      },
+      {
+        "date": "2027-02-06",
+        "name": "Chinese New Year"
+      },
+      {
+        "date": "2027-02-08",
+        "name": "The third day of Chinese New Year"
+      },
+      {
+        "date": "2027-02-09",
+        "name": "The fourth day of Chinese New Year"
+      },
+      {
+        "date": "2027-03-29",
+        "name": "Easter Monday"
+      },
+      {
+        "date": "2027-04-05",
+        "name": "Tomb-Sweeping Day"
+      },
+      {
+        "date": "2027-05-01",
+        "name": "Labor Day"
+      },
+      {
+        "date": "2027-05-13",
+        "name": "The Buddha's Birthday"
+      },
+      {
+        "date": "2027-06-09",
+        "name": "Dragon Boat Festival"
+      },
+      {
+        "date": "2027-07-01",
+        "name": "Hong Kong S.A.R. Establishment Day"
+      },
+      {
+        "date": "2027-09-16",
+        "name": "The Day following Mid-Autumn Festival"
+      },
+      {
+        "date": "2027-10-01",
+        "name": "National Day"
+      },
+      {
+        "date": "2027-10-08",
+        "name": "Double Ninth Festival"
+      },
+      {
+        "date": "2027-12-25",
+        "name": "Christmas Day"
+      },
+      {
+        "date": "2027-12-27",
+        "name": "The first weekday after Christmas Day"
+      }
+    ],
+    "2028": [
+      {
+        "date": "2028-01-01",
+        "name": "New Year's Day"
+      },
+      {
+        "date": "2028-01-26",
+        "name": "Chinese New Year"
+      },
+      {
+        "date": "2028-01-27",
+        "name": "The second day of Chinese New Year"
+      },
+      {
+        "date": "2028-01-28",
+        "name": "The third day of Chinese New Year"
+      },
+      {
+        "date": "2028-04-04",
+        "name": "Tomb-Sweeping Day"
+      },
+      {
+        "date": "2028-04-14",
+        "name": "Good Friday"
+      },
+      {
+        "date": "2028-04-17",
+        "name": "Easter Monday"
+      },
+      {
+        "date": "2028-05-01",
+        "name": "Labor Day"
+      },
+      {
+        "date": "2028-05-02",
+        "name": "The Buddha's Birthday"
+      },
+      {
+        "date": "2028-05-28",
+        "name": "Dragon Boat Festival"
+      },
+      {
+        "date": "2028-05-29",
+        "name": "Dragon Boat Festival (observed)"
+      },
+      {
+        "date": "2028-07-01",
+        "name": "Hong Kong S.A.R. Establishment Day"
+      },
+      {
+        "date": "2028-10-01",
+        "name": "National Day"
+      },
+      {
+        "date": "2028-10-02",
+        "name": "National Day (observed)"
+      },
+      {
+        "date": "2028-10-04",
+        "name": "The Day following Mid-Autumn Festival"
+      },
+      {
+        "date": "2028-10-26",
+        "name": "Double Ninth Festival"
+      },
+      {
+        "date": "2028-12-25",
+        "name": "Christmas Day"
+      },
+      {
+        "date": "2028-12-26",
+        "name": "The first weekday after Christmas Day"
+      }
+    ]
+  }
+}

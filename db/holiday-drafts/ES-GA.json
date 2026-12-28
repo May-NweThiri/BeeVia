@@ -1,0 +1,156 @@
+{
+  "region": "ES-GA",
+  "name": "Spain, GA",
+  "years": {
+    "2026": [
+      {
+        "date": "2026-01-01",
+        "name": "New Year's Day"
+      },
+      {
+        "date": "2026-01-06",
+        "name": "Epiphany"
+      },
+      {
+        "date": "2026-03-19",
+        "name": "Saint Joseph's Day"
+      },
+      {
+        "date": "2026-04-02",
+        "name": "Maundy Thursday"
+      },
+      {
+        "date": "2026-04-03",
+        "name": "Good Friday"
+      },
+      {
+        "date": "2026-05-01",
+        "name": "Labor Day"
+      },
+      {
+        "date": "2026-06-24",
+        "name": "Saint John the Baptist"
+      },
+      {
+        "date": "2026-07-25",
+        "name": "Galician National Day"
+      },
+      {
+        "date": "2026-08-15",
+        "name": "Assumption Day"
+      },
+      {
+        "date": "2026-10-12",
+        "name": "National Day"
+      },
+      {
+        "date": "2026-12-08",
+        "name": "Immaculate Conception"
+      },
+      {
+        "date": "2026-12-25",
+        "name": "Christmas Day"
+      }
+    ],
+    "2027": [
+      {
+        "date": "2027-01-01",
+        "name": "New Year's Day"
+      },
+      {
+        "date": "2027-01-06",
+        "name": "Epiphany"
+      },
+      {
+        "date": "2027-03-25",
+        "name": "Maundy Thursday"
+      },
+      {
+        "date": "2027-03-26",
+        "name": "Good Friday"
+      },
+      {
+        "date": "2027-05-01",
+        "name": "Labor Day"
+      },
+      {
+        "date": "2027-05-17",
+        "name": "Galician Literature Day"
+      },
+      {
+        "date": "2027-10-12",
+        "name": "National Day"
+      },
+      {
+        "date": "2027-11-01",
+        "name": "All Saints' Day"
+      },
+      {
+        "date": "2027-12-06",
+        "name": "Constitution Day"
+      },
+      {
+        "date": "2027-12-08",
+        "name": "Immaculate Conception"
+      },
+      {
+        "date": "2027-12-25",
+        "name": "Christmas Day"
+      }
+    ],
+    "2028": [
+      {
+        "date": "2028-01-01",
+        "name": "New Year's Day"
+      },
+      {
+        "date": "2028-01-06",
+        "name": "Epiphany"
+      },
+      {
+        "date": "2028-04-13",
+        "name": "Maundy Thursday"
+      },
+      {
+        "date": "2028-04-14",
+        "name": "Good Friday"
+      },
+      {
+        "date": "2028-05-01",
+        "name": "Labor Day"
+      },
+      {
+        "date": "2028-05-17",
+        "name": "Galician Literature Day"
+      },
+      {
+        "date": "2028-07-25",
+        "name": "Galician National Day"
+      },
+      {
+        "date": "2028-08-15",
+        "name": "Assumption Day"
+      },
+      {
+        "date": "2028-10-12",
+        "name": "National Day"
+      },
+      {
+        "date": "2028-11-01",
+        "name": "All Saints' Day"
+      },
+      {
+        "date": "2028-12-06",
+        "name": "Constitution Day"
+      },
+      {
+        "date": "2028-12-08",
+        "name": "Immaculate Conception"
+      },
+      {
+        "date": "2028-12-25",
+        "name": "Christmas Day"
+      }
+    ]
+  }
+}

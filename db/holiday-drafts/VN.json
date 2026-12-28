@@ -1,0 +1,196 @@
+{
+  "region": "VN",
+  "name": "Vietnam",
+  "years": {
+    "2026": [
+      {
+        "date": "2026-01-01",
+        "name": "New Year's Day"
+      },
+      {
+        "date": "2026-01-02",
+        "name": "Day off (substituted from 01/10/2026)"
+      },
+      {
+        "date": "2026-02-16",
+        "name": "Lunar New Year's Eve"
+      },
+      {
+        "date": "2026-02-17",
+        "name": "Lunar New Year"
+      },
+      {
+        "date": "2026-02-18",
+        "name": "Second Day of Lunar New Year"
+      },
+      {
+        "date": "2026-02-19",
+        "name": "Third Day of Lunar New Year"
+      },
+      {
+        "date": "2026-02-20",
+        "name": "Fourth Day of Lunar New Year"
+      },
+      {
+        "date": "2026-04-26",
+        "name": "Hung Kings' Commemoration Day"
+      },
+      {
+        "date": "2026-04-27",
+        "name": "Hung Kings' Commemoration Day (observed)"
+      },
+      {
+        "date": "2026-04-30",
+        "name": "Liberation Day/Reunification Day"
+      },
+      {
+        "date": "2026-05-01",
+        "name": "International Labor Day"
+      },
+      {
+        "date": "2026-08-31",
+        "name": "Day off (substituted from 08/22/2026)"
+      },
+      {
+        "date": "2026-09-01",
+        "name": "National Day"
+      },
+      {
+        "date": "2026-09-02",
+        "name": "National Day"
+      },
+      {
+        "date": "2026-11-24",
+        "name": "Vietnam Cultural Day"
+      }
+    ],
+    "2027": [
+      {
+        "date": "2027-01-01",
+        "name": "New Year's Day"
+      },
+      {
+        "date": "2027-02-04",
+        "name": "29 of Lunar New Year"
+      },
+      {
+        "date": "2027-02-05",
+        "name": "Lunar New Year's Eve"
+      },
+      {
+        "date": "2027-02-06",
+        "name": "Lunar New Year"
+      },
+      {
+        "date": "2027-02-07",
+        "name": "Second Day of Lunar New Year"
+      },
+      {
+        "date": "2027-02-08",
+        "name": "Third Day of Lunar New Year"
+      },
+      {
+        "date": "2027-02-09",
+        "name": "Fourth Day of Lunar New Year"
+      },
+      {
+        "date": "2027-02-10",
+        "name": "Fifth Day of Lunar New Year"
+      },
+      {
+        "date": "2027-04-16",
+        "name": "Hung Kings' Commemoration Day"
+      },
+      {
+        "date": "2027-04-30",
+        "name": "Liberation Day/Reunification Day"
+      },
+      {
+        "date": "2027-05-01",
+        "name": "International Labor Day"
+      },
+      {
+        "date": "2027-05-03",
+        "name": "International Labor Day (observed)"
+      },
+      {
+        "date": "2027-09-02",
+        "name": "National Day"
+      },
+      {
+        "date": "2027-09-03",
+        "name": "National Day"
+      },
+      {
+        "date": "2027-11-24",
+        "name": "Vietnam Cultural Day"
+      }
+    ],
+    "2028": [
+      {
+        "date": "2028-01-01",
+        "name": "New Year's Day"
+      },
+      {
+        "date": "2028-01-03",
+        "name": "New Year's Day (observed)"
+      },
+      {
+        "date": "2028-01-24",
+        "name": "29 of Lunar New Year"
+      },
+      {
+        "date": "2028-01-25",
+        "name": "Lunar New Year's Eve"
+      },
+      {
+        "date": "2028-01-26",
+        "name": "Lunar New Year"
+      },
+      {
+        "date": "2028-01-27",
+        "name": "Second Day of Lunar New Year"
+      },
+      {
+        "date": "2028-01-28",
+        "name": "Third Day of Lunar New Year"
+      },
+      {
+        "date": "2028-01-29",
+        "name": "Fourth Day of Lunar New Year"
+      },
+      {
+        "date": "2028-04-04",
+        "name": "Hung Kings' Commemoration Day"
+      },
+      {
+        "date": "2028-04-30",
+        "name": "Liberation Day/Reunification Day"
+      },
+      {
+        "date": "2028-05-01",
+        "name": "International Labor Day"
+      },
+      {
+        "date": "2028-05-02",
+        "name": "Liberation Day/Reunification Day (observed)"
+      },
+      {
+        "date": "2028-09-01",
+        "name": "National Day"
+      },
+      {
+        "date": "2028-09-02",
+        "name": "National Day"
+      },
+      {
+        "date": "2028-09-04",
+        "name": "National Day (observed)"
+      },
+      {
+        "date": "2028-11-24",
+        "name": "Vietnam Cultural Day"
+      }
+    ]
+  }
+}

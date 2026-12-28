@@ -1,0 +1,72 @@
+{
+  "region": "UY",
+  "name": "Uruguay",
+  "years": {
+    "2026": [
+      {
+        "date": "2026-01-01",
+        "name": "New Year's Day"
+      },
+      {
+        "date": "2026-05-01",
+        "name": "Workers' Day"
+      },
+      {
+        "date": "2026-07-18",
+        "name": "Constitution Day"
+      },
+      {
+        "date": "2026-08-25",
+        "name": "Independence Declaration Day"
+      },
+      {
+        "date": "2026-12-25",
+        "name": "Family Day"
+      }
+    ],
+    "2027": [
+      {
+        "date": "2027-01-01",
+        "name": "New Year's Day"
+      },
+      {
+        "date": "2027-05-01",
+        "name": "Workers' Day"
+      },
+      {
+        "date": "2027-07-18",
+        "name": "Constitution Day"
+      },
+      {
+        "date": "2027-08-25",
+        "name": "Independence Declaration Day"
+      },
+      {
+        "date": "2027-12-25",
+        "name": "Family Day"
+      }
+    ],
+    "2028": [
+      {
+        "date": "2028-01-01",
+        "name": "New Year's Day"
+      },
+      {
+        "date": "2028-05-01",
+        "name": "Workers' Day"
+      },
+      {
+        "date": "2028-07-18",
+        "name": "Constitution Day"
+      },
+      {
+        "date": "2028-08-25",
+        "name": "Independence Declaration Day"
+      },
+      {
+        "date": "2028-12-25",
+        "name": "Family Day"
+      }
+    ]
+  }
+}

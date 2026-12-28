@@ -1,0 +1,156 @@
+{
+  "region": "MK",
+  "name": "North Macedonia",
+  "years": {
+    "2026": [
+      {
+        "date": "2026-01-01",
+        "name": "New Year's Day"
+      },
+      {
+        "date": "2026-01-07",
+        "name": "Christmas Day"
+      },
+      {
+        "date": "2026-03-20",
+        "name": "Eid al-Fitr (estimated)"
+      },
+      {
+        "date": "2026-04-13",
+        "name": "Easter Monday"
+      },
+      {
+        "date": "2026-05-01",
+        "name": "Labor Day"
+      },
+      {
+        "date": "2026-05-24",
+        "name": "Saints Cyril and Methodius Day"
+      },
+      {
+        "date": "2026-05-25",
+        "name": "Saints Cyril and Methodius Day (observed)"
+      },
+      {
+        "date": "2026-08-02",
+        "name": "Republic Day"
+      },
+      {
+        "date": "2026-08-03",
+        "name": "Republic Day (observed)"
+      },
+      {
+        "date": "2026-09-08",
+        "name": "Independence Day"
+      },
+      {
+        "date": "2026-10-11",
+        "name": "National Uprising Day"
+      },
+      {
+        "date": "2026-10-12",
+        "name": "National Uprising Day (observed)"
+      },
+      {
+        "date": "2026-10-23",
+        "name": "Macedonian Revolutionary Struggle Day"
+      },
+      {
+        "date": "2026-12-08",
+        "name": "Saint Clement of Ohrid Day"
+      }
+    ],
+    "2027": [
+      {
+        "date": "2027-01-01",
+        "name": "New Year's Day"
+      },
+      {
+        "date": "2027-01-07",
+        "name": "Christmas Day"
+      },
+      {
+        "date": "2027-03-09",
+        "name": "Eid al-Fitr (estimated)"
+      },
+      {
+        "date": "2027-05-01",
+        "name": "Labor Day"
+      },
+      {
+        "date": "2027-05-03",
+        "name": "Easter Monday"
+      },
+      {
+        "date": "2027-05-24",
+        "name": "Saints Cyril and Methodius Day"
+      },
+      {
+        "date": "2027-08-02",
+        "name": "Republic Day"
+      },
+      {
+        "date": "2027-09-08",
+        "name": "Independence Day"
+      },
+      {
+        "date": "2027-10-11",
+        "name": "National Uprising Day"
+      },
+      {
+        "date": "2027-10-23",
+        "name": "Macedonian Revolutionary Struggle Day"
+      },
+      {
+        "date": "2027-12-08",
+        "name": "Saint Clement of Ohrid Day"
+      }
+    ],
+    "2028": [
+      {
+        "date": "2028-01-01",
+        "name": "New Year's Day"
+      },
+      {
+        "date": "2028-01-07",
+        "name": "Christmas Day"
+      },
+      {
+        "date": "2028-02-26",
+        "name": "Eid al-Fitr (estimated)"
+      },
+      {
+        "date": "2028-04-17",
+        "name": "Easter Monday"
+      },
+      {
+        "date": "2028-05-01",
+        "name": "Labor Day"
+      },
+      {
+        "date": "2028-05-24",
+        "name": "Saints Cyril and Methodius Day"
+      },
+      {
+        "date": "2028-08-02",
+        "name": "Republic Day"
+      },
+      {
+        "date": "2028-09-08",
+        "name": "Independence Day"
+      },
+      {
+        "date": "2028-10-11",
+        "name": "National Uprising Day"
+      },
+      {
+        "date": "2028-10-23",
+        "name": "Macedonian Revolutionary Struggle Day"
+      },
+      {
+        "date": "2028-12-08",
+        "name": "Saint Clement of Ohrid Day"
+      }
+    ]
+  }
+}

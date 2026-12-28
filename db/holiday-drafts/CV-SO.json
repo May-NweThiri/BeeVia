@@ -1,0 +1,168 @@
+{
+  "region": "CV-SO",
+  "name": "Cabo Verde, SO",
+  "years": {
+    "2026": [
+      {
+        "date": "2026-01-01",
+        "name": "New Year's Day"
+      },
+      {
+        "date": "2026-01-13",
+        "name": "Democracy and Freedom Day"
+      },
+      {
+        "date": "2026-01-20",
+        "name": "National Heroes Day"
+      },
+      {
+        "date": "2026-02-18",
+        "name": "Ash Wednesday"
+      },
+      {
+        "date": "2026-04-03",
+        "name": "Good Friday"
+      },
+      {
+        "date": "2026-04-05",
+        "name": "Easter Sunday"
+      },
+      {
+        "date": "2026-05-01",
+        "name": "Worker's Day"
+      },
+      {
+        "date": "2026-05-09",
+        "name": "São Lourenço dos Órgãos Municipality Day"
+      },
+      {
+        "date": "2026-06-01",
+        "name": "International Children's Day"
+      },
+      {
+        "date": "2026-07-05",
+        "name": "National Independence Day"
+      },
+      {
+        "date": "2026-08-15",
+        "name": "Assumption Day"
+      },
+      {
+        "date": "2026-11-01",
+        "name": "All Saints' Day"
+      },
+      {
+        "date": "2026-12-25",
+        "name": "Christmas Day"
+      }
+    ],
+    "2027": [
+      {
+        "date": "2027-01-01",
+        "name": "New Year's Day"
+      },
+      {
+        "date": "2027-01-13",
+        "name": "Democracy and Freedom Day"
+      },
+      {
+        "date": "2027-01-20",
+        "name": "National Heroes Day"
+      },
+      {
+        "date": "2027-02-10",
+        "name": "Ash Wednesday"
+      },
+      {
+        "date": "2027-03-26",
+        "name": "Good Friday"
+      },
+      {
+        "date": "2027-03-28",
+        "name": "Easter Sunday"
+      },
+      {
+        "date": "2027-05-01",
+        "name": "Worker's Day"
+      },
+      {
+        "date": "2027-05-09",
+        "name": "São Lourenço dos Órgãos Municipality Day"
+      },
+      {
+        "date": "2027-06-01",
+        "name": "International Children's Day"
+      },
+      {
+        "date": "2027-07-05",
+        "name": "National Independence Day"
+      },
+      {
+        "date": "2027-08-15",
+        "name": "Assumption Day"
+      },
+      {
+        "date": "2027-11-01",
+        "name": "All Saints' Day"
+      },
+      {
+        "date": "2027-12-25",
+        "name": "Christmas Day"
+      }
+    ],
+    "2028": [
+      {
+        "date": "2028-01-01",
+        "name": "New Year's Day"
+      },
+      {
+        "date": "2028-01-13",
+        "name": "Democracy and Freedom Day"
+      },
+      {
+        "date": "2028-01-20",
+        "name": "National Heroes Day"
+      },
+      {
+        "date": "2028-03-01",
+        "name": "Ash Wednesday"
+      },
+      {
+        "date": "2028-04-14",
+        "name": "Good Friday"
+      },
+      {
+        "date": "2028-04-16",
+        "name": "Easter Sunday"
+      },
+      {
+        "date": "2028-05-01",
+        "name": "Worker's Day"
+      },
+      {
+        "date": "2028-05-09",
+        "name": "São Lourenço dos Órgãos Municipality Day"
+      },
+      {
+        "date": "2028-06-01",
+        "name": "International Children's Day"
+      },
+      {
+        "date": "2028-07-05",
+        "name": "National Independence Day"
+      },
+      {
+        "date": "2028-08-15",
+        "name": "Assumption Day"
+      },
+      {
+        "date": "2028-11-01",
+        "name": "All Saints' Day"
+      },
+      {
+        "date": "2028-12-25",
+        "name": "Christmas Day"
+      }
+    ]
+  }
+}

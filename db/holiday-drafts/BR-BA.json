@@ -1,0 +1,144 @@
+{
+  "region": "BR-BA",
+  "name": "Brazil, BA",
+  "years": {
+    "2026": [
+      {
+        "date": "2026-01-01",
+        "name": "Universal Fraternization Day"
+      },
+      {
+        "date": "2026-04-03",
+        "name": "Good Friday"
+      },
+      {
+        "date": "2026-04-21",
+        "name": "Tiradentes' Day"
+      },
+      {
+        "date": "2026-05-01",
+        "name": "Worker's Day"
+      },
+      {
+        "date": "2026-07-02",
+        "name": "Bahia Independence Day"
+      },
+      {
+        "date": "2026-09-07",
+        "name": "Independence Day"
+      },
+      {
+        "date": "2026-10-12",
+        "name": "Our Lady of Aparecida"
+      },
+      {
+        "date": "2026-11-02",
+        "name": "All Souls' Day"
+      },
+      {
+        "date": "2026-11-15",
+        "name": "Republic Proclamation Day"
+      },
+      {
+        "date": "2026-11-20",
+        "name": "National Day of Zumbi and Black Awareness"
+      },
+      {
+        "date": "2026-12-25",
+        "name": "Christmas Day"
+      }
+    ],
+    "2027": [
+      {
+        "date": "2027-01-01",
+        "name": "Universal Fraternization Day"
+      },
+      {
+        "date": "2027-03-26",
+        "name": "Good Friday"
+      },
+      {
+        "date": "2027-04-21",
+        "name": "Tiradentes' Day"
+      },
+      {
+        "date": "2027-05-01",
+        "name": "Worker's Day"
+      },
+      {
+        "date": "2027-07-02",
+        "name": "Bahia Independence Day"
+      },
+      {
+        "date": "2027-09-07",
+        "name": "Independence Day"
+      },
+      {
+        "date": "2027-10-12",
+        "name": "Our Lady of Aparecida"
+      },
+      {
+        "date": "2027-11-02",
+        "name": "All Souls' Day"
+      },
+      {
+        "date": "2027-11-15",
+        "name": "Republic Proclamation Day"
+      },
+      {
+        "date": "2027-11-20",
+        "name": "National Day of Zumbi and Black Awareness"
+      },
+      {
+        "date": "2027-12-25",
+        "name": "Christmas Day"
+      }
+    ],
+    "2028": [
+      {
+        "date": "2028-01-01",
+        "name": "Universal Fraternization Day"
+      },
+      {
+        "date": "2028-04-14",
+        "name": "Good Friday"
+      },
+      {
+        "date": "2028-04-21",
+        "name": "Tiradentes' Day"
+      },
+      {
+        "date": "2028-05-01",
+        "name": "Worker's Day"
+      },
+      {
+        "date": "2028-07-02",
+        "name": "Bahia Independence Day"
+      },
+      {
+        "date": "2028-09-07",
+        "name": "Independence Day"
+      },
+      {
+        "date": "2028-10-12",
+        "name": "Our Lady of Aparecida"
+      },
+      {
+        "date": "2028-11-02",
+        "name": "All Souls' Day"
+      },
+      {
+        "date": "2028-11-15",
+        "name": "Republic Proclamation Day"
+      },
+      {
+        "date": "2028-11-20",
+        "name": "National Day of Zumbi and Black Awareness"
+      },
+      {
+        "date": "2028-12-25",
+        "name": "Christmas Day"
+      }
+    ]
+  }
+}

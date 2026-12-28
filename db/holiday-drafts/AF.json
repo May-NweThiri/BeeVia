@@ -1,0 +1,180 @@
+{
+  "region": "AF",
+  "name": "Afghanistan",
+  "years": {
+    "2026": [
+      {
+        "date": "2026-02-15",
+        "name": "Liberation Day"
+      },
+      {
+        "date": "2026-02-18",
+        "name": "First Day of Ramadan (estimated)"
+      },
+      {
+        "date": "2026-03-20",
+        "name": "Eid al-Fitr (estimated)"
+      },
+      {
+        "date": "2026-03-21",
+        "name": "Eid al-Fitr (estimated)"
+      },
+      {
+        "date": "2026-03-22",
+        "name": "Eid al-Fitr (estimated)"
+      },
+      {
+        "date": "2026-04-28",
+        "name": "Mojahedin's Victory Day"
+      },
+      {
+        "date": "2026-05-26",
+        "name": "Day of Arafah (estimated)"
+      },
+      {
+        "date": "2026-05-27",
+        "name": "Eid al-Adha (estimated)"
+      },
+      {
+        "date": "2026-05-28",
+        "name": "Eid al-Adha (estimated)"
+      },
+      {
+        "date": "2026-05-29",
+        "name": "Eid al-Adha (estimated)"
+      },
+      {
+        "date": "2026-08-15",
+        "name": "Islamic Emirate Victory Day"
+      },
+      {
+        "date": "2026-08-19",
+        "name": "Afghanistan Independence Day"
+      },
+      {
+        "date": "2026-08-25",
+        "name": "Prophet's Birthday (estimated)"
+      },
+      {
+        "date": "2026-08-31",
+        "name": "American Withdrawal Day"
+      }
+    ],
+    "2027": [
+      {
+        "date": "2027-02-08",
+        "name": "First Day of Ramadan (estimated)"
+      },
+      {
+        "date": "2027-02-15",
+        "name": "Liberation Day"
+      },
+      {
+        "date": "2027-03-09",
+        "name": "Eid al-Fitr (estimated)"
+      },
+      {
+        "date": "2027-03-10",
+        "name": "Eid al-Fitr (estimated)"
+      },
+      {
+        "date": "2027-03-11",
+        "name": "Eid al-Fitr (estimated)"
+      },
+      {
+        "date": "2027-04-28",
+        "name": "Mojahedin's Victory Day"
+      },
+      {
+        "date": "2027-05-15",
+        "name": "Day of Arafah (estimated)"
+      },
+      {
+        "date": "2027-05-16",
+        "name": "Eid al-Adha (estimated)"
+      },
+      {
+        "date": "2027-05-17",
+        "name": "Eid al-Adha (estimated)"
+      },
+      {
+        "date": "2027-05-18",
+        "name": "Eid al-Adha (estimated)"
+      },
+      {
+        "date": "2027-08-14",
+        "name": "Prophet's Birthday (estimated)"
+      },
+      {
+        "date": "2027-08-15",
+        "name": "Islamic Emirate Victory Day"
+      },
+      {
+        "date": "2027-08-19",
+        "name": "Afghanistan Independence Day"
+      },
+      {
+        "date": "2027-08-31",
+        "name": "American Withdrawal Day"
+      }
+    ],
+    "2028": [
+      {
+        "date": "2028-01-28",
+        "name": "First Day of Ramadan (estimated)"
+      },
+      {
+        "date": "2028-02-15",
+        "name": "Liberation Day"
+      },
+      {
+        "date": "2028-02-26",
+        "name": "Eid al-Fitr (estimated)"
+      },
+      {
+        "date": "2028-02-27",
+        "name": "Eid al-Fitr (estimated)"
+      },
+      {
+        "date": "2028-02-28",
+        "name": "Eid al-Fitr (estimated)"
+      },
+      {
+        "date": "2028-04-28",
+        "name": "Mojahedin's Victory Day"
+      },
+      {
+        "date": "2028-05-04",
+        "name": "Day of Arafah (estimated)"
+      },
+      {
+        "date": "2028-05-05",
+        "name": "Eid al-Adha (estimated)"
+      },
+      {
+        "date": "2028-05-06",
+        "name": "Eid al-Adha (estimated)"
+      },
+      {
+        "date": "2028-05-07",
+        "name": "Eid al-Adha (estimated)"
+      },
+      {
+        "date": "2028-08-03",
+        "name": "Prophet's Birthday (estimated)"
+      },
+      {
+        "date": "2028-08-14",
+        "name": "Islamic Emirate Victory Day"
+      },
+      {
+        "date": "2028-08-19",
+        "name": "Afghanistan Independence Day"
+      },
+      {
+        "date": "2028-08-31",
+        "name": "American Withdrawal Day"
+      }
+    ]
+  }
+}

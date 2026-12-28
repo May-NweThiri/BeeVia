@@ -1,0 +1,192 @@
+{
+  "region": "OM",
+  "name": "Oman",
+  "years": {
+    "2026": [
+      {
+        "date": "2026-01-15",
+        "name": "Sultan's Accession Day"
+      },
+      {
+        "date": "2026-01-18",
+        "name": "Isra' and Mi'raj"
+      },
+      {
+        "date": "2026-03-19",
+        "name": "Eid al-Fitr"
+      },
+      {
+        "date": "2026-03-20",
+        "name": "Eid al-Fitr"
+      },
+      {
+        "date": "2026-03-21",
+        "name": "Eid al-Fitr"
+      },
+      {
+        "date": "2026-03-22",
+        "name": "Eid al-Fitr"
+      },
+      {
+        "date": "2026-03-23",
+        "name": "Eid al-Fitr"
+      },
+      {
+        "date": "2026-05-26",
+        "name": "Eid al-Adha"
+      },
+      {
+        "date": "2026-05-27",
+        "name": "Eid al-Adha"
+      },
+      {
+        "date": "2026-05-28",
+        "name": "Eid al-Adha"
+      },
+      {
+        "date": "2026-05-29",
+        "name": "Eid al-Adha"
+      },
+      {
+        "date": "2026-06-18",
+        "name": "Islamic New Year"
+      },
+      {
+        "date": "2026-08-27",
+        "name": "Prophet's Birthday"
+      },
+      {
+        "date": "2026-11-25",
+        "name": "National Day"
+      },
+      {
+        "date": "2026-11-26",
+        "name": "National Day"
+      }
+    ],
+    "2027": [
+      {
+        "date": "2027-01-05",
+        "name": "Isra' and Mi'raj (estimated)"
+      },
+      {
+        "date": "2027-01-11",
+        "name": "Sultan's Accession Day"
+      },
+      {
+        "date": "2027-03-08",
+        "name": "Eid al-Fitr (estimated)"
+      },
+      {
+        "date": "2027-03-09",
+        "name": "Eid al-Fitr (estimated)"
+      },
+      {
+        "date": "2027-03-10",
+        "name": "Eid al-Fitr (estimated)"
+      },
+      {
+        "date": "2027-03-11",
+        "name": "Eid al-Fitr (estimated)"
+      },
+      {
+        "date": "2027-05-15",
+        "name": "Eid al-Adha (estimated)"
+      },
+      {
+        "date": "2027-05-16",
+        "name": "Eid al-Adha (estimated)"
+      },
+      {
+        "date": "2027-05-17",
+        "name": "Eid al-Adha (estimated)"
+      },
+      {
+        "date": "2027-05-18",
+        "name": "Eid al-Adha (estimated)"
+      },
+      {
+        "date": "2027-06-06",
+        "name": "Islamic New Year (estimated)"
+      },
+      {
+        "date": "2027-08-14",
+        "name": "Prophet's Birthday (estimated)"
+      },
+      {
+        "date": "2027-11-20",
+        "name": "National Day"
+      },
+      {
+        "date": "2027-11-21",
+        "name": "National Day"
+      },
+      {
+        "date": "2027-12-25",
+        "name": "Isra' and Mi'raj (estimated)"
+      }
+    ],
+    "2028": [
+      {
+        "date": "2028-01-11",
+        "name": "Sultan's Accession Day"
+      },
+      {
+        "date": "2028-02-25",
+        "name": "Eid al-Fitr (estimated)"
+      },
+      {
+        "date": "2028-02-26",
+        "name": "Eid al-Fitr (estimated)"
+      },
+      {
+        "date": "2028-02-27",
+        "name": "Eid al-Fitr (estimated)"
+      },
+      {
+        "date": "2028-02-28",
+        "name": "Eid al-Fitr (estimated)"
+      },
+      {
+        "date": "2028-05-04",
+        "name": "Eid al-Adha (estimated)"
+      },
+      {
+        "date": "2028-05-05",
+        "name": "Eid al-Adha (estimated)"
+      },
+      {
+        "date": "2028-05-06",
+        "name": "Eid al-Adha (estimated)"
+      },
+      {
+        "date": "2028-05-07",
+        "name": "Eid al-Adha (estimated)"
+      },
+      {
+        "date": "2028-05-08",
+        "name": "Eid al-Adha (estimated)"
+      },
+      {
+        "date": "2028-05-25",
+        "name": "Islamic New Year (estimated)"
+      },
+      {
+        "date": "2028-08-03",
+        "name": "Prophet's Birthday (estimated)"
+      },
+      {
+        "date": "2028-11-20",
+        "name": "National Day"
+      },
+      {
+        "date": "2028-11-21",
+        "name": "National Day"
+      },
+      {
+        "date": "2028-12-14",
+        "name": "Isra' and Mi'raj (estimated)"
+      }
+    ]
+  }
+}
