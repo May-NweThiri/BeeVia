@@ -68,8 +68,10 @@ export default async function HomePage() {
         <p className="front-request">
           <Link href="/request">Use {APP_NAME} at your school</Link>
         </p>
-        <p className="front-credit">{PRODUCT_CREDIT}</p>
       </div>
+      <footer className="front-footer">
+        <p className="front-credit">{PRODUCT_CREDIT}</p>
+      </footer>
     </div>
   );
 }

@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { BackLink } from "@/components/BackLink";
 import { PageTitle } from "@/components/PageTitle";
 import { requireAdmin } from "@/lib/access";
 import { SetupPage, setupMetadata } from "@/lib/setup-page";
@@ -14,6 +15,7 @@ export default async function GuidePage() {
   return (
     <SetupPage>
       <PageTitle title="Setup" />
+      <BackLink href="/today">Back</BackLink>
       <p>Follow these steps to enter the school. You can leave and come back.</p>
       <ol className="guide-list">
         {steps.map((step, index) => (

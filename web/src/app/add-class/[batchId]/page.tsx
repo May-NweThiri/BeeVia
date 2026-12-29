@@ -4,7 +4,7 @@ import { BackLink } from "@/components/BackLink";
 import { DeleteClassButton } from "@/components/DeleteClassButton";
 import { PageTitle } from "@/components/PageTitle";
 import { Refused } from "@/components/Refused";
-import { canWrite, requireAdmin } from "@/lib/access";
+import { canWrite, firstPage, requireAdmin } from "@/lib/access";
 import { readDraftClass } from "@/lib/add-class";
 import { AREA_MANAGE } from "@/lib/brand";
 import { listBatches, listCourses, listRooms, listTeachers, readClosedWeekdays, readSchoolSetup, teacherCanBeAssigned } from "@/lib/setup-read";
@@ -18,7 +18,7 @@ export default async function EditClassPage({ params }: { params: Promise<{ batc
   if (!allowed) {
     return (
       <AppShell actor={actor} area={actor.role === "teacher" ? "teach" : "learn"}>
-        <Refused />
+        <Refused href={firstPage(actor)} />
       </AppShell>
     );
   }

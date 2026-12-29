@@ -1,13 +1,14 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { approveMovesAction, removeHolidayAction, saveMyCalendarAction } from "@/app/holidays/actions";
-import { ConfirmYearForm, HolidayEditForm, LoadDraftForm } from "@/components/HolidayForms";
+import { BackLink } from "@/components/BackLink";
+import { ConfirmOfficialDayForm, HolidayEditForm, LoadDraftForm } from "@/components/HolidayForms";
 import { MainButton } from "@/components/MainButton";
 import { MessageBar } from "@/components/MessageBar";
 import { PageTitle } from "@/components/PageTitle";
 import { canWrite, requireSchool } from "@/lib/access";
 import { AREA_LEARN, AREA_MANAGE, AREA_TEACH } from "@/lib/brand";
-import { monthCells, monthTitle, shiftMonth, todayInZone } from "@/lib/holiday-dates";
+import { MONTHS, monthCells, monthTitle, shiftMonth, todayInZone } from "@/lib/holiday-dates";
 import { calendarNote, readHolidayPage } from "@/lib/holiday-read";
 import { readSchoolIdentity } from "@/lib/setup-read";
 import { AppShell } from "@/lib/shell";
@@ -38,6 +39,7 @@ export default async function HolidaysPage({
   const area = actor.role === "teacher" ? "teach" : actor.role === "student" ? "learn" : "manage";
   const admin = actor.role === "admin";
   const writable = admin && canWrite(actor);
+  const backHref = actor.role === "teacher" ? "/me" : actor.role === "student" ? "/my-class" : "/setup";
   const byDate = new Map(page.days.map((day) => [day.date, day]));
 
   return (
@@ -45,6 +47,7 @@ export default async function HolidaysPage({
       {admin && !page.yearConfirmed ? (
         <MessageBar>{`Check the ${year} holidays before planning classes.`}</MessageBar>
       ) : null}
+      <BackLink href={backHref}>Back</BackLink>
       <div className="holiday-layout">
         <section>
           <div className="holiday-month-bar">
@@ -99,10 +102,21 @@ export default async function HolidaysPage({
             <MainButton type="submit">Show</MainButton>
           </form>
           <p>{calendarNote(page.schoolRegion, page.myRegion)}</p>
+          {page.schoolRegion === "MM" && !page.officialAvailable ? (
+            <p>The official Myanmar list for {year} is not available yet.</p>
+          ) : null}
+          {page.schoolRegion === "MM" && year === 2027 ? (
+            <p>Dates for Eid al-Adha and Deepavali have not been announced yet.</p>
+          ) : null}
           <ul className="holiday-key">
             <li>
               <span className="holiday-swatch holiday-day-school" /> School holiday
             </li>
+            {page.days.some((day) => day.kind === "public") ? (
+              <li>
+                <span className="holiday-swatch holiday-day-public" /> Not confirmed by the school
+              </li>
+            ) : null}
             <li>
               <span className="holiday-swatch holiday-day-closed" /> Closed weekday
             </li>
@@ -117,24 +131,50 @@ export default async function HolidaysPage({
       </div>
 
       {admin ? (
-        <section className="holiday-admin">
+        <section className="holiday-admin" key={year}>
           <h2 className="section-title">Holiday list</h2>
-          <p>The draft is only a starting list. Check every day before you confirm the year.</p>
+          {page.additions.length > 0 ? (
+            <details>
+              <summary>Review {year} Myanmar public holidays missing from the school list ({page.additions.length})</summary>
+              <ul className="setup-list">
+                {page.additions.map(({ date, name }) => (
+                  <li key={`${date}-${name}`} className="card holiday-admin-row">
+                    <p>
+                      <time dateTime={date}>{Number(date.slice(8))} {MONTHS[Number(date.slice(5, 7)) - 1]}</time> — {name}
+                    </p>
+                    <ConfirmOfficialDayForm year={year} date={date} name={name} disabled={!writable} />
+                  </li>
+                ))}
+              </ul>
+              <p>Confirm a day to add it to the school list. Classes stay in place until you approve moves.</p>
+            </details>
+          ) : null}
+          {!page.yearConfirmed ? <p>Load the draft list, check each day, and confirm the days that are right.</p> : null}
           <LoadDraftForm regions={page.regions} region={page.schoolRegion} year={year} disabled={!writable} />
-          {page.yearLoaded && !page.yearConfirmed ? <ConfirmYearForm year={year} disabled={!writable} /> : null}
-          {page.yearConfirmed ? <p>This year is confirmed.</p> : null}
+          {page.yearConfirmed ? <p>Every holiday on the school list for {year} is confirmed.</p> : null}
           <h2 className="section-title">Add a holiday</h2>
           <HolidayEditForm disabled={!writable} />
           <ul className="setup-list">
             {page.holidays.map((holiday) => (
               <li key={holiday.id} className="card holiday-admin-row">
-                <HolidayEditForm holiday={holiday} disabled={!writable} />
-                <form action={removeHolidayAction}>
-                  <input type="hidden" name="id" value={holiday.id} />
-                  <button type="submit" className="text-button" disabled={!writable}>
-                    Remove
-                  </button>
-                </form>
+                {holiday.confirmed ? null : <p className="quiet holiday-status">Not confirmed yet.</p>}
+                <HolidayEditForm
+                  key={`${holiday.id}:${holiday.confirmed}`}
+                  holiday={holiday}
+                  disabled={!writable}
+                  remove={
+                    holiday.confirmed ? null : (
+                      <button
+                        type="submit"
+                        className="choice-button"
+                        formAction={removeHolidayAction}
+                        disabled={!writable}
+                      >
+                        Remove
+                      </button>
+                    )
+                  }
+                />
               </li>
             ))}
           </ul>

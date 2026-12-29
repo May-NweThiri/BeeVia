@@ -12,12 +12,26 @@ function draftsDir() {
   return existsSync(fromWeb) ? fromWeb : fromRoot;
 }
 
-export function listDraftRegions(): DraftRegion[] {
+function readIndex(): DraftRegion[] {
   return JSON.parse(readFileSync(path.join(draftsDir(), "index.json"), "utf8")) as DraftRegion[];
 }
 
+export function listDraftRegions(): DraftRegion[] {
+  return readIndex()
+    .filter((item) => !item.code.includes("-"))
+    .sort((a, b) => {
+      if (a.code === "MM") return -1;
+      if (b.code === "MM") return 1;
+      return a.name.localeCompare(b.name);
+    });
+}
+
+export function isKnownRegion(code: string) {
+  return readIndex().some((item) => item.code === code);
+}
+
 export function regionName(code: string) {
-  return listDraftRegions().find((item) => item.code === code)?.name ?? code;
+  return readIndex().find((item) => item.code === code)?.name ?? code;
 }
 
 export function readDraft(region: string, year: number): DraftHoliday[] {

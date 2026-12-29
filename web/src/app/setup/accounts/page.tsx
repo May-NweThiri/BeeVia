@@ -1,6 +1,5 @@
 import Link from "next/link";
 import { BackLink } from "@/components/BackLink";
-import { InactiveButton } from "@/components/InactiveButton";
 import { PageTitle } from "@/components/PageTitle";
 import { SetupList } from "@/components/SetupList";
 import { canWrite, requireAdmin } from "@/lib/access";
@@ -24,24 +23,18 @@ export default async function AccountsSetupPage() {
         </Link>
       </div>
       <SetupList
+        canDelete={canWrite(actor)}
         items={accounts.map((account) => ({
           id: account.id,
           href: `/setup/accounts#${account.id}`,
           title: account.name,
           detail: account.active ? `${account.role}, ${account.email}` : "Inactive",
           search: `${account.name} ${account.email} ${account.role}`,
+          kind: "account",
+          active: account.active,
+          deletable: account.active && account.user_id !== actor.userId,
         }))}
       />
-      <ul className="plain-list">
-        {accounts
-          .filter((account) => account.active && account.user_id !== actor.userId)
-          .map((account) => (
-            <li key={account.id}>
-              {account.name}
-              <InactiveButton kind="account" id={account.id} disabled={!canWrite(actor)} label="Delete" />
-            </li>
-          ))}
-      </ul>
     </SetupPage>
   );
 }

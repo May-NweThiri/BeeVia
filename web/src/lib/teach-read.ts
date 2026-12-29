@@ -41,8 +41,8 @@ export async function readTeachPage(
 
   return withActorSchool(actor, async (client) => {
     const teacher = await client.query<{ id: string; name: string }>(
-      `select id, name from teachers where user_id = $1 and active = true`,
-      [actor.userId],
+      `select id, name from teachers where user_id = $1 and school_id = $2 and active = true`,
+      [actor.userId, actor.schoolId],
     );
     if (!teacher.rows[0]) return null;
     const teacherId = teacher.rows[0].id;
@@ -52,15 +52,18 @@ export async function readTeachPage(
     );
     const closed = new Set(settings.rows[0]?.closed_weekdays ?? []);
     const available = await client.query<{ weekday: number }>(
-      `select weekday from teacher_availability where teacher_id = $1 order by weekday`,
-      [teacherId],
+      `select weekday from teacher_availability where teacher_id = $1 and school_id = $2 order by weekday`,
+      [teacherId, actor.schoolId],
     );
     const selected = new Set(available.rows.map((row) => row.weekday));
     const request = await client.query<{ requested_weekdays: number[] }>(
-      `select requested_weekdays from availability_requests where teacher_id = $1`,
-      [teacherId],
+      `select requested_weekdays from availability_requests where teacher_id = $1 and school_id = $2`,
+      [teacherId, actor.schoolId],
     );
-    const version = await client.query<{ id: string }>(`select id from timetable_versions where status = 'published'`);
+    const version = await client.query<{ id: string }>(
+      `select id from timetable_versions where school_id = $1 and status = 'published'`,
+      [actor.schoolId],
+    );
     const sessions = version.rows[0]
       ? await client.query<{
           id: string;
@@ -78,9 +81,9 @@ export async function readTeachPage(
            join courses c on c.id = b.course_id
            join rooms r on r.id = s.room_id
            join time_slots sl on sl.id = s.slot_id
-           where s.version_id = $1 and s.teacher_id = $2 and s.status = 'planned' and s.date >= $3
+           where s.school_id = $4 and s.version_id = $1 and s.teacher_id = $2 and s.status = 'planned' and s.date >= $3
            order by s.date, sl.start_time`,
-          [version.rows[0].id, teacherId, today],
+          [version.rows[0].id, teacherId, today, actor.schoolId],
         )
       : { rows: [] };
 

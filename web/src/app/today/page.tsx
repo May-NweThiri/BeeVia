@@ -4,7 +4,7 @@ import { Card } from "@/components/Card";
 import { ClassCard } from "@/components/ClassCard";
 import { ExerciseBookRow } from "@/components/ExerciseBookRow";
 import { Refused } from "@/components/Refused";
-import { requireAdmin } from "@/lib/access";
+import { firstPage, requireAdmin } from "@/lib/access";
 import { AREA_MANAGE } from "@/lib/brand";
 import { AppShell } from "@/lib/shell";
 import { classDetail } from "@/lib/today";
@@ -18,7 +18,7 @@ export default async function TodayPage() {
   if (!allowed) {
     return (
       <AppShell actor={actor} area={actor.role === "teacher" ? "teach" : "learn"}>
-        <Refused />
+        <Refused href={firstPage(actor)} />
       </AppShell>
     );
   }

@@ -1,1 +1,1 @@
-"""AcadeHive timetable engine."""
+"""BeeHive timetable engine."""

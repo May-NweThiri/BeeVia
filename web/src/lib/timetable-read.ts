@@ -229,7 +229,8 @@ export async function readTimetablePage(
 async function listVersions(actor: Actor & { schoolId: string }) {
   return withActorSchool(actor, async (client) => {
     const result = await client.query<VersionRow>(
-      `select id, status from timetable_versions where status in ('published', 'draft')`,
+      `select id, status from timetable_versions where school_id = $1 and status in ('published', 'draft')`,
+      [actor.schoolId],
     );
     return result.rows;
   });
@@ -238,7 +239,8 @@ async function listVersions(actor: Actor & { schoolId: string }) {
 async function listRooms(actor: Actor & { schoolId: string }) {
   return withActorSchool(actor, async (client) => {
     const result = await client.query<TimetableRoom>(
-      `select id, name, number from rooms where active = true order by number`,
+      `select id, name, number from rooms where school_id = $1 and active = true order by number`,
+      [actor.schoolId],
     );
     return result.rows;
   });
@@ -249,9 +251,9 @@ async function weekHasClass(actor: Actor & { schoolId: string }, versionId: stri
   return withActorSchool(actor, async (client) => {
     const result = await client.query(
       `select 1 from sessions
-       where version_id = $1 and status = 'planned' and date >= $2 and date <= $3
+       where school_id = $4 and version_id = $1 and status = 'planned' and date >= $2 and date <= $3
        limit 1`,
-      [versionId, week, end],
+      [versionId, week, end, actor.schoolId],
     );
     return Boolean(result.rowCount);
   });
@@ -261,8 +263,8 @@ async function nextClassDate(actor: Actor & { schoolId: string }, versionId: str
   return withActorSchool(actor, async (client) => {
     const result = await client.query<{ date: string }>(
       `select min(date)::text as date from sessions
-       where version_id = $1 and status = 'planned' and date >= $2`,
-      [versionId, fromDate],
+       where school_id = $3 and version_id = $1 and status = 'planned' and date >= $2`,
+      [versionId, fromDate, actor.schoolId],
     );
     return result.rows[0]?.date ?? null;
   });
@@ -273,8 +275,8 @@ async function roomsWithClass(actor: Actor & { schoolId: string }, versionId: st
   return withActorSchool(actor, async (client) => {
     const result = await client.query<{ room_id: string }>(
       `select distinct room_id from sessions
-       where version_id = $1 and status = 'planned' and date >= $2 and date <= $3`,
-      [versionId, week, end],
+       where school_id = $4 and version_id = $1 and status = 'planned' and date >= $2 and date <= $3`,
+      [versionId, week, end, actor.schoolId],
     );
     return new Set(result.rows.map((row) => row.room_id));
   });
@@ -305,9 +307,9 @@ async function listWeekSessions(
        join batches b on b.id = s.batch_id
        join courses c on c.id = b.course_id
        left join teachers t on t.id = s.teacher_id
-       where s.version_id = $1 and s.room_id = $2 and s.status = 'planned'
+       where s.school_id = $5 and s.version_id = $1 and s.room_id = $2 and s.status = 'planned'
          and s.date >= $3 and s.date <= $4 and s.slot_id is not null`,
-      [versionId, roomId, week, end],
+      [versionId, roomId, week, end, actor.schoolId],
     );
     return result.rows.map((row) => ({
       id: row.id,
@@ -352,22 +354,22 @@ export async function readClassDetail(
        left join rooms r on r.id = s.room_id
        left join time_slots sl on sl.id = s.slot_id
        left join placements p on p.version_id = s.version_id and p.batch_id = s.batch_id
-       where s.id = $1 and s.version_id = $2 and s.status = 'planned'`,
-      [sessionId, versionId],
+       where s.id = $1 and s.school_id = $3 and s.version_id = $2 and s.status = 'planned'`,
+      [sessionId, versionId, actor.schoolId],
     );
     const row = session.rows[0];
     if (!row) return null;
     const dates = await client.query<{ date: string }>(
-      `select date::text from sessions where version_id = $1 and batch_id = $2 and status = 'planned' order by date`,
-      [versionId, row.batch_id],
+      `select date::text from sessions where school_id = $3 and version_id = $1 and batch_id = $2 and status = 'planned' order by date`,
+      [versionId, row.batch_id, actor.schoolId],
     );
     const students = await client.query<{ name: string }>(
       `select u.name
        from enrollments e
        join users u on u.id = e.student_user_id
-       where e.batch_id = $1
+       where e.school_id = $2 and e.batch_id = $1
        order by u.name`,
-      [row.batch_id],
+      [row.batch_id, actor.schoolId],
     );
     return {
       id: row.id,

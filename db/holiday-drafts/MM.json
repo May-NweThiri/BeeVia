@@ -1,360 +1,76 @@
 {
   "region": "MM",
   "name": "Myanmar",
+  "source": "Official gazette. 2026 includes later notices for Eid al-Adha (85/2026) and Deepavali (138/2026). 2027 is Order 100/2026. Eid al-Adha and Deepavali for 2027 are omitted until announced. 2028 is empty until the gazette is published. Substitute working Saturdays are not holidays.",
   "years": {
     "2026": [
-      {
-        "date": "2026-01-01",
-        "name": "New Year's Day"
-      },
-      {
-        "date": "2026-01-04",
-        "name": "Independence Day"
-      },
-      {
-        "date": "2026-02-12",
-        "name": "Union Day"
-      },
-      {
-        "date": "2026-02-17",
-        "name": "Chinese New Year"
-      },
-      {
-        "date": "2026-03-02",
-        "name": "Full Moon Day of Tabaung"
-      },
-      {
-        "date": "2026-03-02",
-        "name": "Peasants' Day"
-      },
-      {
-        "date": "2026-03-27",
-        "name": "Armed Forces Day"
-      },
-      {
-        "date": "2026-04-13",
-        "name": "Myanmar New Year"
-      },
-      {
-        "date": "2026-04-14",
-        "name": "Myanmar New Year"
-      },
-      {
-        "date": "2026-04-15",
-        "name": "Myanmar New Year"
-      },
-      {
-        "date": "2026-04-16",
-        "name": "Myanmar New Year"
-      },
-      {
-        "date": "2026-04-17",
-        "name": "Myanmar New Year"
-      },
-      {
-        "date": "2026-04-18",
-        "name": "Myanmar New Year"
-      },
-      {
-        "date": "2026-04-19",
-        "name": "Myanmar New Year"
-      },
-      {
-        "date": "2026-04-20",
-        "name": "Myanmar New Year"
-      },
-      {
-        "date": "2026-04-21",
-        "name": "Myanmar New Year"
-      },
-      {
-        "date": "2026-04-30",
-        "name": "Full Moon Day of Kason"
-      },
-      {
-        "date": "2026-05-01",
-        "name": "May Day"
-      },
-      {
-        "date": "2026-05-28",
-        "name": "Eid al-Adha (estimated)"
-      },
-      {
-        "date": "2026-07-19",
-        "name": "Martyrs' Day"
-      },
-      {
-        "date": "2026-07-29",
-        "name": "Full Moon Day of Waso"
-      },
-      {
-        "date": "2026-10-25",
-        "name": "Thadingyut Holidays"
-      },
-      {
-        "date": "2026-10-26",
-        "name": "Thadingyut Holidays"
-      },
-      {
-        "date": "2026-10-27",
-        "name": "Thadingyut Holidays"
-      },
-      {
-        "date": "2026-11-10",
-        "name": "Diwali"
-      },
-      {
-        "date": "2026-11-24",
-        "name": "Full Moon Day of Tazaungmon"
-      },
-      {
-        "date": "2026-12-04",
-        "name": "National Day"
-      },
-      {
-        "date": "2026-12-25",
-        "name": "Christmas Day"
-      }
+      { "date": "2026-01-01", "name": "New Year's Day" },
+      { "date": "2026-01-02", "name": "New Year holiday" },
+      { "date": "2026-01-04", "name": "Independence Day" },
+      { "date": "2026-02-12", "name": "Union Day" },
+      { "date": "2026-02-13", "name": "Union Day" },
+      { "date": "2026-02-16", "name": "Chinese New Year" },
+      { "date": "2026-02-17", "name": "Chinese New Year" },
+      { "date": "2026-03-02", "name": "Full Moon Day of Tabaung" },
+      { "date": "2026-03-02", "name": "Peasants' Day" },
+      { "date": "2026-03-27", "name": "Armed Forces Day" },
+      { "date": "2026-04-11", "name": "Thingyan" },
+      { "date": "2026-04-12", "name": "Thingyan" },
+      { "date": "2026-04-13", "name": "Thingyan" },
+      { "date": "2026-04-14", "name": "Thingyan" },
+      { "date": "2026-04-15", "name": "Thingyan" },
+      { "date": "2026-04-16", "name": "Thingyan" },
+      { "date": "2026-04-17", "name": "Thingyan" },
+      { "date": "2026-04-18", "name": "Thingyan" },
+      { "date": "2026-04-19", "name": "Thingyan" },
+      { "date": "2026-04-30", "name": "Full Moon Day of Kason" },
+      { "date": "2026-05-01", "name": "May Day" },
+      { "date": "2026-05-28", "name": "Eid al-Adha" },
+      { "date": "2026-07-19", "name": "Martyrs' Day" },
+      { "date": "2026-07-29", "name": "Full Moon Day of Waso" },
+      { "date": "2026-10-25", "name": "Thadingyut" },
+      { "date": "2026-10-26", "name": "Thadingyut" },
+      { "date": "2026-10-27", "name": "Thadingyut" },
+      { "date": "2026-11-08", "name": "Deepavali" },
+      { "date": "2026-11-23", "name": "Full Moon Day of Tazaungmone" },
+      { "date": "2026-11-24", "name": "Full Moon Day of Tazaungmone" },
+      { "date": "2026-12-04", "name": "National Day" },
+      { "date": "2026-12-25", "name": "Christmas Day" }
     ],
     "2027": [
-      {
-        "date": "2027-01-01",
-        "name": "New Year's Day"
-      },
-      {
-        "date": "2027-01-04",
-        "name": "Independence Day"
-      },
-      {
-        "date": "2027-01-08",
-        "name": "Karen New Year"
-      },
-      {
-        "date": "2027-02-06",
-        "name": "Chinese New Year"
-      },
-      {
-        "date": "2027-02-12",
-        "name": "Union Day"
-      },
-      {
-        "date": "2027-03-02",
-        "name": "Peasants' Day"
-      },
-      {
-        "date": "2027-03-22",
-        "name": "Full Moon Day of Tabaung"
-      },
-      {
-        "date": "2027-03-27",
-        "name": "Armed Forces Day"
-      },
-      {
-        "date": "2027-04-13",
-        "name": "Myanmar New Year"
-      },
-      {
-        "date": "2027-04-14",
-        "name": "Myanmar New Year"
-      },
-      {
-        "date": "2027-04-15",
-        "name": "Myanmar New Year"
-      },
-      {
-        "date": "2027-04-16",
-        "name": "Myanmar New Year"
-      },
-      {
-        "date": "2027-04-17",
-        "name": "Myanmar New Year"
-      },
-      {
-        "date": "2027-04-18",
-        "name": "Myanmar New Year"
-      },
-      {
-        "date": "2027-04-19",
-        "name": "Myanmar New Year"
-      },
-      {
-        "date": "2027-04-20",
-        "name": "Myanmar New Year"
-      },
-      {
-        "date": "2027-04-21",
-        "name": "Myanmar New Year"
-      },
-      {
-        "date": "2027-05-01",
-        "name": "May Day"
-      },
-      {
-        "date": "2027-05-17",
-        "name": "Eid al-Adha (estimated)"
-      },
-      {
-        "date": "2027-05-20",
-        "name": "Full Moon Day of Kason"
-      },
-      {
-        "date": "2027-07-18",
-        "name": "Full Moon Day of Waso"
-      },
-      {
-        "date": "2027-07-19",
-        "name": "Martyrs' Day"
-      },
-      {
-        "date": "2027-10-14",
-        "name": "Thadingyut Holidays"
-      },
-      {
-        "date": "2027-10-15",
-        "name": "Thadingyut Holidays"
-      },
-      {
-        "date": "2027-10-16",
-        "name": "Thadingyut Holidays"
-      },
-      {
-        "date": "2027-10-30",
-        "name": "Diwali"
-      },
-      {
-        "date": "2027-11-13",
-        "name": "Full Moon Day of Tazaungmon"
-      },
-      {
-        "date": "2027-11-23",
-        "name": "National Day"
-      },
-      {
-        "date": "2027-12-25",
-        "name": "Christmas Day"
-      },
-      {
-        "date": "2027-12-28",
-        "name": "Karen New Year"
-      }
+      { "date": "2027-01-01", "name": "New Year's Day" },
+      { "date": "2027-01-04", "name": "Independence Day" },
+      { "date": "2027-01-08", "name": "Karen New Year" },
+      { "date": "2027-02-07", "name": "Chinese New Year" },
+      { "date": "2027-02-12", "name": "Union Day" },
+      { "date": "2027-03-01", "name": "Peasants' Day" },
+      { "date": "2027-03-02", "name": "Peasants' Day" },
+      { "date": "2027-03-22", "name": "Full Moon Day of Tabaung" },
+      { "date": "2027-03-27", "name": "Armed Forces Day" },
+      { "date": "2027-04-10", "name": "Thingyan" },
+      { "date": "2027-04-11", "name": "Thingyan" },
+      { "date": "2027-04-12", "name": "Thingyan" },
+      { "date": "2027-04-13", "name": "Thingyan" },
+      { "date": "2027-04-14", "name": "Thingyan" },
+      { "date": "2027-04-15", "name": "Thingyan" },
+      { "date": "2027-04-16", "name": "Thingyan" },
+      { "date": "2027-04-17", "name": "Thingyan" },
+      { "date": "2027-04-18", "name": "Thingyan" },
+      { "date": "2027-05-01", "name": "May Day" },
+      { "date": "2027-05-20", "name": "Full Moon Day of Kason" },
+      { "date": "2027-05-21", "name": "Full Moon Day of Kason" },
+      { "date": "2027-07-18", "name": "Full Moon Day of Waso" },
+      { "date": "2027-07-19", "name": "Martyrs' Day" },
+      { "date": "2027-10-14", "name": "Thadingyut" },
+      { "date": "2027-10-15", "name": "Thadingyut" },
+      { "date": "2027-10-16", "name": "Thadingyut" },
+      { "date": "2027-11-13", "name": "Full Moon Day of Tazaungmone" },
+      { "date": "2027-11-22", "name": "National Day" },
+      { "date": "2027-11-23", "name": "National Day" },
+      { "date": "2027-12-25", "name": "Christmas Day" },
+      { "date": "2027-12-27", "name": "Karen New Year" },
+      { "date": "2027-12-28", "name": "Karen New Year" }
     ],
-    "2028": [
-      {
-        "date": "2028-01-01",
-        "name": "New Year's Day"
-      },
-      {
-        "date": "2028-01-04",
-        "name": "Independence Day"
-      },
-      {
-        "date": "2028-01-26",
-        "name": "Chinese New Year"
-      },
-      {
-        "date": "2028-02-12",
-        "name": "Union Day"
-      },
-      {
-        "date": "2028-03-02",
-        "name": "Peasants' Day"
-      },
-      {
-        "date": "2028-03-10",
-        "name": "Full Moon Day of Tabaung"
-      },
-      {
-        "date": "2028-03-27",
-        "name": "Armed Forces Day"
-      },
-      {
-        "date": "2028-04-13",
-        "name": "Myanmar New Year"
-      },
-      {
-        "date": "2028-04-14",
-        "name": "Myanmar New Year"
-      },
-      {
-        "date": "2028-04-15",
-        "name": "Myanmar New Year"
-      },
-      {
-        "date": "2028-04-16",
-        "name": "Myanmar New Year"
-      },
-      {
-        "date": "2028-04-17",
-        "name": "Myanmar New Year"
-      },
-      {
-        "date": "2028-04-18",
-        "name": "Myanmar New Year"
-      },
-      {
-        "date": "2028-04-19",
-        "name": "Myanmar New Year"
-      },
-      {
-        "date": "2028-04-20",
-        "name": "Myanmar New Year"
-      },
-      {
-        "date": "2028-04-21",
-        "name": "Myanmar New Year"
-      },
-      {
-        "date": "2028-05-01",
-        "name": "May Day"
-      },
-      {
-        "date": "2028-05-06",
-        "name": "Eid al-Adha (estimated)"
-      },
-      {
-        "date": "2028-05-08",
-        "name": "Full Moon Day of Kason"
-      },
-      {
-        "date": "2028-07-06",
-        "name": "Full Moon Day of Waso"
-      },
-      {
-        "date": "2028-07-19",
-        "name": "Martyrs' Day"
-      },
-      {
-        "date": "2028-10-02",
-        "name": "Thadingyut Holidays"
-      },
-      {
-        "date": "2028-10-03",
-        "name": "Thadingyut Holidays"
-      },
-      {
-        "date": "2028-10-04",
-        "name": "Thadingyut Holidays"
-      },
-      {
-        "date": "2028-10-18",
-        "name": "Diwali"
-      },
-      {
-        "date": "2028-11-01",
-        "name": "Full Moon Day of Tazaungmon"
-      },
-      {
-        "date": "2028-11-11",
-        "name": "National Day"
-      },
-      {
-        "date": "2028-12-16",
-        "name": "Karen New Year"
-      },
-      {
-        "date": "2028-12-25",
-        "name": "Christmas Day"
-      }
-    ]
+    "2028": []
   }
 }

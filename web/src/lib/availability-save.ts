@@ -21,8 +21,8 @@ export async function saveAvailability(actor: Actor, weekdays: number[]) {
 
   return withActorSchool({ schoolId, userId: actor.userId }, async (client) => {
     const teacher = await client.query<{ id: string }>(
-      `select id from teachers where user_id = $1 and active = true`,
-      [actor.userId],
+      `select id from teachers where user_id = $1 and school_id = $2 and active = true`,
+      [actor.userId, schoolId],
     );
     if (!teacher.rows[0]) refuse("Your teacher record is not ready yet.");
     const teacherId = teacher.rows[0].id;
@@ -37,16 +37,19 @@ export async function saveAvailability(actor: Actor, weekdays: number[]) {
     if (wanted.length === 0) refuse("Please choose at least one day.");
 
     const currentRows = await client.query<{ weekday: number }>(
-      `select weekday from teacher_availability where teacher_id = $1`,
-      [teacherId],
+      `select weekday from teacher_availability where teacher_id = $1 and school_id = $2`,
+      [teacherId, schoolId],
     );
     const current = currentRows.rows.map((row) => row.weekday);
-    const version = await client.query<{ id: string }>(`select id from timetable_versions where status = 'published'`);
+    const version = await client.query<{ id: string }>(
+      `select id from timetable_versions where school_id = $1 and status = 'published'`,
+      [schoolId],
+    );
     const sessions = version.rows[0]
       ? await client.query<{ date: string }>(
           `select date::text from sessions
-           where version_id = $1 and teacher_id = $2 and status = 'planned' and date >= $3`,
-          [version.rows[0].id, teacherId, today],
+           where school_id = $4 and version_id = $1 and teacher_id = $2 and status = 'planned' and date >= $3`,
+          [version.rows[0].id, teacherId, today, schoolId],
         )
       : { rows: [] };
     const busyDays = new Set(sessions.rows.map((row) => isoWeekday(row.date)));
@@ -54,7 +57,7 @@ export async function saveAvailability(actor: Actor, weekdays: number[]) {
     const blocked = removed.filter((day) => busyDays.has(day));
     const saved = [...wanted, ...blocked].filter((day, index, all) => all.indexOf(day) === index).sort((a, b) => a - b);
 
-    await client.query(`delete from teacher_availability where teacher_id = $1`, [teacherId]);
+    await client.query(`delete from teacher_availability where teacher_id = $1 and school_id = $2`, [teacherId, schoolId]);
     for (const day of saved) {
       await client.query(
         `insert into teacher_availability (school_id, teacher_id, weekday) values ($1, $2, $3)`,
@@ -73,7 +76,10 @@ export async function saveAvailability(actor: Actor, weekdays: number[]) {
       return { saved: true, request: true };
     }
 
-    await client.query(`delete from availability_requests where teacher_id = $1`, [teacherId]);
+    await client.query(`delete from availability_requests where teacher_id = $1 and school_id = $2`, [
+      teacherId,
+      schoolId,
+    ]);
     return { saved: true, request: false };
   });
 }

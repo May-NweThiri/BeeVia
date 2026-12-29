@@ -21,3 +21,5 @@ Holiday draft files live in `db/holiday-drafts`. To rebuild them:
 ```bash
 python3 db/scripts/make_holiday_drafts.py
 ```
+
+`MM.json` is the official Myanmar gazette list. The rebuild script leaves it alone. 2026 and 2027 include dated public holidays. Eid al-Adha and Deepavali for 2027 are left out until they are announced. 2028 is empty until the gazette is published. Substitute working Saturdays are not holidays. Loading a draft does not confirm the year or move classes.

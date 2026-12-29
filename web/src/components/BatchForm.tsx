@@ -123,10 +123,10 @@ export function BatchForm({
         />
         <FieldError message={state?.errors?.totalSessions} />
       </label>
-      {state?.message ? <p className="form-message">{state.message}</p> : null}
       <MainButton type="submit" disabled={disabled || pending}>
         Save
       </MainButton>
+      {state?.message ? <p className="form-message">{state.message}</p> : null}
     </form>
   );
 }

@@ -1,10 +1,12 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { BackLink } from "@/components/BackLink";
 import { ClassChoiceForm } from "@/components/ClassChoiceForm";
 import { FindFreeSave } from "@/components/FindFreeSave";
+import { MessageBar } from "@/components/MessageBar";
 import { PageTitle } from "@/components/PageTitle";
 import { Refused } from "@/components/Refused";
-import { canWrite, requireAdmin } from "@/lib/access";
+import { canWrite, firstPage, requireAdmin } from "@/lib/access";
 import { AREA_MANAGE } from "@/lib/brand";
 import { findFreeHref, pageLink, readFindFreePage } from "@/lib/find-free-page";
 import { dayLabel, timetableHref } from "@/lib/timetable";
@@ -36,7 +38,7 @@ export default async function FindFreePage({
   if (!allowed) {
     return (
       <AppShell actor={actor} area={actor.role === "teacher" ? "teach" : "learn"}>
-        <Refused />
+        <Refused href={firstPage(actor)} />
       </AppShell>
     );
   }
@@ -50,20 +52,20 @@ export default async function FindFreePage({
   return (
     <AppShell actor={actor} area="manage">
       <PageTitle title="Who is free?" />
+      <BackLink
+        href={
+          page.returnRoom
+            ? timetableHref({
+                week: page.week,
+                room: page.returnRoom,
+                version: page.version,
+              })
+            : "/timetable"
+        }
+      >
+        Back
+      </BackLink>
       <p className="find-free-quiet">{page.saveTarget}</p>
-      {page.returnRoom ? (
-        <p>
-          <Link
-            href={timetableHref({
-              week: page.week,
-              room: page.returnRoom,
-              version: page.version,
-            })}
-          >
-            Back to the timetable
-          </Link>
-        </p>
-      ) : null}
 
       <ClassChoiceForm
         key={page.classChoice?.batchId ?? "none"}
@@ -157,6 +159,22 @@ export default async function FindFreePage({
         ) : null}
       </section>
 
+      {page.holidayNote ? <MessageBar>{page.holidayNote}</MessageBar> : <FreeChoices page={page} writable={writable} />}
+      <p className="find-free-start-again">
+        <Link
+          className="choice-button"
+          href={findFreeHref({ week: page.week, room: page.returnRoom, version: page.version })}
+        >
+          Start again
+        </Link>
+      </p>
+    </AppShell>
+  );
+}
+
+function FreeChoices({ page, writable }: { page: Awaited<ReturnType<typeof readFindFreePage>>; writable: boolean }) {
+  return (
+    <>
       <div className="find-free-lists">
         <section>
           <h2 className="section-title">Free teachers</h2>
@@ -218,14 +236,6 @@ export default async function FindFreePage({
           weekdays: page.weekdays.join(","),
         }}
       />
-      <p>
-        <Link
-          className="choice-button"
-          href={findFreeHref({ week: page.week, room: page.returnRoom, version: page.version })}
-        >
-          Start again
-        </Link>
-      </p>
-    </AppShell>
+    </>
   );
 }

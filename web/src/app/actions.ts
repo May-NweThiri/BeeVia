@@ -14,6 +14,7 @@ import {
   createPerson,
   requestSchool,
   saveMaxTeachingDays,
+  newAdminInvite,
   setPasswordWithInvite,
   setSchoolStatus,
   updateTeacherName,
@@ -175,7 +176,22 @@ export async function approveSchoolAction(_prev: { message?: string; link?: stri
       String(formData.get("adminEmail") ?? ""),
     );
     revalidatePath("/platform");
-    return { message: "School approved. Copy this invite link.", link };
+    return {
+      message: "School approved. Copy this invite link.",
+      link,
+      email: String(formData.get("adminEmail") ?? ""),
+    };
+  } catch (error) {
+    return { message: messageOf(error) };
+  }
+}
+
+export async function newInviteAction(_prev: { message?: string; link?: string; email?: string } | undefined, formData: FormData) {
+  const { actor, allowed } = await requirePlatformOwner();
+  if (!allowed) return { message: "You cannot change schools." };
+  try {
+    const invite = await newAdminInvite(actor, String(formData.get("schoolId") ?? ""));
+    return { message: `Invite link for ${invite.email}.`, link: invite.link, email: invite.email };
   } catch (error) {
     return { message: messageOf(error) };
   }

@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { saveAvailabilityAction } from "@/app/me/actions";
 import { PhoneShell } from "@/components/PhoneShell";
 import { Refused } from "@/components/Refused";
-import { requireTeacher } from "@/lib/access";
+import { firstPage, requireTeacher } from "@/lib/access";
 import { AREA_TEACH } from "@/lib/brand";
 import { readOwnTeacher } from "@/lib/saves";
 import { AppShell } from "@/lib/shell";
@@ -20,7 +20,7 @@ export default async function MePage({
   if (!allowed) {
     return (
       <AppShell actor={actor} area={actor.role === "admin" ? "manage" : "learn"}>
-        <Refused />
+        <Refused href={firstPage(actor)} />
       </AppShell>
     );
   }
@@ -30,7 +30,7 @@ export default async function MePage({
   if (params.teacher && teacher && params.teacher !== teacher.id) {
     return (
       <PhoneShell actor={actor} area="teach">
-        <Refused />
+        <Refused href={firstPage(actor)} />
       </PhoneShell>
     );
   }
@@ -89,7 +89,6 @@ export default async function MePage({
       <section>
         <h2 className="section-title">Days you can teach</h2>
         {page.requestNote ? <p className="message-bar">{page.requestNote}</p> : null}
-        {params.message ? <p className="form-message">{params.message}</p> : null}
         <form action={saveAvailabilityAction}>
           <div className="day-grid">
             {page.days.map((day) => (
@@ -103,6 +102,7 @@ export default async function MePage({
             {params.saved ? "Saved" : "Save"}
           </button>
         </form>
+        {params.message ? <p className="form-message">{params.message}</p> : null}
       </section>
     </PhoneShell>
   );

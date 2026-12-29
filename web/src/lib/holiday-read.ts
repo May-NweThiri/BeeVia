@@ -13,9 +13,10 @@ export type SchoolHoliday = {
   name: string;
   region: string;
   status: HolidayStatus;
+  confirmed: boolean;
 };
 
-export type DayKind = "school" | "closed" | "other" | "normal";
+export type DayKind = "school" | "public" | "closed" | "other" | "normal";
 
 export type CalendarDay = {
   date: string;
@@ -45,13 +46,14 @@ export async function readHolidayPage(
       `select closed_weekdays from school_settings where school_id = $1`,
       [actor.schoolId],
     );
-    const years = await client.query<{ year: number; region: string; confirmed_at: Date | null }>(
-      `select year, region, confirmed_at from holiday_years where region = $1 order by year`,
-      [schoolRegion],
+    const years = await client.query<{ confirmed_at: Date | null }>(
+      `select confirmed_at from holiday_years where school_id = $1 and region = $2 and year = $3`,
+      [actor.schoolId, schoolRegion, year],
     );
     const holidays = await client.query<SchoolHoliday>(
-      `select id, date::text, name, region, status from holidays where region = $1 order by date, name`,
-      [schoolRegion],
+      `select id, date::text, name, region, status, confirmed from holidays
+       where school_id = $1 and region = $2 and extract(year from date) = $3 order by date, name`,
+      [actor.schoolId, schoolRegion, year],
     );
     const moves = await client.query<{
       id: string;
@@ -72,26 +74,38 @@ export async function readHolidayPage(
        left join teachers t on t.id = s.teacher_id
        left join rooms r on r.id = s.room_id
        left join time_slots sl on sl.id = s.slot_id
+       where m.school_id = $1
        order by m.from_date, sl.start_time`,
+      [actor.schoolId],
     );
 
-    const yearRow = years.rows.find((row) => row.year === year);
+    const yearRow = years.rows[0];
     const closed = settings.rows[0]?.closed_weekdays ?? [];
+    // Public dates are visible even before a school adopts them. Reads never change its timetable.
+    const official = schoolRegion === "MM" ? readDraft("MM", year) : [];
+    const additions = official.filter(
+      (day) => !holidays.rows.some((saved) => saved.date === day.date && saved.name === day.name),
+    );
     const other = myRegion === schoolRegion ? [] : readDraft(myRegion, year);
     const daysInMonth = new Date(Date.UTC(year, month, 0)).getUTCDate();
     const days: CalendarDay[] = [];
     for (let day = 1; day <= daysInMonth; day += 1) {
       const date = `${year}-${String(month).padStart(2, "0")}-${String(day).padStart(2, "0")}`;
-      const schoolNames = holidays.rows.filter((row) => row.date === date).map(holidayLabel);
+      const schoolNames = holidays.rows
+        .filter((row) => row.date === date)
+        .map((row) => holidayLabel({ ...row, confirmed: true }));
+      const confirmedNames = holidays.rows.filter((row) => row.date === date && row.confirmed);
+      const publicNames = additions.filter((row) => row.date === date).map((row) => row.name);
       const otherNames = other.filter((row) => row.date === date).map((row) => row.name);
       const closedDay = closed.includes(isoWeekday(date));
-      const names = [...schoolNames];
+      const names = [...schoolNames, ...publicNames];
       if (closedDay) names.push("Closed");
       for (const name of otherNames) {
         if (!names.includes(name)) names.push(name);
       }
       let kind: DayKind = "normal";
-      if (schoolNames.length) kind = "school";
+      if (confirmedNames.length) kind = "school";
+      else if (publicNames.length || schoolNames.length) kind = "public";
       else if (otherNames.length) kind = "other";
       else if (closedDay) kind = "closed";
       days.push({
@@ -102,16 +116,25 @@ export async function readHolidayPage(
       });
     }
 
+    const regions = listDraftRegions();
+    for (const code of [schoolRegion, myRegion]) {
+      if (code && !regions.some((item) => item.code === code)) {
+        regions.unshift({ code, name: regionName(code) });
+      }
+    }
+
     return {
       schoolRegion,
       schoolRegionName: regionName(schoolRegion),
       myRegion,
       myRegionName: regionName(myRegion),
-      regions: listDraftRegions(),
+      regions,
       closedWeekdays: closed,
-      yearConfirmed: Boolean(yearRow?.confirmed_at),
+      yearConfirmed: Boolean(yearRow) && holidays.rows.length > 0 && holidays.rows.every((row) => row.confirmed),
       yearLoaded: Boolean(yearRow),
-      holidays: holidays.rows.filter((row) => row.date.startsWith(String(year))),
+      holidays: holidays.rows,
+      officialAvailable: official.length > 0,
+      additions,
       days,
       moves: moves.rows,
       timeZone: school.rows[0]?.time_zone ?? "Asia/Yangon",
@@ -119,10 +142,14 @@ export async function readHolidayPage(
   });
 }
 
-export function holidayLabel(holiday: { name: string; status: HolidayStatus }) {
-  if (holiday.status === "estimated") return `${holiday.name} (estimated)`;
-  if (holiday.status === "school_closing_day") return `${holiday.name} (school closing day)`;
-  return holiday.name;
+export function holidayLabel(holiday: { name: string; status: HolidayStatus; confirmed?: boolean }) {
+  const kind =
+    holiday.status === "estimated"
+      ? `${holiday.name} (estimated)`
+      : holiday.status === "school_closing_day"
+        ? `${holiday.name} (school closing day)`
+        : holiday.name;
+  return holiday.confirmed === false ? `${kind} (not confirmed)` : kind;
 }
 
 export function calendarNote(schoolRegion: string, myRegion: string) {
@@ -137,10 +164,8 @@ export async function confirmedHolidayDates(actor: Actor & { schoolId: string })
     const result = await client.query<{ date: string }>(
       `select h.date::text
        from holidays h
-       join holiday_years y on y.school_id = h.school_id and y.region = h.region
-         and y.year = extract(year from h.date)::int
-       where h.region = $1 and y.confirmed_at is not null`,
-      [region],
+       where h.school_id = $1 and h.region = $2 and h.confirmed = true`,
+      [actor.schoolId, region],
     );
     return new Set(result.rows.map((row) => row.date));
   });

@@ -57,6 +57,10 @@ def main() -> None:
     for country, subdivs in sorted(supported.items()):
         country_name = names.get(country, country)
         try:
+            # Myanmar dates are kept by hand from the official gazette.
+            if country == "MM":
+                index.append({"code": country, "name": country_name})
+                continue
             write_region(
                 country,
                 country_name,

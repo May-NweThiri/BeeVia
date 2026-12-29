@@ -358,10 +358,10 @@ export function BuildForm({
         </>
       ) : null}
       {note || choiceNote ? <p>{note || choiceNote}</p> : null}
-      {state?.message ? <p className="form-message">{state.message}</p> : null}
       <MainButton type="submit" disabled={disabled || pending || !batch}>
         Save
       </MainButton>
+      {state?.message ? <p className="form-message">{state.message}</p> : null}
     </form>
   );
 }

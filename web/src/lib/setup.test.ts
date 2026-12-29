@@ -5,7 +5,7 @@ import { afterAll, beforeAll, describe, expect, test } from "vitest";
 import { loadActorForTest } from "./saves";
 import { pool } from "./db";
 import { existingImportKeys, previewImport, runImport } from "./setup-import";
-import { listBatches, listCourses, listRooms, listTeachers, readCourse, readGuide } from "./setup-read";
+import { listBatches, listCourses, listRooms, listTeachers, readCourse, readGuide, readSchoolSetup } from "./setup-read";
 import {
   createAccount,
   makeInactive,
@@ -81,7 +81,7 @@ describe("setup guide", () => {
         name: "Guide Drawing",
         weeks: "4",
         sessionsPerWeek: "2",
-        colour: "portfolio",
+        colour: "green",
       });
       const courses = await owner.query<{ id: string }>(`select id from courses where school_id = $1`, [schoolId]);
       await saveTeacher(admin, {
@@ -119,6 +119,131 @@ describe("setup guide", () => {
       await owner.query(`delete from courses where school_id = $1`, [schoolId]);
       await owner.query(`delete from rooms where school_id = $1`, [schoolId]);
       await owner.query(`delete from time_slots where school_id = $1`, [schoolId]);
+      await owner.query(`delete from memberships where school_id = $1`, [schoolId]);
+      await owner.query(`delete from school_settings where school_id = $1`, [schoolId]);
+      await owner.query(`delete from schools where id = $1`, [schoolId]);
+      await owner.query(`delete from users where id = $1`, [userId]);
+    }
+  });
+});
+
+describe("a new school", () => {
+  test("does not show or change another school's class times", async () => {
+    const schoolId = randomUUID();
+    const userId = `user-slots-${stamp}`;
+    await owner.query(
+      `insert into schools (id, name, short_name, time_zone, region, status)
+       values ($1, 'Slot School', $2, 'Asia/Yangon', 'MM', 'active')`,
+      [schoolId, `slots-${stamp}`],
+    );
+    await owner.query(
+      `insert into school_settings (school_id, closed_weekdays, max_teaching_days_per_week)
+       values ($1, '{}', 5)`,
+      [schoolId],
+    );
+    await owner.query(`insert into users (id, name, email) values ($1, 'Slot Admin', $2)`, [
+      userId,
+      `slots-${stamp}@example.test`,
+    ]);
+    await owner.query(`insert into memberships (school_id, user_id, role) values ($1, $2, 'admin')`, [schoolId, userId]);
+
+    try {
+      const admin = await loadActorForTest(userId, schoolId);
+      const before = await owner.query<{ count: string }>(
+        `select count(*)::text as count from time_slots where school_id = $1`,
+        [ids.nvId],
+      );
+      const setup = await readSchoolSetup(admin);
+      expect(setup.slots).toEqual([]);
+      const steps = await readGuide(admin);
+      expect(steps.find((step) => step.id === "school")?.done).toBe(false);
+
+      await saveSchool(admin, {
+        name: "Slot School",
+        timeZone: "Asia/Yangon",
+        region: "MM",
+        closedWeekdays: [],
+        maxDays: "5",
+        slots: [{ start: "08:00", end: "09:00", evening: false }],
+        confirm: true,
+      });
+
+      const own = await owner.query<{ start_time: string }>(
+        `select start_time::text from time_slots where school_id = $1 and active = true`,
+        [schoolId],
+      );
+      expect(own.rows.map((row) => row.start_time.slice(0, 5))).toEqual(["08:00"]);
+      const after = await owner.query<{ count: string }>(
+        `select count(*)::text as count from time_slots where school_id = $1`,
+        [ids.nvId],
+      );
+      expect(after.rows[0].count).toBe(before.rows[0].count);
+      const nvSetup = await readSchoolSetup(await loadActorForTest("user-nv-admin", ids.nvId));
+      expect(nvSetup.slots.some((slot) => slot.start_time.startsWith("08:00"))).toBe(false);
+    } finally {
+      await owner.query(`delete from audit_log where school_id = $1`, [schoolId]);
+      await owner.query(`delete from time_slots where school_id = $1`, [schoolId]);
+      await owner.query(`delete from memberships where school_id = $1`, [schoolId]);
+      await owner.query(`delete from school_settings where school_id = $1`, [schoolId]);
+      await owner.query(`delete from schools where id = $1`, [schoolId]);
+      await owner.query(`delete from users where id = $1`, [userId]);
+    }
+  });
+
+  test("does not show another school's teachers, and cannot save one on a course", async () => {
+    const schoolId = randomUUID();
+    const userId = `user-teachers-${stamp}`;
+    await owner.query(
+      `insert into schools (id, name, short_name, time_zone, region, status)
+       values ($1, 'Teacher School', $2, 'Asia/Yangon', 'MM', 'active')`,
+      [schoolId, `teachers-${stamp}`],
+    );
+    await owner.query(
+      `insert into school_settings (school_id, closed_weekdays, max_teaching_days_per_week)
+       values ($1, '{}', 5)`,
+      [schoolId],
+    );
+    await owner.query(`insert into users (id, name, email) values ($1, 'Teacher Admin', $2)`, [
+      userId,
+      `teachers-${stamp}@example.test`,
+    ]);
+    await owner.query(`insert into memberships (school_id, user_id, role) values ($1, $2, 'admin')`, [schoolId, userId]);
+
+    try {
+      const admin = await loadActorForTest(userId, schoolId);
+      expect(await listTeachers(admin)).toEqual([]);
+      expect(await listRooms(admin)).toEqual([]);
+      const other = await owner.query<{ id: string }>(
+        `select id from teachers where school_id = $1 and name = 'Daw Hnin'`,
+        [ids.nvId],
+      );
+      await saveCourse(admin, {
+        name: "Own Course",
+        weeks: "4",
+        sessionsPerWeek: "2",
+        colour: "blue",
+      });
+      const saved = await owner.query<{ id: string }>(`select id from courses where school_id = $1 and name = 'Own Course'`, [
+        schoolId,
+      ]);
+      expect(saved.rowCount).toBe(1);
+      await expect(
+        saveCourse(admin, {
+          name: "Other Teacher Course",
+          weeks: "4",
+          sessionsPerWeek: "2",
+          colour: "blue",
+          preferredTeacherIds: [other.rows[0].id],
+        }),
+      ).rejects.toBeInstanceOf(SetupError);
+      const leaked = await owner.query(`select 1 from courses where school_id = $1 and name = 'Other Teacher Course'`, [
+        schoolId,
+      ]);
+      expect(leaked.rowCount).toBe(0);
+    } finally {
+      await owner.query(`delete from course_preferred_teachers where school_id = $1`, [schoolId]);
+      await owner.query(`delete from courses where school_id = $1`, [schoolId]);
+      await owner.query(`delete from audit_log where school_id = $1`, [schoolId]);
       await owner.query(`delete from memberships where school_id = $1`, [schoolId]);
       await owner.query(`delete from school_settings where school_id = $1`, [schoolId]);
       await owner.query(`delete from schools where id = $1`, [schoolId]);
@@ -167,7 +292,7 @@ describe("setup pages", () => {
       name: courseName,
       weeks: "3",
       sessionsPerWeek: "2",
-      colour: "software",
+      colour: "purple",
     });
     const course = await owner.query<{ id: string }>(`select id from courses where school_id = $1 and name = $2`, [
       ids.nvId,
@@ -178,7 +303,7 @@ describe("setup pages", () => {
       name: `${courseName} Edited`,
       weeks: "4",
       sessionsPerWeek: "2",
-      colour: "software",
+      colour: "purple",
     });
     const child = await owner.query<{ id: string; weeks: number }>(
       `select id, weeks from courses where school_id = $1 and name = $2`,
@@ -190,7 +315,7 @@ describe("setup pages", () => {
       name: "Children's Art",
       weeks: String(childCourse!.weeks),
       sessionsPerWeek: String(childCourse!.sessions_per_week),
-      colour: "childrens-art",
+      colour: "pink",
       allowedWeekdays: childCourse!.allowed_weekdays,
       allowedSlotIds: childCourse!.allowedSlotIds,
       timeOptionsPerMonth: String(childCourse!.time_options_per_month),
@@ -343,7 +468,7 @@ describe("import", () => {
   test("importing the same file twice does not create copies", async () => {
     const admin = await loadActorForTest("user-nv-admin", ids.nvId);
     const name = `Copy Course ${stamp}`;
-    const csv = `Name,Weeks,Sessions a week,Colour\n${name},4,2,Portfolio\n`;
+    const csv = `Name,Weeks,Sessions a week,Colour\n${name},4,2,Green\n`;
     const mapping = { name: 0, weeks: 1, sessionsPerWeek: 2, colour: 3 };
     await runImport(admin, "courses", csv, mapping);
     await runImport(admin, "courses", csv, mapping);
@@ -399,7 +524,7 @@ describe("setup isolation", () => {
         name: "Changed",
         weeks: "4",
         sessionsPerWeek: "2",
-        colour: "portfolio",
+        colour: "green",
       }),
     ).rejects.toBeInstanceOf(SetupError);
     const still = await owner.query<{ name: string }>(`select name from courses where id = $1`, [nvCourse.rows[0].id]);

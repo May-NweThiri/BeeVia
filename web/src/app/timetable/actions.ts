@@ -20,9 +20,7 @@ export async function startDraftAction(formData: FormData) {
   try {
     await copyPublishedToDraft(actor);
   } catch (error) {
-    if (!(error instanceof SchedulingError) || error.message !== "A draft timetable already exists.") {
-      throw error;
-    }
+    if (!(error instanceof SchedulingError)) throw error;
   }
   revalidatePath("/timetable");
   redirect(back(formData, { version: "draft" }));

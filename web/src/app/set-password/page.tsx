@@ -1,3 +1,4 @@
+import { BackLink } from "@/components/BackLink";
 import { SetPasswordForm } from "@/components/SetPasswordForm";
 
 export const instant = false;
@@ -17,6 +18,7 @@ export default async function SetPasswordPage({
       <div className="auth-wrap">
         <div className="card auth-card">
           <h1 className="page-title">Set a password</h1>
+          <BackLink href="/login">Back</BackLink>
           {token ? <SetPasswordForm token={token} /> : <p>This link is no longer valid.</p>}
         </div>
       </div>

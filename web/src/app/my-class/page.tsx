@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { PhoneShell } from "@/components/PhoneShell";
 import { Refused } from "@/components/Refused";
-import { requireStudent } from "@/lib/access";
+import { firstPage, requireStudent } from "@/lib/access";
 import { AREA_LEARN } from "@/lib/brand";
 import { readLearnPage } from "@/lib/learn-read";
 import { phoneDate } from "@/lib/phone";
@@ -15,7 +15,7 @@ export default async function MyClassPage() {
   if (!allowed) {
     return (
       <AppShell actor={actor} area={actor.role === "admin" ? "manage" : "teach"}>
-        <Refused />
+        <Refused href={firstPage(actor)} />
       </AppShell>
     );
   }

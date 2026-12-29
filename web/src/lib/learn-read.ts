@@ -60,13 +60,14 @@ export async function readLearnPage(
     const holidays = await client.query<{ date: string; name: string }>(
       `select h.date::text, h.name
        from holidays h
-       join holiday_years y on y.school_id = h.school_id and y.region = h.region
-         and y.year = extract(year from h.date)::int
-       where h.region = $1 and y.confirmed_at is not null and h.date >= $2
+       where h.region = $1 and h.confirmed = true and h.date >= $2 and h.school_id = $3
        order by h.date, h.name`,
-      [region, today],
+      [region, today, actor.schoolId],
     );
-    const version = await client.query<{ id: string }>(`select id from timetable_versions where status = 'published'`);
+    const version = await client.query<{ id: string }>(
+      `select id from timetable_versions where school_id = $1 and status = 'published'`,
+      [actor.schoolId],
+    );
     const batch = enrollment.rows[0] ?? null;
     const sessions =
       version.rows[0] && batch
@@ -85,9 +86,9 @@ export async function readLearnPage(
              join rooms r on r.id = s.room_id
              join teachers t on t.id = s.teacher_id
              join time_slots sl on sl.id = s.slot_id
-             where s.version_id = $1 and s.batch_id = $2 and s.status = 'planned' and s.date >= $3
+             where s.school_id = $4 and s.version_id = $1 and s.batch_id = $2 and s.status = 'planned' and s.date >= $3
              order by s.date, sl.start_time`,
-            [version.rows[0].id, batch.batch_id, today],
+            [version.rows[0].id, batch.batch_id, today, actor.schoolId],
           )
         : { rows: [] };
 

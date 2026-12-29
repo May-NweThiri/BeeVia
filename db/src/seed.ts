@@ -208,8 +208,8 @@ async function seedNewVision(client: Client, schoolId: string, adminId: string) 
   );
   for (let day = 10; day <= 18; day += 1) {
     await client.query(
-      `insert into holidays (school_id, date, name, region, status)
-       values ($1, $2, 'Thingyan', 'MM', 'confirmed')`,
+      `insert into holidays (school_id, date, name, region, status, confirmed)
+       values ($1, $2, 'Thingyan', 'MM', 'confirmed', true)`,
       [schoolId, `2027-04-${String(day).padStart(2, "0")}`],
     );
   }
@@ -350,8 +350,8 @@ async function seedHillSchool(client: Client, schoolId: string, adminId: string)
     [schoolId, adminId],
   );
   await client.query(
-    `insert into holidays (school_id, date, name, region, status)
-     values ($1, '2027-01-01', 'Independence Day', 'MM', 'confirmed')`,
+    `insert into holidays (school_id, date, name, region, status, confirmed)
+     values ($1, '2027-01-01', 'New Year''s Day', 'MM', 'confirmed', true)`,
     [schoolId],
   );
 

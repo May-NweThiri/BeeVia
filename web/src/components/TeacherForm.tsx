@@ -65,7 +65,10 @@ export function TeacherForm({
         Weekly hour limit
         <input
           name="weeklyHourLimit"
-          defaultValue={state?.values?.weeklyHourLimit ?? teacher?.weekly_hour_limit ?? "20"}
+          defaultValue={
+            state?.values?.weeklyHourLimit ??
+            (teacher ? String(Number(teacher.weekly_hour_limit)) : "20")
+          }
           disabled={disabled}
         />
         <FieldError message={state?.errors?.weeklyHourLimit} />
@@ -103,10 +106,10 @@ export function TeacherForm({
           <input key={day} type="hidden" name="day" value={day} />
         ))}
       </fieldset>
-      {state?.message ? <p className="form-message">{state.message}</p> : null}
       <MainButton type="submit" disabled={disabled || pending}>
         Save
       </MainButton>
+      {state?.message ? <p className="form-message">{state.message}</p> : null}
     </form>
   );
 }

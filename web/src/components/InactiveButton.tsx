@@ -16,14 +16,14 @@ export function InactiveButton({
 }) {
   const [state, action, pending] = useActionState(makeInactiveAction, undefined);
   return (
-    <form action={action}>
+    <form action={action} className="inline-action">
       <input type="hidden" name="kind" value={kind} />
       <input type="hidden" name="id" value={id} />
       {state?.needsConfirm ? <input type="hidden" name="confirm" value="yes" /> : null}
-      {state?.message ? <p className="form-message">{confirmMessage(label, state.message)}</p> : null}
       <button type="submit" className="choice-button" disabled={disabled || pending}>
         {state?.needsConfirm ? "Yes, delete" : label}
       </button>
+      {state?.message ? <p className="form-message">{confirmMessage(label, state.message)}</p> : null}
     </form>
   );
 }

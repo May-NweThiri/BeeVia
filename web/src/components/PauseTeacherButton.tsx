@@ -14,13 +14,13 @@ export function PauseTeacherButton({
 }) {
   const [state, action, pending] = useActionState(setTeacherPausedAction, undefined);
   return (
-    <form action={action}>
+    <form action={action} className="inline-action">
       <input type="hidden" name="id" value={id} />
       <input type="hidden" name="paused" value={paused ? "no" : "yes"} />
-      {state?.message ? <p className="form-message">{state.message}</p> : null}
       <button type="submit" className="choice-button" disabled={disabled || pending}>
         {paused ? "Resume" : "Pause"}
       </button>
+      {state?.message ? <p className="form-message">{state.message}</p> : null}
     </form>
   );
 }

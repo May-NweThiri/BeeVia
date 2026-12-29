@@ -13,10 +13,10 @@ export function DaysForm({ days, disabled }: { days: number; disabled: boolean }
         Most teaching days a week
         <input name="days" type="number" min={1} defaultValue={days} disabled={disabled} required />
       </label>
-      {state?.message ? <p className="form-message">{state.message}</p> : null}
       <MainButton type="submit" disabled={disabled || pending}>
         Save
       </MainButton>
+      {state?.message ? <p className="form-message">{state.message}</p> : null}
     </form>
   );
 }

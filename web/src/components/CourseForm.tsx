@@ -116,10 +116,10 @@ export function CourseForm({
         <input type="hidden" name="colour" value={colour} />
       </fieldset>
       <ClassCard course={name || "Course"} background={pair.background} text={pair.text} detail="A class card preview." />
-      {state?.message ? <p className="form-message">{state.message}</p> : null}
       <MainButton type="submit" disabled={disabled || pending}>
         Save
       </MainButton>
+      {state?.message ? <p className="form-message">{state.message}</p> : null}
     </form>
   );
 }

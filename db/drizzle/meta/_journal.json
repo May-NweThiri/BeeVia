@@ -64,6 +64,13 @@
       "when": 1798397297949,
       "tag": "0008_freezing_wallflower",
       "breakpoints": true
+    },
+    {
+      "idx": 9,
+      "version": "7",
+      "when": 1798500000000,
+      "tag": "0009_holiday_day_confirm",
+      "breakpoints": true
     }
   ]
 }

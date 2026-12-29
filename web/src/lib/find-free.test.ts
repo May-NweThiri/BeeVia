@@ -145,6 +145,16 @@ describe("busy reasons", () => {
 });
 
 describe("saving from find free", () => {
+  test("a confirmed holiday is unavailable even before choosing a class", async () => {
+    const admin = await loadActorForTest("user-nv-admin", ids.nvId);
+    const page = await readFindFreePage({ ...admin, schoolId: ids.nvId }, { today: "2027-04-12" });
+    expect(page.classChoice).toBeNull();
+    expect(page.holidayNote).toBe("12 April is Thingyan. Choose another date.");
+    expect(page.freeTeachers).toEqual([]);
+    expect(page.freeRooms).toEqual([]);
+    expect(page.nearby).toEqual([]);
+  });
+
   test("saving one date places only that class", async () => {
     const admin = await loadActorForTest("user-nv-admin", ids.nvId);
     const draft = await copyPublishedToDraft(admin);

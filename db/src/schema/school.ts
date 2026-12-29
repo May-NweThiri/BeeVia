@@ -308,6 +308,7 @@ export const holidays = pgTable(
     name: text("name").notNull(),
     region: text("region").notNull(),
     status: holidayStatus("status").notNull(),
+    confirmed: boolean("confirmed").notNull().default(false),
   },
   (table) => [
     unique("holidays_school_id_id").on(table.schoolId, table.id),

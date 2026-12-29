@@ -3,7 +3,7 @@ import { AddClassForm } from "@/components/AddClassForm";
 import { BackLink } from "@/components/BackLink";
 import { PageTitle } from "@/components/PageTitle";
 import { Refused } from "@/components/Refused";
-import { canWrite, requireAdmin } from "@/lib/access";
+import { canWrite, firstPage, requireAdmin } from "@/lib/access";
 import { AREA_MANAGE } from "@/lib/brand";
 import { todayInZone } from "@/lib/holiday-dates";
 import { batchCanBeUsed, listBatches, listCourses, listRooms, listTeachers, readClosedWeekdays, readSchoolIdentity, readSchoolSetup, teacherCanBeAssigned } from "@/lib/setup-read";
@@ -17,7 +17,7 @@ export default async function AddClassPage() {
   if (!allowed) {
     return (
       <AppShell actor={actor} area={actor.role === "teacher" ? "teach" : "learn"}>
-        <Refused />
+        <Refused href={firstPage(actor)} />
       </AppShell>
     );
   }

@@ -31,10 +31,10 @@ export function RoomForm({
         <input name="seats" defaultValue={state?.values?.seats ?? room?.seats ?? ""} disabled={disabled} />
         <FieldError message={state?.errors?.seats} />
       </label>
-      {state?.message ? <p className="form-message">{state.message}</p> : null}
       <MainButton type="submit" disabled={disabled || pending}>
         Save
       </MainButton>
+      {state?.message ? <p className="form-message">{state.message}</p> : null}
     </form>
   );
 }

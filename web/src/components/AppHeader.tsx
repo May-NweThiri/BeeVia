@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { AREA_LEARN, AREA_MANAGE, AREA_TEACH } from "@/lib/brand";
+import { APP_NAME, AREA_LEARN, AREA_MANAGE, AREA_TEACH } from "@/lib/brand";
 import { MANAGE_LINKS } from "@/lib/nav";
 import { PersonMenu } from "@/components/PersonMenu";
 import { Wordmark } from "@/components/Wordmark";
@@ -19,7 +19,7 @@ type AppHeaderProps = {
 export function AppHeader({ area, schoolName, personName, schools, currentSchoolId, showSetup = false }: AppHeaderProps) {
   const pathname = usePathname();
   const areaName =
-    area === "teach" ? AREA_TEACH : area === "learn" ? AREA_LEARN : area === "platform" ? "AcadeHive" : AREA_MANAGE;
+    area === "teach" ? AREA_TEACH : area === "learn" ? AREA_LEARN : area === "platform" ? APP_NAME : AREA_MANAGE;
   const links =
     area === "manage"
       ? [...MANAGE_LINKS]

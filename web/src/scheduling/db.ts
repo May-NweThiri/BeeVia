@@ -100,17 +100,22 @@ export async function savePlacement(actor: Actor, input: SavePlacementInput) {
 
 export async function publishVersion(actor: Actor, versionId: string) {
   return withAdmin(actor, async (client) => {
-    await client.query(`select id from timetable_versions where id = $1 for update`, [versionId]);
+    await client.query(`select id from timetable_versions where id = $1 and school_id = $2 for update`, [
+      versionId,
+      actor.schoolId,
+    ]);
     const snapshot = await loadSnapshot(client, versionId);
     if (snapshot.versionStatus !== "draft") refuse("You can publish only a draft timetable.");
     const problems = clashesInVersion(snapshot);
     if (problems.length) refuse(problems.map(problemSentence).join(" "));
     await client.query(
-      `update timetable_versions set status = 'archived' where status = 'published'`,
+      `update timetable_versions set status = 'archived' where school_id = $1 and status = 'published'`,
+      [actor.schoolId],
     );
     const published = await client.query(
-      `update timetable_versions set status = 'published', published_at = now() where id = $1 and status = 'draft'`,
-      [versionId],
+      `update timetable_versions set status = 'published', published_at = now()
+       where id = $1 and school_id = $2 and status = 'draft'`,
+      [versionId, actor.schoolId],
     );
     if (published.rowCount !== 1) refuse("You can publish only a draft timetable.");
     await audit(client, actor, "save", `publish ${versionId}`);
@@ -119,10 +124,13 @@ export async function publishVersion(actor: Actor, versionId: string) {
 
 export async function copyPublishedToDraft(actor: Actor) {
   return withAdmin(actor, async (client) => {
-    const draft = await client.query(`select id from timetable_versions where status = 'draft'`);
+    const draft = await client.query(`select id from timetable_versions where school_id = $1 and status = 'draft'`, [
+      actor.schoolId,
+    ]);
     if (draft.rowCount) refuse("A draft timetable already exists.");
     const published = await client.query<{ id: string; name: string }>(
-      `select id, name from timetable_versions where status = 'published' for update`,
+      `select id, name from timetable_versions where school_id = $1 and status = 'published' for update`,
+      [actor.schoolId],
     );
     if (!published.rowCount) refuse("There is no published timetable to copy.");
     const draftId = randomUUID();
@@ -134,14 +142,14 @@ export async function copyPublishedToDraft(actor: Actor) {
     await client.query(
       `insert into placements (school_id, version_id, batch_id, teacher_id, room_id, slot_id, weekdays, locked, unplaced_reason)
        select school_id, $1, batch_id, teacher_id, room_id, slot_id, weekdays, locked, unplaced_reason
-       from placements where version_id = $2`,
-      [draftId, published.rows[0].id],
+       from placements where school_id = $2 and version_id = $3`,
+      [draftId, actor.schoolId, published.rows[0].id],
     );
     await client.query(
       `insert into sessions (school_id, version_id, batch_id, date, slot_id, teacher_id, room_id, status, moved_from_date)
        select school_id, $1, batch_id, date, slot_id, teacher_id, room_id, status, moved_from_date
-       from sessions where version_id = $2`,
-      [draftId, published.rows[0].id],
+       from sessions where school_id = $2 and version_id = $3`,
+      [draftId, actor.schoolId, published.rows[0].id],
     );
     await audit(client, actor, "add", `draft ${draftId}`);
     return { versionId: draftId };
@@ -154,7 +162,7 @@ export async function cancelSession(actor: Actor, sessionId: string) {
       `select s.version_id, s.status
        from sessions s
        join timetable_versions v on v.id = s.version_id
-       where s.id = $1`,
+       where s.id = $1 and s.school_id = current_setting('app.current_school_id')::uuid`,
       [sessionId],
     );
     if (!session.rowCount) refuse("You cannot change this school.");
@@ -164,7 +172,8 @@ export async function cancelSession(actor: Actor, sessionId: string) {
     }
     if (session.rows[0].status !== "planned") refuse("This class is already cancelled.");
     const updated = await client.query(
-      `update sessions set status = 'cancelled' where id = $1 and status = 'planned'`,
+      `update sessions set status = 'cancelled'
+       where id = $1 and school_id = current_setting('app.current_school_id')::uuid and status = 'planned'`,
       [sessionId],
     );
     if (updated.rowCount !== 1) refuse("This class is already cancelled.");
@@ -192,21 +201,28 @@ type Snapshot = {
 };
 
 async function lockRows(client: PoolClient, teacherId: string, roomId: string) {
-  const teacher = await client.query(`select id from teachers where id = $1 for update`, [teacherId]);
+  const teacher = await client.query(
+    `select id from teachers where id = $1 and school_id = current_setting('app.current_school_id')::uuid for update`,
+    [teacherId],
+  );
   if (!teacher.rowCount) refuse("You cannot change this school.");
-  const room = await client.query(`select id from rooms where id = $1 for update`, [roomId]);
+  const room = await client.query(
+    `select id from rooms where id = $1 and school_id = current_setting('app.current_school_id')::uuid for update`,
+    [roomId],
+  );
   if (!room.rowCount) refuse("You cannot change this school.");
 }
 
 async function loadSnapshot(client: PoolClient, versionId: string): Promise<Snapshot> {
   const version = await client.query<{ status: string }>(
-    `select status from timetable_versions where id = $1`,
+    `select status from timetable_versions where id = $1 and school_id = current_setting('app.current_school_id')::uuid`,
     [versionId],
   );
   if (!version.rowCount) refuse("You cannot change this school.");
 
   const settingsRow = await client.query<{ closed_weekdays: number[]; max_teaching_days_per_week: number }>(
-    `select closed_weekdays, max_teaching_days_per_week from school_settings`,
+    `select closed_weekdays, max_teaching_days_per_week from school_settings
+     where school_id = current_setting('app.current_school_id')::uuid`,
   );
   const school = await client.query<{ region: string }>(
     `select region from schools where id = current_setting('app.current_school_id')::uuid`,
@@ -214,9 +230,8 @@ async function loadSnapshot(client: PoolClient, versionId: string): Promise<Snap
   const holidays = await client.query<HolidayInfo>(
     `select h.date::text as date, h.name
      from holidays h
-     join holiday_years y on y.school_id = h.school_id and y.region = h.region
-       and y.year = extract(year from h.date)::int
-     where h.region = $1 and y.confirmed_at is not null
+     where h.region = $1 and h.school_id = current_setting('app.current_school_id')::uuid
+       and h.confirmed = true
      order by h.date`,
     [school.rows[0]?.region ?? ""],
   );
@@ -226,23 +241,33 @@ async function loadSnapshot(client: PoolClient, versionId: string): Promise<Snap
     weekly_hour_limit: string;
     can_teach_evenings: boolean;
   }>(
-    `select id, name, weekly_hour_limit::text, can_teach_evenings from teachers where active = true and paused = false order by name`,
+    `select id, name, weekly_hour_limit::text, can_teach_evenings from teachers
+     where school_id = current_setting('app.current_school_id')::uuid and active = true and paused = false
+     order by name`,
   );
   const availability = await client.query<{ teacher_id: string; weekday: number }>(
-    `select teacher_id, weekday from teacher_availability`,
+    `select teacher_id, weekday from teacher_availability
+     where school_id = current_setting('app.current_school_id')::uuid`,
   );
   const teacherCourses = await client.query<{ teacher_id: string; course_id: string }>(
-    `select teacher_id, course_id from teacher_courses`,
+    `select teacher_id, course_id from teacher_courses
+     where school_id = current_setting('app.current_school_id')::uuid`,
   );
   const rooms = await client.query<RoomInfo>(
-    `select id, name, seats from rooms where active = true order by number`,
+    `select id, name, seats from rooms
+     where school_id = current_setting('app.current_school_id')::uuid and active = true
+     order by number`,
   );
   const slots = await client.query<{
     id: string;
     start_time: string;
     end_time: string;
     is_evening: boolean;
-  }>(`select id, start_time::text, end_time::text, is_evening from time_slots where active = true order by sort_order`);
+  }>(
+    `select id, start_time::text, end_time::text, is_evening from time_slots
+     where school_id = current_setting('app.current_school_id')::uuid and active = true
+     order by sort_order`,
+  );
   const sessions = await client.query<{
     date: string;
     slot_id: string | null;
@@ -262,23 +287,30 @@ async function loadSnapshot(client: PoolClient, versionId: string): Promise<Snap
      left join teachers t on t.id = s.teacher_id
      left join rooms r on r.id = s.room_id
      left join time_slots sl on sl.id = s.slot_id
-     where s.version_id = $1 and s.status = 'planned'`,
+     where s.school_id = current_setting('app.current_school_id')::uuid and s.version_id = $1 and s.status = 'planned'`,
     [versionId],
   );
   const courseRows = await client.query<{
     id: string;
     sessions_per_week: number;
     allowed_weekdays: number[];
-  }>(`select id, sessions_per_week, allowed_weekdays from courses where active = true`);
+  }>(
+    `select id, sessions_per_week, allowed_weekdays from courses
+     where school_id = current_setting('app.current_school_id')::uuid and active = true`,
+  );
   const allowedSlots = await client.query<{ course_id: string; slot_id: string }>(
-    `select course_id, slot_id from course_allowed_slots`,
+    `select course_id, slot_id from course_allowed_slots
+     where school_id = current_setting('app.current_school_id')::uuid`,
   );
   const exceptions = await client.query<{
     course_id: string;
     end_date: string;
     weekdays: number[];
     slot_ids: string[];
-  }>(`select course_id, end_date::text, weekdays, slot_ids from course_exceptions`);
+  }>(
+    `select course_id, end_date::text, weekdays, slot_ids from course_exceptions
+     where school_id = current_setting('app.current_school_id')::uuid`,
+  );
   const batches = await client.query<{
     id: string;
     code: string;
@@ -287,7 +319,8 @@ async function loadSnapshot(client: PoolClient, versionId: string): Promise<Snap
     total_sessions: number;
     expected_students: number;
   }>(
-    `select id, code, course_id, start_date::text, total_sessions, expected_students from batches where active = true`,
+    `select id, code, course_id, start_date::text, total_sessions, expected_students from batches
+     where school_id = current_setting('app.current_school_id')::uuid and active = true`,
   );
 
   return {
@@ -422,7 +455,11 @@ async function writePlacement(
            weekdays = excluded.weekdays, unplaced_reason = null`,
     [schoolId, input.versionId, input.batchId, input.teacherId, input.roomId, input.slotId, input.weekdays],
   );
-  await client.query(`delete from sessions where version_id = $1 and batch_id = $2`, [input.versionId, input.batchId]);
+  await client.query(`delete from sessions where school_id = $1 and version_id = $2 and batch_id = $3`, [
+    schoolId,
+    input.versionId,
+    input.batchId,
+  ]);
   for (const date of dates) {
     await client.query(
       `insert into sessions (school_id, version_id, batch_id, date, slot_id, teacher_id, room_id, status)
@@ -457,8 +494,8 @@ export async function saveOneClass(actor: Actor, input: SaveOneClassInput) {
       if (!teacher || !room || !slot || !batch) refuse("You cannot change this school.");
       if (input.sessionId) {
         const current = await client.query(
-          `select id from sessions where id = $1 and version_id = $2 and batch_id = $3 and status = 'planned'`,
-          [input.sessionId, input.versionId, input.batchId],
+          `select id from sessions where id = $1 and school_id = $2 and version_id = $3 and batch_id = $4 and status = 'planned'`,
+          [input.sessionId, actor.schoolId, input.versionId, input.batchId],
         );
         if (!current.rowCount) refuse("You cannot change this school.");
       } else {
@@ -483,8 +520,8 @@ export async function saveOneClass(actor: Actor, input: SaveOneClassInput) {
           `update sessions
            set date = $2, slot_id = $3, teacher_id = $4, room_id = $5,
                moved_from_date = case when date = $2 then moved_from_date else date end
-           where id = $1`,
-          [input.sessionId, input.date, input.slotId, input.teacherId, input.roomId],
+           where id = $1 and school_id = $6`,
+          [input.sessionId, input.date, input.slotId, input.teacherId, input.roomId, actor.schoolId],
         );
       } else {
         await client.query(

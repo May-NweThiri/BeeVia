@@ -40,7 +40,8 @@ async function schoolToday(actor: Actor) {
 async function versionFor(actor: Actor & { schoolId: string }, version: "draft" | "published") {
   return withActorSchool(actor, async (client) => {
     const result = await client.query<{ id: string; status: string }>(
-      `select id, status from timetable_versions where status in ('draft', 'published')`,
+      `select id, status from timetable_versions where school_id = $1 and status in ('draft', 'published')`,
+      [actor.schoolId],
     );
     const draft = result.rows.find((row) => row.status === "draft")?.id ?? null;
     const published = result.rows.find((row) => row.status === "published")?.id ?? null;
@@ -248,12 +249,10 @@ export async function saveBuildClass(
   }
 
   await withActorSchool(admin, async (client) => {
-    await client.query(`update batches set start_date = $1, end_date = $2, total_sessions = $3 where id = $4`, [
-      input.startDate,
-      input.endDate,
-      dates.length,
-      input.batchId,
-    ]);
+    await client.query(
+      `update batches set start_date = $1, end_date = $2, total_sessions = $3 where id = $4 and school_id = $5`,
+      [input.startDate, input.endDate, dates.length, input.batchId, admin.schoolId],
+    );
   });
 
   try {
@@ -290,11 +289,11 @@ export async function readBuildClass(actor: Actor, batchId: string, version: "dr
       last_date: string | null;
     }>(
       `select b.id as batch_id, b.course_id, p.teacher_id, p.room_id, p.slot_id, p.weekdays, b.start_date::text,
-              (select max(s.date)::text from sessions s where s.version_id = $1 and s.batch_id = b.id and s.status = 'planned') as last_date
+              (select max(s.date)::text from sessions s where s.school_id = $3 and s.version_id = $1 and s.batch_id = b.id and s.status = 'planned') as last_date
        from batches b
-       left join placements p on p.batch_id = b.id and p.version_id = $1
-       where b.id = $2 and b.active = true`,
-      [current.id, batchId],
+       left join placements p on p.batch_id = b.id and p.version_id = $1 and p.school_id = $3
+       where b.id = $2 and b.school_id = $3 and b.active = true`,
+      [current.id, batchId, admin.schoolId],
     );
     return result.rows[0] ?? null;
   });

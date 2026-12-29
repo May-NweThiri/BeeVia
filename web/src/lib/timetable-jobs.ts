@@ -47,7 +47,11 @@ export async function readLatestJob(actor: Actor & { schoolId: string }) {
       status: JobStatus;
       result: TimetableJob["result"];
       error_message: string | null;
-    }>(`select id, status, result, error_message from timetable_jobs order by created_at desc limit 1`);
+    }>(
+      `select id, status, result, error_message from timetable_jobs
+       where school_id = $1 order by created_at desc limit 1`,
+      [actor.schoolId],
+    );
     const row = result.rows[0];
     if (!row) return null;
     return {
@@ -62,7 +66,10 @@ export async function readLatestJob(actor: Actor & { schoolId: string }) {
 export async function startBuildJob(actor: Actor) {
   requireAdminWrite(actor);
   return withSchool(pool, actor.schoolId!, async (client) => {
-    const active = await client.query(`select 1 from timetable_jobs where status in ('waiting', 'running')`);
+    const active = await client.query(
+      `select 1 from timetable_jobs where school_id = $1 and status in ('waiting', 'running')`,
+      [actor.schoolId],
+    );
     if (active.rowCount) refuse("A timetable is already being built.");
     const inserted = await client.query<{ id: string }>(
       `insert into timetable_jobs (school_id, status, settings, created_by)
@@ -82,7 +89,8 @@ export async function cancelBuildJob(actor: Actor) {
   return withSchool(pool, actor.schoolId!, async (client) => {
     const updated = await client.query(
       `update timetable_jobs set status = 'cancelled', finished_at = now()
-       where status in ('waiting', 'running')`,
+       where school_id = $1 and status in ('waiting', 'running')`,
+      [actor.schoolId],
     );
     if (!updated.rowCount) refuse("There is no timetable being built.");
     await client.query(
@@ -95,11 +103,14 @@ export async function cancelBuildJob(actor: Actor) {
 export async function setPlacementLock(actor: Actor, batchId: string, locked: boolean) {
   requireAdminWrite(actor);
   return withSchool(pool, actor.schoolId!, async (client) => {
-    const draft = await client.query<{ id: string }>(`select id from timetable_versions where status = 'draft'`);
+    const draft = await client.query<{ id: string }>(
+      `select id from timetable_versions where school_id = $1 and status = 'draft'`,
+      [actor.schoolId],
+    );
     if (!draft.rowCount) refuse("Start a draft to lock a class.");
     const updated = await client.query(
-      `update placements set locked = $1 where version_id = $2 and batch_id = $3`,
-      [locked, draft.rows[0].id, batchId],
+      `update placements set locked = $1 where school_id = $2 and version_id = $3 and batch_id = $4`,
+      [locked, actor.schoolId, draft.rows[0].id, batchId],
     );
     if (updated.rowCount !== 1) refuse("You cannot change this school.");
   }, actor.userId);

@@ -8,13 +8,14 @@ import {
   publishDraftAction,
   startDraftAction,
 } from "@/app/timetable/actions";
+import { BackLink } from "@/components/BackLink";
 import { ClassCard } from "@/components/ClassCard";
 import { JobWatch } from "@/components/JobWatch";
 import { MainButton } from "@/components/MainButton";
 import { PageTitle } from "@/components/PageTitle";
 import { Refused } from "@/components/Refused";
 import { RoomSelect } from "@/components/RoomSelect";
-import { canWrite, requireAdmin } from "@/lib/access";
+import { canWrite, firstPage, requireAdmin } from "@/lib/access";
 import { AREA_MANAGE } from "@/lib/brand";
 import { todayInZone } from "@/lib/holiday-dates";
 import { readSchoolIdentity } from "@/lib/setup-read";
@@ -43,7 +44,7 @@ export default async function TimetablePage({
   if (!allowed) {
     return (
       <AppShell actor={actor} area={actor.role === "teacher" ? "teach" : "learn"}>
-        <Refused />
+        <Refused href={firstPage(actor)} />
       </AppShell>
     );
   }
@@ -82,45 +83,47 @@ export default async function TimetablePage({
               </button>
             </form>
           )}
+          {draft && writable ? (
+            <Link className="choice-button" href={pageHref(page, { publish: true })}>
+              Publish
+            </Link>
+          ) : null}
+          {writable ? (
+            <Link className="choice-button" href="/add-class">
+              Add class
+            </Link>
+          ) : null}
+          {writable ? (
+            <Link className="main-button" href="/build">
+              Build timetable
+            </Link>
+          ) : null}
+          {writable ? (
+            <form action={buildTimetableAction}>
+              <HiddenView page={page} />
+              <button type="submit" className="choice-button" disabled={building}>
+                Build automatically
+              </button>
+            </form>
+          ) : null}
+          {building && writable ? (
+            <form action={cancelBuildAction}>
+              <HiddenView page={page} />
+              <button type="submit" className="choice-button">
+                Cancel
+              </button>
+            </form>
+          ) : null}
         </div>
+      </div>
+      {!page.publishedId && !page.draftId ? (
+        <p className="message-bar">This school has no timetable yet. Add rooms and classes first.</p>
+      ) : null}
       {!draft && page.draftId ? (
         <p className="message-bar">
-          New classes are on the draft.{" "}
-          <Link href={pageHref(page, { version: "draft" })}>Open the draft</Link>
+          New classes are on the draft. <Link href={pageHref(page, { version: "draft" })}>Open the draft</Link>
         </p>
       ) : null}
-        {draft && writable ? (
-          <Link className="choice-button" href={pageHref(page, { publish: true })}>
-            Publish
-          </Link>
-        ) : null}
-        {writable ? (
-          <Link className="choice-button" href="/add-class">
-            Add class
-          </Link>
-        ) : null}
-        {writable ? (
-          <Link className="main-button" href="/build">
-            Build timetable
-          </Link>
-        ) : null}
-        {writable ? (
-          <form action={buildTimetableAction}>
-            <HiddenView page={page} />
-            <button type="submit" className="choice-button" disabled={building}>
-              Build automatically
-            </button>
-          </form>
-        ) : null}
-        {building && writable ? (
-          <form action={cancelBuildAction}>
-            <HiddenView page={page} />
-            <button type="submit" className="choice-button">
-              Cancel
-            </button>
-          </form>
-        ) : null}
-      </div>
       <JobWatch active={building} />
 
       <div className="timetable-heading">
@@ -423,9 +426,7 @@ function ClassPanel({
           ) : null}
         </div>
       )}
-      <Link className="text-button" href={closeHref}>
-        Close
-      </Link>
+      <BackLink href={closeHref}>Back</BackLink>
     </section>
   );
 }

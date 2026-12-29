@@ -66,11 +66,11 @@ export function AccountForm({
           <FieldError message={state?.errors?.batchId} />
         </label>
       ) : null}
-      {state?.message ? <p className="form-message">{state.message}</p> : null}
-      {state?.link ? <p className="invite-link">{state.link}</p> : null}
       <MainButton type="submit" disabled={disabled || pending}>
         Create login
       </MainButton>
+      {state?.message ? <p className="form-message">{state.message}</p> : null}
+      {state?.link ? <p className="invite-link">{state.link}</p> : null}
     </form>
   );
 }

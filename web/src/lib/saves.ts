@@ -46,8 +46,8 @@ export async function readTeacher(actor: Actor, teacherId: string) {
   if (actor.role === "student") refuse("You cannot open this page.");
   return withSchool(pool, actor.schoolId, async (client) => {
     const result = await client.query<{ id: string; name: string; user_id: string | null }>(
-      `select id, name, user_id from teachers where id = $1`,
-      [teacherId],
+      `select id, name, user_id from teachers where id = $1 and school_id = $2`,
+      [teacherId, actor.schoolId],
     );
     const row = result.rows[0] ?? null;
     if (actor.role === "teacher" && row?.user_id !== actor.userId) return null;
@@ -59,8 +59,8 @@ export async function readOwnTeacher(actor: Actor) {
   if (actor.role !== "teacher" || !actor.schoolId) refuse("You cannot open this page.");
   return withSchool(pool, actor.schoolId, async (client) => {
     const result = await client.query<{ id: string; name: string }>(
-      `select id, name from teachers where user_id = $1`,
-      [actor.userId],
+      `select id, name from teachers where user_id = $1 and school_id = $2`,
+      [actor.userId, actor.schoolId],
     );
     return result.rows[0] ?? null;
   }, actor.userId);
@@ -169,9 +169,20 @@ export async function listSchools(actor: Actor) {
     status: string;
     contact_name: string | null;
     contact_email: string | null;
+    pending_admin_email: string | null;
   }>(
-    `select id, name, region, time_zone, status, contact_name, contact_email
-     from schools order by name`,
+    `select s.id, s.name, s.region, s.time_zone, s.status, s.contact_name, s.contact_email,
+            pending.email as pending_admin_email
+     from schools s
+     left join lateral (
+       select u.email
+       from memberships m
+       join users u on u.id = m.user_id
+       left join accounts a on a.user_id = u.id and a.provider_id = 'credential'
+       where m.school_id = s.id and m.role = 'admin' and m.active = true and a.id is null
+       limit 1
+     ) pending on true
+     order by s.name`,
   );
   return result.rows;
 }
@@ -210,6 +221,32 @@ export async function approveSchool(actor: Actor, schoolId: string, adminName: s
   }, actor.userId);
 
   return `${process.env.BETTER_AUTH_URL}/set-password?token=${token}`;
+}
+
+export async function newAdminInvite(actor: Actor, schoolId: string) {
+  if (!actor.isPlatformOwner) refuse("You cannot change schools.");
+  const admin = await pool.query<{ user_id: string; email: string }>(
+    `select u.id as user_id, u.email
+     from memberships m
+     join users u on u.id = m.user_id
+     left join accounts a on a.user_id = u.id and a.provider_id = 'credential'
+     where m.school_id = $1 and m.role = 'admin' and m.active = true and a.id is null
+     limit 1`,
+    [schoolId],
+  );
+  const row = admin.rows[0];
+  if (!row) refuse("This admin already has a password.");
+
+  const token = newInviteToken();
+  const expires = new Date(Date.now() + 7 * 24 * 60 * 60 * 1000);
+  await withSchool(pool, schoolId, async (client) => {
+    await client.query(`update invites set used_at = now() where user_id = $1 and used_at is null`, [row.user_id]);
+    await client.query(
+      `insert into invites (school_id, user_id, token_hash, expires_at) values ($1, $2, $3, $4)`,
+      [schoolId, row.user_id, hashToken(token), expires],
+    );
+  }, actor.userId);
+  return { link: `${process.env.BETTER_AUTH_URL}/set-password?token=${token}`, email: row.email };
 }
 
 export async function setSchoolStatus(actor: Actor, schoolId: string, status: "paused" | "active") {

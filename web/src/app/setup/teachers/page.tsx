@@ -31,7 +31,7 @@ export default async function TeachersSetupPage() {
           id: teacher.id,
           href: `/setup/teachers/${teacher.id}`,
           title: teacher.name,
-          detail: teacher.paused ? "Paused" : `${teacher.weekly_hour_limit} hours a week`,
+          detail: teacher.paused ? "Paused" : `${Number(teacher.weekly_hour_limit)} hours a week`,
           search: teacher.name,
           kind: "teacher",
           active: teacher.active,

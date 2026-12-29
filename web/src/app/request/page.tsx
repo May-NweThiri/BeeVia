@@ -1,3 +1,4 @@
+import { BackLink } from "@/components/BackLink";
 import { RequestForm } from "@/components/RequestForm";
 import { APP_NAME } from "@/lib/brand";
 
@@ -13,6 +14,7 @@ export default function RequestPage() {
       <div className="auth-wrap">
         <div className="card auth-card">
           <h1 className="page-title">Use {APP_NAME} at your school</h1>
+          <BackLink href="/">Back</BackLink>
           <RequestForm />
         </div>
       </div>

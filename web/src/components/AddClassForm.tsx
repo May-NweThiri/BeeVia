@@ -202,11 +202,11 @@ export function AddClassForm({
         </div>
         <input type="hidden" name="slotId" value={slotId} />
       </fieldset>
-      {state?.message ? <p className="form-message">{state.message}</p> : null}
-      {state?.sentence ? <p>{state.sentence}</p> : null}
       <MainButton type="submit" disabled={disabled || pending}>
         {editing ? "Save changes" : "Save class"}
       </MainButton>
+      {state?.message ? <p className="form-message">{state.message}</p> : null}
+      {state?.sentence ? <p>{state.sentence}</p> : null}
     </form>
   );
 }

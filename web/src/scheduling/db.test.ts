@@ -96,6 +96,40 @@ describe("savePlacement", () => {
 });
 
 describe("publish and copy", () => {
+  test("a school with no timetable cannot copy another school's classes", async () => {
+    const schoolId = randomUUID();
+    const userId = `user-draft-${Date.now()}`;
+    await owner.query(
+      `insert into schools (id, name, short_name, time_zone, region, status)
+       values ($1, 'Draft School', $2, 'Asia/Yangon', 'MM', 'active')`,
+      [schoolId, `draft-${Date.now()}`],
+    );
+    await owner.query(`insert into users (id, name, email) values ($1, 'Draft Admin', $2)`, [
+      userId,
+      `${userId}@example.test`,
+    ]);
+    await owner.query(`insert into memberships (school_id, user_id, role) values ($1, $2, 'admin')`, [schoolId, userId]);
+    try {
+      const admin = await loadActorForTest(userId, schoolId);
+      const before = await owner.query<{ count: string }>(
+        `select count(*)::text as count from placements where school_id = $1`,
+        [nv.id],
+      );
+      await expect(copyPublishedToDraft(admin)).rejects.toBeInstanceOf(SchedulingError);
+      const after = await owner.query<{ count: string }>(
+        `select count(*)::text as count from placements where school_id = $1`,
+        [nv.id],
+      );
+      expect(after.rows[0].count).toBe(before.rows[0].count);
+      const drafts = await owner.query(`select 1 from timetable_versions where school_id = $1`, [schoolId]);
+      expect(drafts.rowCount).toBe(0);
+    } finally {
+      await owner.query(`delete from memberships where school_id = $1`, [schoolId]);
+      await owner.query(`delete from schools where id = $1`, [schoolId]);
+      await owner.query(`delete from users where id = $1`, [userId]);
+    }
+  });
+
   test("copies the published timetable to a draft", async () => {
     const admin = await loadActorForTest(nv.adminId, nv.id);
     const draft = await copyPublishedToDraft(admin);
@@ -244,9 +278,12 @@ async function loadBits(
     `select id from time_slots where school_id = $1 order by sort_order limit 1`,
     [school.rows[0].id],
   );
-  const course = await owner.query<{ id: string }>(`select course_id as id from batches where school_id = $1 limit 1`, [
-    school.rows[0].id,
-  ]);
+  const course = await owner.query<{ id: string }>(
+    `select b.course_id as id from batches b
+     join teacher_courses tc on tc.school_id = b.school_id and tc.course_id = b.course_id
+     where b.school_id = $1 and tc.teacher_id = $2 order by b.code limit 1`,
+    [school.rows[0].id, teacher.rows[0].id],
+  );
   return {
     id: school.rows[0].id,
     adminId,

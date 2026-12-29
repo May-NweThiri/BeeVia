@@ -61,6 +61,7 @@ export type FindFreePageData = {
   weekdayButtons: { n: number; label: string }[];
   freeTeachers: FindFreeTeacherRow[];
   freeRooms: RoomInfo[];
+  holidayNote: string;
   teacherNote: string;
   roomNote: string;
   firstDate: string | null;
@@ -222,7 +223,10 @@ export async function readFindFreePage(
         : [];
 
   const daysReady = scope !== "every" || !classChoice || weekdays.length === daysNeeded;
-  const readyForLists = Boolean(slot && date && daysReady);
+  const holidayNames = scope === "once" || !classChoice
+    ? snapshot.holidays.filter((item) => item.date === date).map((item) => item.name)
+    : [];
+  const readyForLists = Boolean(slot && date && daysReady && !holidayNames.length);
   const sessionsForFree =
     scope === "once" && classChoice?.sessionId
       ? snapshot.sessions.filter(
@@ -293,10 +297,10 @@ export async function readFindFreePage(
       : [];
 
   const nearby =
-    readyForLists && foundAgain.freeTeachers.length === 0 && slot
+    readyForLists && foundAgain.freeTeachers.length === 0 && slot && classChoice
       ? nearbyTimes({
           snapshot,
-          classChoice: classChoice!,
+          classChoice,
           date,
           slotId,
           week,
@@ -304,8 +308,8 @@ export async function readFindFreePage(
           version,
           scope,
           days: weekdays.join(","),
-          batchId: classChoice!.batchId,
-          sessionId: classChoice!.sessionId,
+          batchId: classChoice.batchId,
+          sessionId: classChoice.sessionId,
           sessions: sessionsForFree,
         })
       : [];
@@ -330,6 +334,7 @@ export async function readFindFreePage(
     weekdayButtons: WEEKDAYS.filter((day) => !closed.has(day.n)).map((day) => ({ n: day.n, label: day.label })),
     freeTeachers,
     freeRooms: foundAgain.freeRooms,
+    holidayNote: holidayNames.length ? `${dayLabel(date)} is ${holidayNames.join(" and ")}. Choose another date.` : "",
     teacherNote: busyTeacherNote(foundAgain.busyTeachers),
     roomNote: roomsInUseNote(foundAgain.roomsInUse, smallRooms),
     firstDate: scope === "every" && weekdays.length === daysNeeded && dates.length ? dates[0] : null,
@@ -431,7 +436,8 @@ function nearbyTimes(input: {
 async function listVersions(actor: Actor & { schoolId: string }) {
   return withActorSchool(actor, async (client) => {
     const result = await client.query<{ id: string; status: string }>(
-      `select id, status from timetable_versions where status in ('published', 'draft')`,
+      `select id, status from timetable_versions where school_id = $1 and status in ('published', 'draft')`,
+      [actor.schoolId],
     );
     return result.rows;
   });
@@ -440,7 +446,8 @@ async function listVersions(actor: Actor & { schoolId: string }) {
 async function listCourses(actor: Actor & { schoolId: string }) {
   return withActorSchool(actor, async (client) => {
     const result = await client.query<{ id: string; name: string; sessions_per_week: number }>(
-      `select id, name, sessions_per_week from courses where active = true`,
+      `select id, name, sessions_per_week from courses where school_id = $1 and active = true`,
+      [actor.schoolId],
     );
     return result.rows.map((row) => ({ id: row.id, name: row.name, sessionsPerWeek: row.sessions_per_week }));
   });
@@ -449,8 +456,8 @@ async function listCourses(actor: Actor & { schoolId: string }) {
 async function readSession(actor: Actor & { schoolId: string }, versionId: string, sessionId: string) {
   return withActorSchool(actor, async (client) => {
     const result = await client.query<{ id: string; batch_id: string; date: string; slot_id: string | null }>(
-      `select id, batch_id, date::text, slot_id from sessions where id = $1 and version_id = $2 and status = 'planned'`,
-      [sessionId, versionId],
+      `select id, batch_id, date::text, slot_id from sessions where id = $1 and school_id = $2 and version_id = $3 and status = 'planned'`,
+      [sessionId, actor.schoolId, versionId],
     );
     return result.rows[0]
       ? {
@@ -536,6 +543,7 @@ function emptyPage(input: {
     weekdayButtons: [],
     freeTeachers: [],
     freeRooms: [],
+    holidayNote: "",
     teacherNote: "",
     roomNote: "",
     firstDate: null,

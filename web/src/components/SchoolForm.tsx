@@ -14,6 +14,7 @@ export function SchoolForm({
   name,
   timeZone,
   region,
+  regions,
   closed,
   maxDays,
   slots,
@@ -22,6 +23,7 @@ export function SchoolForm({
   name: string;
   timeZone: string;
   region: string;
+  regions: { code: string; name: string }[];
   closed: number[];
   maxDays: number;
   slots: Slot[];
@@ -50,7 +52,13 @@ export function SchoolForm({
       </label>
       <label>
         Region
-        <input name="region" defaultValue={state?.values?.region ?? region} disabled={disabled} />
+        <select name="region" defaultValue={state?.values?.region ?? region} disabled={disabled}>
+          {regions.map((item) => (
+            <option key={item.code} value={item.code}>
+              {item.name}
+            </option>
+          ))}
+        </select>
         <FieldError message={state?.errors?.region} />
       </label>
       <fieldset>
@@ -126,6 +134,10 @@ export function SchoolForm({
           Add a class time
         </button>
       </fieldset>
+      {state?.needsConfirm ? <input type="hidden" name="confirm" value="yes" /> : null}
+      <MainButton type="submit" disabled={disabled || pending}>
+        {state?.needsConfirm ? "Save and leave the classes" : "Save"}
+      </MainButton>
       {state?.needsConfirm ? (
         <div className="card">
           <p>These planned classes may be affected. They will not be moved.</p>
@@ -134,13 +146,9 @@ export function SchoolForm({
               <li key={session}>{session}</li>
             ))}
           </ul>
-          <input type="hidden" name="confirm" value="yes" />
         </div>
       ) : null}
       {state?.message ? <p className="form-message">{state.message}</p> : null}
-      <MainButton type="submit" disabled={disabled || pending}>
-        {state?.needsConfirm ? "Save and leave the classes" : "Save"}
-      </MainButton>
     </form>
   );
 }

@@ -22,7 +22,7 @@ test("front page shows the three areas and the school request link", async ({ pa
   await expect(page.getByRole("link", { name: /Manage/ })).toBeVisible();
   await expect(page.getByRole("link", { name: /Teach/ })).toBeVisible();
   await expect(page.getByRole("link", { name: /Learn/ })).toBeVisible();
-  await expect(page.getByRole("link", { name: "Use AcadeHive at your school" })).toBeVisible();
+  await expect(page.getByRole("link", { name: "Use BeeHive at your school" })).toBeVisible();
   await expect(page.getByText("A product by TechHive Innovation")).toBeVisible();
 });
 
@@ -85,7 +85,7 @@ test("a New Vision admin cannot open a Hill School teacher", async ({ page }) =>
 
 test("an admin opens Setup from the person menu and the main menu keeps four links", async ({ page }) => {
   await signIn(page, "nilar@example.test");
-  await expect(page.getByRole("navigation", { name: "AcadeHive Manage" }).getByRole("link")).toHaveCount(4);
+  await expect(page.getByRole("navigation", { name: "BeeHive Manage" }).getByRole("link")).toHaveCount(4);
   await page.getByRole("banner").locator("summary").click();
   await page.getByRole("link", { name: "Setup" }).click();
   await expect(page.getByRole("heading", { name: "Setup" })).toBeVisible();

@@ -19,6 +19,7 @@ export function SetupList({
     kind?: string;
     active?: boolean;
     paused?: boolean;
+    deletable?: boolean;
   }[];
   canDelete?: boolean;
 }) {
@@ -35,19 +36,28 @@ export function SetupList({
       <ul className="setup-list">
         {shown.map((item) => (
           <li key={item.id} className="setup-list-row">
-            <Link href={item.href}>
-              <strong>{item.title}</strong>
-              <span className="quiet">{item.detail}</span>
-            </Link>
+            {item.kind === "account" ? (
+              <div>
+                <strong>{item.title}</strong>
+                <span className="quiet">{item.detail}</span>
+              </div>
+            ) : (
+              <Link href={item.href}>
+                <strong>{item.title}</strong>
+                <span className="quiet">{item.detail}</span>
+              </Link>
+            )}
             {item.kind ? (
               <div className="choice-row">
-                <Link className="choice-button" href={item.href}>
-                  Edit
-                </Link>
+                {item.kind !== "account" ? (
+                  <Link className="choice-button" href={item.href}>
+                    Edit
+                  </Link>
+                ) : null}
                 {item.kind === "teacher" && item.active !== false && canDelete ? (
                   <PauseTeacherButton id={item.id} paused={Boolean(item.paused)} disabled={!canDelete} />
                 ) : null}
-                {item.active !== false && canDelete ? (
+                {item.active !== false && item.deletable !== false && canDelete ? (
                   <InactiveButton kind={item.kind} id={item.id} disabled={!canDelete} label="Delete" />
                 ) : null}
               </div>

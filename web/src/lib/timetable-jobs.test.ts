@@ -74,7 +74,7 @@ describe("timetable jobs", () => {
         name: "Changed",
         weeks: "4",
         sessionsPerWeek: "2",
-        colour: "junior-drawing",
+        colour: "teal",
         allowedWeekdays: [1],
       }),
     ).rejects.toBeInstanceOf(SetupError);

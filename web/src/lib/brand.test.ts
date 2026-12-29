@@ -4,9 +4,9 @@ import { COURSE_COLOURS } from "./course-colours";
 
 describe("brand", () => {
   test("keeps the app name and tagline in one place", () => {
-    expect(APP_NAME).toBe("AcadeHive");
+    expect(APP_NAME).toBe("BeeHive");
     expect(APP_TAGLINE).toBe("One Hive. Connected Education.");
-    expect(AREA_MANAGE).toBe("AcadeHive Manage");
+    expect(AREA_MANAGE).toBe("BeeHive Manage");
     expect(PRODUCT_CREDIT).toBe("A product by TechHive Innovation");
   });
 });
@@ -15,12 +15,12 @@ describe("course colours", () => {
   test("offers the six ready-made pairs", () => {
     expect(COURSE_COLOURS).toHaveLength(6);
     expect(COURSE_COLOURS.map((item) => item.label)).toEqual([
-      "Architecture Drawing",
-      "Portfolio",
-      "Model Making",
-      "Software",
-      "Children's Art",
-      "Junior Drawing",
+      "Blue",
+      "Green",
+      "Peach",
+      "Purple",
+      "Pink",
+      "Teal",
     ]);
   });
 });

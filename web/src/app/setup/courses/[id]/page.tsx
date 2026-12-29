@@ -27,7 +27,9 @@ export default async function EditCoursePage({ params }: { params: Promise<{ id:
             disabled={!canWrite(actor) || !course.active}
           />
           {course.active ? (
-            <InactiveButton kind="course" id={course.id} disabled={!canWrite(actor)} label="Delete" />
+            <div className="choice-row setup-delete">
+              <InactiveButton kind="course" id={course.id} disabled={!canWrite(actor)} label="Delete" />
+            </div>
           ) : (
             <p>Inactive</p>
           )}

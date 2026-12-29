@@ -63,26 +63,29 @@ export async function readTodayPage(
     );
     const closedWeekdays = settings.rows[0]?.closed_weekdays ?? [];
     const version = await client.query<{ id: string }>(
-      `select id from timetable_versions where status = 'published'`,
+      `select id from timetable_versions where school_id = $1 and status = 'published'`,
+      [actor.schoolId],
     );
     const versionId = version.rows[0]?.id ?? null;
     const slots = await client.query<{ id: string; start_time: string }>(
-      `select id, start_time::text from time_slots where active = true order by sort_order, start_time`,
+      `select id, start_time::text from time_slots where school_id = $1 and active = true order by sort_order, start_time`,
+      [actor.schoolId],
     );
-    const rooms = await client.query<{ id: string }>(`select id from rooms where active = true order by number limit 1`);
+    const rooms = await client.query<{ id: string }>(
+      `select id from rooms where school_id = $1 and active = true order by number limit 1`,
+      [actor.schoolId],
+    );
     const roomId = rooms.rows[0]?.id ?? "";
     const years = await client.query<{ year: number; confirmed_at: Date | null }>(
-      `select year, confirmed_at from holiday_years where region = $1 and year in ($2, $3)`,
-      [region, year, year + 1],
+      `select year, confirmed_at from holiday_years where region = $1 and year in ($2, $3) and school_id = $4`,
+      [region, year, year + 1, actor.schoolId],
     );
     const holidays = await client.query<{ date: string; name: string }>(
       `select h.date::text, h.name
        from holidays h
-       join holiday_years y on y.school_id = h.school_id and y.region = h.region
-         and y.year = extract(year from h.date)::int
-       where h.region = $1 and y.confirmed_at is not null
+       where h.region = $1 and h.school_id = $2 and h.confirmed = true
        order by h.date, h.name`,
-      [region],
+      [region, actor.schoolId],
     );
     const holidayDates = new Set(holidays.rows.map((row) => row.date));
     const todayHoliday = holidays.rows.find((row) => row.date === today)?.name ?? null;
@@ -114,9 +117,9 @@ export async function readTodayPage(
            left join teachers t on t.id = s.teacher_id
            left join rooms r on r.id = s.room_id
            left join time_slots sl on sl.id = s.slot_id
-           where s.version_id = $1 and s.status = 'planned' and s.date in ($2, $3, $4)
+           where s.school_id = $5 and s.version_id = $1 and s.status = 'planned' and s.date in ($2, $3, $4)
            order by s.date, sl.start_time, r.number, c.name`,
-          [versionId, today, tomorrow, teachingDay],
+          [versionId, today, tomorrow, teachingDay, actor.schoolId],
         )
       : { rows: [] };
 
@@ -140,8 +143,17 @@ export async function readTodayPage(
       .map((row) => asClass(row) as MissingClass)
       .sort((a, b) => a.date.localeCompare(b.date) || a.start.localeCompare(b.start) || a.course.localeCompare(b.course));
 
+    const openDays = await client.query<{ year: number }>(
+      `select distinct extract(year from date)::int as year
+       from holidays
+       where school_id = $1 and region = $2 and confirmed = false
+         and extract(year from date) in ($3, $4)`,
+      [actor.schoolId, region, year, year + 1],
+    );
     const unconfirmedYears = [year, year + 1].filter(
-      (item) => !years.rows.some((row) => row.year === item && row.confirmed_at),
+      (item) =>
+        !years.rows.some((row) => row.year === item && row.confirmed_at) ||
+        openDays.rows.some((row) => row.year === item),
     );
 
     const batches = versionId
@@ -150,7 +162,7 @@ export async function readTodayPage(
            from batches b
            join courses c on c.id = b.course_id
            left join placements p on p.batch_id = b.id and p.version_id = $1
-           where b.active = true
+           where b.school_id = $4 and b.active = true
              and b.start_date >= $2 and b.start_date <= $3
              and (
                p.id is null
@@ -160,13 +172,13 @@ export async function readTodayPage(
                or (select count(*) from sessions s where s.batch_id = b.id and s.version_id = $1 and s.status = 'planned') < b.total_sessions
              )
            order by b.start_date, b.code`,
-          [versionId, today, soon],
+          [versionId, today, soon, actor.schoolId],
         )
       : { rows: [] };
 
     const upcoming = groupHolidays(holidays.rows.filter((row) => row.date >= today));
     const nextHoliday = upcoming[0] ?? null;
-    const requests = await readAvailabilityRequests(client, versionId, today);
+    const requests = await readAvailabilityRequests(client, actor.schoolId, versionId, today);
 
     return {
       today,
@@ -217,6 +229,7 @@ function weekdayDate(date: string) {
 
 async function readAvailabilityRequests(
   client: PoolClient,
+  schoolId: string,
   versionId: string | null,
   today: string,
 ) {
@@ -224,13 +237,15 @@ async function readAvailabilityRequests(
     `select r.teacher_id, t.name, r.requested_weekdays
      from availability_requests r
      join teachers t on t.id = r.teacher_id
+     where r.school_id = $1
      order by t.name`,
+    [schoolId],
   );
   const requests = [];
   for (const row of rows.rows) {
     const current = await client.query<{ weekday: number }>(
-      `select weekday from teacher_availability where teacher_id = $1`,
-      [row.teacher_id],
+      `select weekday from teacher_availability where teacher_id = $1 and school_id = $2`,
+      [row.teacher_id, schoolId],
     );
     const removed = current.rows
       .map((item) => item.weekday)
@@ -244,9 +259,9 @@ async function readAvailabilityRequests(
              join courses c on c.id = b.course_id
              join rooms r on r.id = s.room_id
              join time_slots sl on sl.id = s.slot_id
-             where s.version_id = $1 and s.teacher_id = $2 and s.status = 'planned' and s.date >= $3
+             where s.school_id = $4 and s.version_id = $1 and s.teacher_id = $2 and s.status = 'planned' and s.date >= $3
              order by s.date, sl.start_time`,
-            [versionId, row.teacher_id, today],
+            [versionId, row.teacher_id, today, schoolId],
           )
         : { rows: [] };
     const affected = classes.rows

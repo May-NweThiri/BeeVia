@@ -1,8 +1,7 @@
-import { PageTitle } from "@/components/PageTitle";
+import { redirect } from "next/navigation";
 import { Refused } from "@/components/Refused";
-import { requireAdmin } from "@/lib/access";
+import { firstPage, requireAdmin } from "@/lib/access";
 import { AppShell } from "@/lib/shell";
-import { readTeacher } from "@/lib/saves";
 
 export const instant = false;
 
@@ -12,15 +11,10 @@ export default async function TeacherPage({ params }: { params: Promise<{ id: st
   if (!allowed) {
     return (
       <AppShell actor={actor} area={actor.role === "teacher" ? "teach" : "learn"}>
-        <Refused />
+        <Refused href={firstPage(actor)} />
       </AppShell>
     );
   }
 
-  const teacher = await readTeacher(actor, id);
-  return (
-    <AppShell actor={actor} area="manage">
-      {teacher ? <PageTitle title={teacher.name} /> : <Refused />}
-    </AppShell>
-  );
+  redirect(`/setup/teachers/${id}`);
 }

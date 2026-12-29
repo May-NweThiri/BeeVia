@@ -18,11 +18,11 @@ export function ApproveForm({ schoolId }: { schoolId: string }) {
         First admin email
         <input name="adminEmail" type="email" required />
       </label>
-      {state?.message ? <p className="form-message">{state.message}</p> : null}
-      {state?.link ? <p className="invite-link">{state.link}</p> : null}
       <MainButton type="submit" disabled={pending}>
         Approve
       </MainButton>
+      {state?.message ? <p className="form-message">{state.message}</p> : null}
+      {state?.link ? <p className="invite-link">{state.link}</p> : null}
     </form>
   );
 }

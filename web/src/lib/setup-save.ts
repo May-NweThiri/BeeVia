@@ -3,6 +3,7 @@ import { randomUUID } from "node:crypto";
 import type { PoolClient } from "pg";
 import { canWrite, type Actor, type Role } from "./access";
 import { batchHasEnded } from "./batch-code";
+import { isKnownRegion } from "./holiday-drafts";
 import { todayInZone } from "./holiday-dates";
 import { COURSE_COLOURS } from "./course-colours";
 import { pool } from "./db";
@@ -68,12 +69,14 @@ export async function plannedClassesForSchoolChange(
       `select s.date::text, sl.start_time::text, b.code as batch, s.slot_id
        from sessions s
        join batches b on b.id = s.batch_id
-       left join time_slots sl on sl.id = s.slot_id
-       where s.status = 'planned'
+       left join time_slots sl on sl.id = s.slot_id and sl.school_id = s.school_id
+       where s.school_id = $1 and s.status = 'planned'
        order by s.date, sl.start_time`,
+      [actor.schoolId],
     );
     const currentSlots = await client.query<{ id: string; start_time: string; end_time: string; is_evening: boolean }>(
-      `select id, start_time::text, end_time::text, is_evening from time_slots where active = true`,
+      `select id, start_time::text, end_time::text, is_evening from time_slots where school_id = $1 and active = true`,
+      [actor.schoolId],
     );
     const settings = await client.query<{ closed_weekdays: number[]; max_teaching_days_per_week: number }>(
       `select closed_weekdays, max_teaching_days_per_week from school_settings where school_id = $1`,
@@ -120,6 +123,7 @@ export async function saveSchool(
   const name = text(input.name, "name", "the school name");
   const timeZone = text(input.timeZone, "timeZone", "the time zone");
   const region = text(input.region, "region", "the region");
+  if (!isKnownRegion(region)) refuse("Please choose a region.", "region");
   const maxDays = whole(input.maxDays, "maxDays", "Teaching days");
   if (input.slots.length === 0) refuse("Please add at least one class time.", "slots");
   for (const slot of input.slots) {
@@ -152,16 +156,22 @@ export async function saveSchool(
       `update school_settings set closed_weekdays = $1, max_teaching_days_per_week = $2 where school_id = $3`,
       [input.closedWeekdays, maxDays, actor.schoolId],
     );
-    const existing = await client.query<{ id: string }>(`select id from time_slots`);
+    const existing = await client.query<{ id: string }>(`select id from time_slots where school_id = $1`, [actor.schoolId]);
     const keep = new Set(input.slots.map((slot) => slot.id).filter(Boolean));
-    await client.query(`update time_slots set sort_order = sort_order + 1000`);
+    await client.query(`update time_slots set sort_order = sort_order + 1000 where school_id = $1`, [actor.schoolId]);
     for (const row of existing.rows) {
       if (!keep.has(row.id)) {
-        const used = await client.query(`select 1 from sessions where slot_id = $1 limit 1`, [row.id]);
+        const used = await client.query(`select 1 from sessions where school_id = $1 and slot_id = $2 limit 1`, [
+          actor.schoolId,
+          row.id,
+        ]);
         if (used.rowCount) {
-          await client.query(`update time_slots set active = false where id = $1`, [row.id]);
+          await client.query(`update time_slots set active = false where id = $1 and school_id = $2`, [
+            row.id,
+            actor.schoolId,
+          ]);
         } else {
-          await client.query(`delete from time_slots where id = $1`, [row.id]);
+          await client.query(`delete from time_slots where id = $1 and school_id = $2`, [row.id, actor.schoolId]);
         }
       }
     }
@@ -169,8 +179,8 @@ export async function saveSchool(
     for (const slot of ordered) {
       if (slot.id) {
         await client.query(
-          `update time_slots set start_time = $1, end_time = $2, is_evening = $3, sort_order = $4, active = true where id = $5`,
-          [slot.start, slot.end, slot.evening, order, slot.id],
+          `update time_slots set start_time = $1, end_time = $2, is_evening = $3, sort_order = $4, active = true where id = $5 and school_id = $6`,
+          [slot.start, slot.end, slot.evening, order, slot.id, actor.schoolId],
         );
       } else {
         await client.query(
@@ -180,9 +190,16 @@ export async function saveSchool(
       }
       order += 1;
     }
-    const leftover = await client.query<{ id: string }>(`select id from time_slots where active = false order by sort_order`);
+    const leftover = await client.query<{ id: string }>(
+      `select id from time_slots where school_id = $1 and active = false order by sort_order`,
+      [actor.schoolId],
+    );
     for (const row of leftover.rows) {
-      await client.query(`update time_slots set sort_order = $1 where id = $2`, [order, row.id]);
+      await client.query(`update time_slots set sort_order = $1 where id = $2 and school_id = $3`, [
+        order,
+        row.id,
+        actor.schoolId,
+      ]);
       order += 1;
     }
     await audit(client, actor, "save", "school");
@@ -217,8 +234,8 @@ export async function saveTeacher(
     let teacherId = input.id;
     if (teacherId) {
       const updated = await client.query(
-        `update teachers set name = $1, weekly_hour_limit = $2, can_teach_evenings = $3 where id = $4`,
-        [name, hours, input.evenings, teacherId],
+        `update teachers set name = $1, weekly_hour_limit = $2, can_teach_evenings = $3 where id = $4 and school_id = $5`,
+        [name, hours, input.evenings, teacherId, actor.schoolId],
       );
       if (updated.rowCount !== 1) refuse("You cannot change this school.");
     } else {
@@ -228,8 +245,14 @@ export async function saveTeacher(
         [teacherId, actor.schoolId, name, hours, input.evenings],
       );
     }
-    await client.query(`delete from teacher_courses where teacher_id = $1`, [teacherId]);
-    await client.query(`delete from teacher_availability where teacher_id = $1`, [teacherId]);
+    await client.query(`delete from teacher_courses where teacher_id = $1 and school_id = $2`, [
+      teacherId,
+      actor.schoolId,
+    ]);
+    await client.query(`delete from teacher_availability where teacher_id = $1 and school_id = $2`, [
+      teacherId,
+      actor.schoolId,
+    ]);
     for (const courseId of input.courseIds) {
       await client.query(
         `insert into teacher_courses (school_id, teacher_id, course_id) values ($1, $2, $3)`,
@@ -255,12 +278,10 @@ export async function saveRoom(
   const seats = whole(input.seats, "seats", "Seats");
   await withAdmin(actor, async (client) => {
     if (input.id) {
-      const updated = await client.query(`update rooms set number = $1, name = $2, seats = $3 where id = $4`, [
-        number,
-        name,
-        seats,
-        input.id,
-      ]);
+      const updated = await client.query(
+        `update rooms set number = $1, name = $2, seats = $3 where id = $4 and school_id = $5`,
+        [number, name, seats, input.id, actor.schoolId],
+      );
       if (updated.rowCount !== 1) refuse("You cannot change this school.");
     } else {
       await client.query(`insert into rooms (school_id, number, name, seats) values ($1, $2, $3, $4)`, [
@@ -304,8 +325,8 @@ export async function saveCourse(
       const updated = await client.query(
         `update courses set name = $1, weeks = $2, sessions_per_week = $3, background_colour = $4, text_colour = $5,
                 allowed_weekdays = $6, time_options_per_month = $7
-         where id = $8`,
-        [name, weeks, sessions, colour.background, colour.text, allowedWeekdays, timeOptions, input.id],
+         where id = $8 and school_id = $9`,
+        [name, weeks, sessions, colour.background, colour.text, allowedWeekdays, timeOptions, input.id, actor.schoolId],
       );
       if (updated.rowCount !== 1) refuse("You cannot change this school.");
     } else {
@@ -316,11 +337,20 @@ export async function saveCourse(
       );
       courseId = inserted.rows[0].id;
     }
-    await client.query(`delete from course_allowed_slots where course_id = $1`, [courseId]);
-    await client.query(`delete from course_exceptions where course_id = $1`, [courseId]);
-    await client.query(`delete from course_preferred_teachers where course_id = $1`, [courseId]);
+    await client.query(`delete from course_allowed_slots where course_id = $1 and school_id = $2`, [
+      courseId,
+      actor.schoolId,
+    ]);
+    await client.query(`delete from course_exceptions where course_id = $1 and school_id = $2`, [courseId, actor.schoolId]);
+    await client.query(`delete from course_preferred_teachers where course_id = $1 and school_id = $2`, [
+      courseId,
+      actor.schoolId,
+    ]);
     for (const slotId of input.allowedSlotIds ?? []) {
-      const slot = await client.query(`select 1 from time_slots where id = $1`, [slotId]);
+      const slot = await client.query(`select 1 from time_slots where id = $1 and school_id = $2`, [
+        slotId,
+        actor.schoolId,
+      ]);
       if (!slot.rowCount) refuse("You cannot change this school.");
       await client.query(`insert into course_allowed_slots (school_id, course_id, slot_id) values ($1, $2, $3)`, [
         actor.schoolId,
@@ -342,7 +372,10 @@ export async function saveCourse(
       );
     }
     for (const teacherId of input.preferredTeacherIds ?? []) {
-      const teacher = await client.query(`select 1 from teachers where id = $1`, [teacherId]);
+      const teacher = await client.query(`select 1 from teachers where id = $1 and school_id = $2`, [
+        teacherId,
+        actor.schoolId,
+      ]);
       if (!teacher.rowCount) refuse("You cannot change this school.");
       await client.query(
         `insert into course_preferred_teachers (school_id, course_id, teacher_id) values ($1, $2, $3)`,
@@ -374,8 +407,8 @@ export async function saveBatch(
   const minimum = whole(input.minimumStudents, "minimumStudents", "Minimum students");
   return withAdmin(actor, async (client) => {
     const course = await client.query<{ name: string; weeks: number; sessions_per_week: number }>(
-      `select name, weeks, sessions_per_week from courses where id = $1`,
-      [input.courseId],
+      `select name, weeks, sessions_per_week from courses where id = $1 and school_id = $2`,
+      [input.courseId, actor.schoolId],
     );
     if (!course.rows[0]) refuse("Please choose a course.", "courseId");
     const fallback = course.rows[0].weeks * course.rows[0].sessions_per_week;
@@ -385,24 +418,24 @@ export async function saveBatch(
     const code = text(input.code, "code", "a batch number");
     if (input.id) {
       const current = await client.query<{ code: string; end_date: string }>(
-        `select code, end_date::text from batches where id = $1`,
-        [input.id],
+        `select code, end_date::text from batches where id = $1 and school_id = $2`,
+        [input.id, actor.schoolId],
       );
       if (!current.rows[0]) refuse("You cannot change this school.");
       if (batchHasEnded(current.rows[0].end_date, today) && code !== current.rows[0].code) {
         refuse("This batch has ended. Its name cannot be used again.", "code");
       }
-      await refuseTakenBatchName(client, code, today, input.id);
+      await refuseTakenBatchName(client, actor.schoolId!, code, today, input.id);
       const updated = await client.query(
         `update batches set code = $1, course_id = $2, start_date = $3, end_date = $4, expected_students = $5, minimum_students = $6, total_sessions = $7
-         where id = $8`,
-        [code, input.courseId, input.startDate, input.endDate, expected, minimum, total, input.id],
+         where id = $8 and school_id = $9`,
+        [code, input.courseId, input.startDate, input.endDate, expected, minimum, total, input.id, actor.schoolId],
       );
       if (updated.rowCount !== 1) refuse("You cannot change this school.");
       await audit(client, actor, "edit", `batch ${code}`);
       return { id: input.id, code };
     }
-    await refuseTakenBatchName(client, code, today);
+    await refuseTakenBatchName(client, actor.schoolId!, code, today);
     try {
       const inserted = await client.query<{ id: string }>(
         `insert into batches (school_id, code, course_id, start_date, end_date, total_sessions, expected_students, minimum_students)
@@ -420,10 +453,10 @@ export async function saveBatch(
   });
 }
 
-async function refuseTakenBatchName(client: PoolClient, code: string, today: string, exceptId?: string) {
+async function refuseTakenBatchName(client: PoolClient, schoolId: string, code: string, today: string, exceptId?: string) {
   const taken = await client.query<{ id: string; end_date: string }>(
-    `select id, end_date::text from batches where lower(code) = lower($1)`,
-    [code],
+    `select id, end_date::text from batches where school_id = $1 and lower(code) = lower($2)`,
+    [schoolId, code],
   );
   const row = taken.rows.find((item) => item.id !== exceptId);
   if (!row) return;
@@ -431,21 +464,33 @@ async function refuseTakenBatchName(client: PoolClient, code: string, today: str
   refuse("That batch name is already used.", "code");
 }
 
-async function inUse(client: PoolClient, kind: string, id: string) {
+async function inUse(client: PoolClient, schoolId: string, kind: string, id: string) {
   if (kind === "teacher") {
-    const result = await client.query(`select 1 from sessions where teacher_id = $1 limit 1`, [id]);
+    const result = await client.query(`select 1 from sessions where school_id = $1 and teacher_id = $2 limit 1`, [
+      schoolId,
+      id,
+    ]);
     return (result.rowCount ?? 0) > 0;
   }
   if (kind === "room") {
-    const result = await client.query(`select 1 from sessions where room_id = $1 limit 1`, [id]);
+    const result = await client.query(`select 1 from sessions where school_id = $1 and room_id = $2 limit 1`, [
+      schoolId,
+      id,
+    ]);
     return (result.rowCount ?? 0) > 0;
   }
   if (kind === "course") {
-    const result = await client.query(`select 1 from batches where course_id = $1 limit 1`, [id]);
+    const result = await client.query(`select 1 from batches where school_id = $1 and course_id = $2 limit 1`, [
+      schoolId,
+      id,
+    ]);
     return (result.rowCount ?? 0) > 0;
   }
   if (kind === "batch") {
-    const result = await client.query(`select 1 from sessions where batch_id = $1 limit 1`, [id]);
+    const result = await client.query(`select 1 from sessions where school_id = $1 and batch_id = $2 limit 1`, [
+      schoolId,
+      id,
+    ]);
     return (result.rowCount ?? 0) > 0;
   }
   if (kind === "account") {
@@ -456,7 +501,10 @@ async function inUse(client: PoolClient, kind: string, id: string) {
 
 export async function setTeacherPaused(actor: Actor, id: string, paused: boolean) {
   await withAdmin(actor, async (client) => {
-    const updated = await client.query(`update teachers set paused = $1 where id = $2 and active = true`, [paused, id]);
+    const updated = await client.query(
+      `update teachers set paused = $1 where id = $2 and school_id = $3 and active = true`,
+      [paused, id, actor.schoolId],
+    );
     if (updated.rowCount !== 1) refuse("You cannot change this school.");
     await audit(client, actor, paused ? "pause" : "resume", `teacher ${id}`);
   });
@@ -464,16 +512,38 @@ export async function setTeacherPaused(actor: Actor, id: string, paused: boolean
 
 export async function makeInactive(actor: Actor, kind: string, id: string, confirm: boolean) {
   return withAdmin(actor, async (client) => {
-    const used = await inUse(client, kind, id);
+    const used = await inUse(client, actor.schoolId!, kind, id);
     if (!confirm) {
       return { needsConfirm: true as const, used };
     }
-    if (kind === "teacher") await client.query(`update teachers set active = false where id = $1`, [id]);
-    else if (kind === "room") await client.query(`update rooms set active = false where id = $1`, [id]);
-    else if (kind === "course") await client.query(`update courses set active = false where id = $1`, [id]);
-    else if (kind === "batch") await client.query(`update batches set active = false, status = 'cancelled' where id = $1`, [id]);
-    else if (kind === "account") await client.query(`update memberships set active = false where id = $1`, [id]);
-    else refuse("You cannot change this school.");
+    let updated;
+    if (kind === "teacher") {
+      updated = await client.query(`update teachers set active = false where id = $1 and school_id = $2`, [
+        id,
+        actor.schoolId,
+      ]);
+    } else if (kind === "room") {
+      updated = await client.query(`update rooms set active = false where id = $1 and school_id = $2`, [
+        id,
+        actor.schoolId,
+      ]);
+    } else if (kind === "course") {
+      updated = await client.query(`update courses set active = false where id = $1 and school_id = $2`, [
+        id,
+        actor.schoolId,
+      ]);
+    } else if (kind === "batch") {
+      updated = await client.query(
+        `update batches set active = false, status = 'cancelled' where id = $1 and school_id = $2`,
+        [id, actor.schoolId],
+      );
+    } else if (kind === "account") {
+      updated = await client.query(`update memberships set active = false where id = $1 and school_id = $2`, [
+        id,
+        actor.schoolId,
+      ]);
+    } else refuse("You cannot change this school.");
+    if (updated.rowCount !== 1) refuse("You cannot change this school.");
     await audit(client, actor, "inactive", `${kind} ${id}`);
     return { needsConfirm: false as const, used };
   });
@@ -508,16 +578,24 @@ export async function createAccount(
       role,
     ]);
     if (role === "teacher") {
-      const teacher = await client.query<{ user_id: string | null }>(`select user_id from teachers where id = $1`, [
-        input.teacherId,
-      ]);
+      const teacher = await client.query<{ user_id: string | null }>(
+        `select user_id from teachers where id = $1 and school_id = $2`,
+        [input.teacherId, actor.schoolId],
+      );
       if (!teacher.rows[0]) refuse("Please choose a teacher.", "teacherId");
       if (teacher.rows[0].user_id) refuse("That teacher already has a login.", "teacherId");
-      const linked = await client.query(`update teachers set user_id = $1 where id = $2`, [userId, input.teacherId]);
+      const linked = await client.query(`update teachers set user_id = $1 where id = $2 and school_id = $3`, [
+        userId,
+        input.teacherId,
+        actor.schoolId,
+      ]);
       if (linked.rowCount !== 1) refuse("Please choose a teacher.", "teacherId");
     }
     if (role === "student") {
-      const batch = await client.query(`select 1 from batches where id = $1`, [input.batchId]);
+      const batch = await client.query(`select 1 from batches where id = $1 and school_id = $2`, [
+        input.batchId,
+        actor.schoolId,
+      ]);
       if (!batch.rowCount) refuse("Please choose a batch.", "batchId");
       await client.query(
         `insert into enrollments (school_id, batch_id, student_user_id) values ($1, $2, $3)`,

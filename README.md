@@ -1,4 +1,4 @@
-# AcadeHive
+# BeeHive
 
 One Hive. Connected Education.
 
@@ -58,7 +58,7 @@ npm run create-owner
 npm run dev
 ```
 
-7. Open [http://localhost:3000](http://localhost:3000). You should see the AcadeHive front page. Sign in to open your own area.
+7. Open [http://localhost:3000](http://localhost:3000). You should see the BeeHive front page. Sign in to open your own area.
 
 The shared look is on [http://localhost:3000/style](http://localhost:3000/style).
 

@@ -1,10 +1,11 @@
 import { redirect } from "next/navigation";
 import { signOutAction } from "@/app/actions";
+import { BackLink } from "@/components/BackLink";
 import { MainButton } from "@/components/MainButton";
-import { ProductCredit } from "@/components/ProductCredit";
 import { SignInForm } from "@/components/SignInForm";
 import { Wordmark } from "@/components/Wordmark";
 import { firstPage, getActor, homePage } from "@/lib/access";
+import { PRODUCT_CREDIT } from "@/lib/brand";
 
 export const instant = false;
 
@@ -29,6 +30,7 @@ export default async function LoginPage() {
             <Wordmark />
           </div>
           <h1 className="sign-title">Sign in</h1>
+          <BackLink href="/">Back</BackLink>
           <p className="sign-lead">We open the right pages for you.</p>
           {actor ? (
             <>
@@ -41,8 +43,10 @@ export default async function LoginPage() {
             <SignInForm />
           )}
         </div>
-        <ProductCredit />
       </div>
+      <footer className="front-footer">
+        <p className="front-credit">{PRODUCT_CREDIT}</p>
+      </footer>
     </div>
   );
 }

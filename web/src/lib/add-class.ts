@@ -45,7 +45,10 @@ function isUnique(error: unknown) {
 
 async function draftVersionId(actor: Actor & { schoolId: string }) {
   const existing = await withActorSchool(actor, async (client) => {
-    const result = await client.query<{ id: string }>(`select id from timetable_versions where status = 'draft'`);
+    const result = await client.query<{ id: string }>(
+      `select id from timetable_versions where school_id = $1 and status = 'draft'`,
+      [actor.schoolId],
+    );
     return result.rows[0]?.id ?? null;
   });
   if (existing) return existing;
@@ -55,7 +58,10 @@ async function draftVersionId(actor: Actor & { schoolId: string }) {
   } catch (error) {
     if (error instanceof SchedulingError && error.message === "A draft timetable already exists.") {
       const again = await withActorSchool(actor, async (client) => {
-        const result = await client.query<{ id: string }>(`select id from timetable_versions where status = 'draft'`);
+        const result = await client.query<{ id: string }>(
+          `select id from timetable_versions where school_id = $1 and status = 'draft'`,
+          [actor.schoolId],
+        );
         return result.rows[0]?.id ?? null;
       });
       if (again) return again;
@@ -89,9 +95,15 @@ export type DraftClass = {
 
 async function workingVersionId(actor: Actor & { schoolId: string }) {
   return withActorSchool(actor, async (client) => {
-    const draft = await client.query<{ id: string }>(`select id from timetable_versions where status = 'draft'`);
+    const draft = await client.query<{ id: string }>(
+      `select id from timetable_versions where school_id = $1 and status = 'draft'`,
+      [actor.schoolId],
+    );
     if (draft.rows[0]) return draft.rows[0].id;
-    const published = await client.query<{ id: string }>(`select id from timetable_versions where status = 'published'`);
+    const published = await client.query<{ id: string }>(
+      `select id from timetable_versions where school_id = $1 and status = 'published'`,
+      [actor.schoolId],
+    );
     return published.rows[0]?.id ?? null;
   });
 }
@@ -125,9 +137,9 @@ export async function listDraftClasses(actor: Actor) {
        join teachers t on t.id = p.teacher_id
        join rooms r on r.id = p.room_id
        join time_slots sl on sl.id = p.slot_id
-       where p.version_id = $1 and p.teacher_id is not null
+       where p.school_id = $2 and p.version_id = $1 and p.teacher_id is not null
        order by c.name, b.code`,
-      [versionId],
+      [versionId, admin.schoolId],
     );
     return result.rows.map((row) => ({
       batchId: row.batch_id,
@@ -157,13 +169,21 @@ export async function deleteClass(actor: Actor, batchId: string) {
   const admin = actor as Actor & { schoolId: string };
   const versionId = await draftVersionId(admin);
   await withActorSchool(admin, async (client) => {
-    const placement = await client.query(`select 1 from placements where version_id = $1 and batch_id = $2`, [
+    const placement = await client.query(
+      `select 1 from placements where school_id = $1 and version_id = $2 and batch_id = $3`,
+      [admin.schoolId, versionId, batchId],
+    );
+    if (!placement.rowCount) refuse("You cannot change this school.");
+    await client.query(`delete from sessions where school_id = $1 and version_id = $2 and batch_id = $3`, [
+      admin.schoolId,
       versionId,
       batchId,
     ]);
-    if (!placement.rowCount) refuse("You cannot change this school.");
-    await client.query(`delete from sessions where version_id = $1 and batch_id = $2`, [versionId, batchId]);
-    await client.query(`delete from placements where version_id = $1 and batch_id = $2`, [versionId, batchId]);
+    await client.query(`delete from placements where school_id = $1 and version_id = $2 and batch_id = $3`, [
+      admin.schoolId,
+      versionId,
+      batchId,
+    ]);
     await client.query(
       `insert into audit_log (school_id, actor_user_id, action, subject) values ($1, $2, 'save', $3)`,
       [actor.schoolId, actor.userId, `delete class ${batchId}`],
@@ -185,8 +205,8 @@ export async function addClass(actor: Actor, input: AddClassInput) {
 
   const course = await withActorSchool(admin, async (client) => {
     const result = await client.query<{ id: string; name: string; sessions_per_week: number }>(
-      `select id, name, sessions_per_week from courses where id = $1 and active = true`,
-      [input.courseId],
+      `select id, name, sessions_per_week from courses where id = $1 and school_id = $2 and active = true`,
+      [input.courseId, admin.schoolId],
     );
     return result.rows[0] ?? null;
   });
@@ -200,8 +220,8 @@ export async function addClass(actor: Actor, input: AddClassInput) {
 
   const room = await withActorSchool(admin, async (client) => {
     const result = await client.query<{ id: string; name: string; seats: number }>(
-      `select id, name, seats from rooms where id = $1 and active = true`,
-      [input.roomId],
+      `select id, name, seats from rooms where id = $1 and school_id = $2 and active = true`,
+      [input.roomId, admin.schoolId],
     );
     return result.rows[0] ?? null;
   });
